@@ -117,7 +117,7 @@ export default async function ImpressumPage({ params }: { params: Promise<{ loca
 
                 <h3>Kontakt</h3>
                 <p>
-                  E-Mail: office@b-t-m-m.com<br />
+                  E-Mail: office.btmm@gmail.com<br />
                   Website: www.b-t-m-m.com<br />
                   {contact.telefon ? (<><br />Telefon: {contact.telefon}</>) : null}
                   {contact.impressum_kontakt2 ? (<><br />{contact.impressum_kontakt2}</>) : null}
@@ -298,7 +298,7 @@ export default async function ImpressumPage({ params }: { params: Promise<{ loca
                   Johannes-Samuel Gartzke (Kleingewerbe). BtMM ist eine geplante Genossenschaft und noch nicht gegründet.<br />
                   Hildastr. 12<br />
                   79102 Freiburg im Breisgau<br /><br />
-                  E-Mail: office@b-t-m-m.com
+                  E-Mail: office.btmm@gmail.com
                 </p>
                 <p>
                   Verantwortliche Stelle ist die natürliche oder juristische Person, die allein oder
