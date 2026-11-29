@@ -105,10 +105,14 @@ export default async function InternationalPage() {
           </SectionReveal>
 
           {/* Sinnmaximierung */}
+          <div id="sinnmaximierung" style={{ scrollMarginTop: '6rem' }}>
           <SectionReveal delay={0.35}>
             <h2 style={{ fontFamily: 'var(--font-garamond)', fontSize: '1.8rem', color: 'var(--btb-oliv)', marginBottom: '1rem' }}>
               {t('international.sinnmaximierung_titel')}
             </h2>
+            <p style={{ lineHeight: 1.8, marginBottom: '1.5rem', fontWeight: 600, color: 'var(--btmm-dunkel)' }}>
+              {t('international.sinnmaximierung_haltung')}
+            </p>
             <blockquote style={{
               borderTop: '3px solid var(--btb-oliv)',
               paddingLeft: '1.5rem',
@@ -120,6 +124,7 @@ export default async function InternationalPage() {
               {t('international.sinnmaximierung_text')}
             </blockquote>
           </SectionReveal>
+          </div>
 
           {/* Navigation */}
           <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', marginTop: '2rem' }}>
