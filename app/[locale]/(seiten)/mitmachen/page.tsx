@@ -2,6 +2,7 @@
 import type { Metadata } from 'next'
 import { setRequestLocale } from 'next-intl/server'
 import { Foto, SeitenKopf, Abschnitt, Karte, Offen, Rechnung, Knopf, WeiterLinks, JsonLd, SeitenRahmen, Marke } from '@/components/btmm/Bausteine'
+import { HymnePlayer } from '@/components/btmm/HymnePlayer'
 import { seitenMeta, breadcrumbLd, absUrl, href, ORGANISATION_LD, KONTAKT_MAIL, SEITEN } from '@/lib/seiten'
 
 type P = { params: { locale: string } }
@@ -16,6 +17,7 @@ export default function Seite({ params: { locale } }: P) {
       <SeitenKopf titel="Mitmachen" unterzeile="Start in Freiburg: Wir suchen die ersten drei. Kein Investment, keine Vorkasse."
         bild="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=1920&q=80" bildAlt="Hände halten Pflanze – gemeinsam wachsen" />
       <div className="btmm-inhalt">
+        <Abschnitt titel="Hör rein"><HymnePlayer /></Abschnitt>
         <Abschnitt titel="Dein nächster Schritt">
           <div className="btmm-raster">
             <Karte titel="Offener Abend" bild="/tuer/bilder/weg/sinn.webp"><p>Komm zu einem offenen Abend und lern uns kennen. Den nächsten Termin schicken wir dir auf Nachfrage.</p></Karte>

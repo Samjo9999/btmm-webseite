@@ -36,6 +36,7 @@ const kernaussagen = [
 
 const downloads = [
   { key: 'logo_png' as const, href: '/press/logo.png' },
+  { key: 'hymne_mp3' as const, href: '/audio/hymne.mp3' },
 ]
 
 export default async function PressePage() {
