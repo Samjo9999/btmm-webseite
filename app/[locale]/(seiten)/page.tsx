@@ -7,7 +7,7 @@ import { getTranslations } from 'next-intl/server'
 import { setRequestLocale } from 'next-intl/server'
 import Link from 'next/link'
 import Image from 'next/image'
-import { TrendingUp, Users, Leaf, Smartphone, CreditCard, Layout, ExternalLink } from 'lucide-react'
+import { TrendingUp, Users, Leaf, Smartphone, CreditCard, Layout } from 'lucide-react'
 import { AnimatedCounter, SectionReveal } from '@/components/AnimatedCounter'
 import { LogoLightbox } from '@/components/LogoLightbox'
 import { HeroImageLightbox } from '@/components/HeroImageLightbox'
@@ -211,15 +211,7 @@ export default async function HomePage({ params: { locale } }: { params: { local
               Die BtMM-App ist der digitale Workspace von BtMM.
             </p>
           </SectionReveal>
-          <a
-            href="https://app.b-t-m-m.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="btn-primary"
-            style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem' }}
-          >
-            Zur App <ExternalLink size={15} />
-          </a>
+          <p style={{ fontWeight: 700, color: 'var(--btb-oliv)' }}>Kommt bald.</p>
         </div>
       </section>
 

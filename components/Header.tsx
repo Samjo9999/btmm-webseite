@@ -5,7 +5,7 @@ import Image from 'next/image'
 import { useTranslations, useLocale } from 'next-intl'
 import { useState } from 'react'
 import { usePathname } from 'next/navigation'
-import { Menu, X, Globe, ExternalLink } from 'lucide-react'
+import { Menu, X, Globe } from 'lucide-react'
 import { locales, type Locale } from '@/i18n'
 import { BRAND_FULL, BRAND_LONG } from '@/lib/brand'
 
@@ -150,18 +150,6 @@ export function Header({ locale }: { locale: Locale }) {
               </div>
             )}
           </div>
-
-          {/* Login Button */}
-          <a
-            href="https://app.b-t-m-m.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="btn-primary"
-            style={{ fontSize: '0.875rem', padding: '0.5rem 1.1rem' }}
-          >
-            {t('nav.login')}
-            <ExternalLink size={14} />
-          </a>
 
           {/* Mobile Menu Toggle */}
           <button

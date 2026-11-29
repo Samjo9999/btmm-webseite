@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import { useLocale, useTranslations } from 'next-intl'
-import { Mail, ExternalLink } from 'lucide-react'
+import { Mail } from 'lucide-react'
 import { BRAND_LONG } from '@/lib/brand'
 
 export function Footer() {
@@ -153,18 +153,7 @@ export function Footer() {
             <p style={{ fontSize: '0.875rem', opacity: 0.7, marginBottom: '0.75rem', lineHeight: 1.5 }}>
               Die BtMM-App für Mitglieder
             </p>
-            <a
-              href="https://app.b-t-m-m.com"
-              target="_blank"
-              rel="noopener noreferrer"
-              style={{
-                display: 'inline-flex', alignItems: 'center', gap: '0.4rem',
-                color: 'var(--btb-oliv)', fontSize: '0.875rem', textDecoration: 'none', fontWeight: 600,
-              }}
-            >
-              app.b-t-m-m.com
-              <ExternalLink size={13} />
-            </a>
+            <p style={{ fontWeight: 700, color: 'var(--btb-oliv)' }}>Kommt bald.</p>
           </div>
         </div>
 
