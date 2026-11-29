@@ -295,6 +295,19 @@ html {
 .btmm-kopf h1 { color: var(--btmm-dunkel); font-size: clamp(2rem, 4vw, 3.1rem); line-height: 1.2; margin: 1rem auto 0.75rem; max-width: 820px; }
 .btmm-kopf p.btmm-unterzeile { font-size: 1.25rem; max-width: 680px; margin: 0 auto; color: var(--btb-dunkel); opacity: 0.85; }
 .btmm-inhalt { max-width: 900px; margin: 0 auto; padding: 0 1.5rem 4rem; }
+/* Startseite: was wir mit Sinnmaximierung meinen */
+.btmm-sinn {
+  padding: 3.5rem 1rem 3.75rem;
+  background: radial-gradient(ellipse at 50% 0%, rgba(var(--btmm-glow-rgb), 0.16) 0%, rgba(var(--btmm-glow-rgb), 0) 70%), var(--btmm-weiss);
+  border-bottom: 1px solid var(--btmm-hell);
+}
+.btmm-sinn-innen { max-width: 720px; margin: 0 auto; text-align: center; }
+.btmm-sinn h2 {
+  font-family: var(--font-garamond); font-size: clamp(1.8rem, 3.5vw, 2.6rem); line-height: 1.2;
+  color: var(--btmm-dunkel); margin: 0 0 1.25rem;
+}
+.btmm-sinn p { font-size: clamp(1.05rem, 1.8vw, 1.2rem); line-height: 1.75; color: var(--btb-dunkel); margin: 0 auto 1rem; }
+.btmm-sinn p.btmm-sinn-schluss { color: var(--btmm-dunkel); font-weight: 600; margin-bottom: 1.75rem; }
 .btmm-abschnitt { margin-top: 2.5rem; }
 .btmm-abschnitt h2 { color: var(--btmm-primary); font-size: 1.75rem; margin-bottom: 0.75rem; }
 .btmm-abschnitt p, .btmm-abschnitt li { font-size: 1.125rem; line-height: 1.7; }

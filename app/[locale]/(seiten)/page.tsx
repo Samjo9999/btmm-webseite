@@ -111,6 +111,25 @@ export default async function HomePage({ params: { locale } }: { params: { local
         </div>
       </section>
 
+      {/* ── Sinnmaximierung: was wir damit meinen (Konzept Kapitel 16, ab v22.105.0) ── */}
+      <section id="sinnmaximierung" className="btmm-sinn" aria-labelledby="sinn-titel">
+        <div className="btmm-sinn-innen">
+          <h2 id="sinn-titel">Was wir mit Sinnmaximierung meinen</h2>
+          <p>
+            Das Wort „maximieren“ kann nach Optimieren klingen. Gemeint ist das Gegenteil: achtsam und bewusst
+            wirtschaften. Bei jeder Entscheidung fragen wir, was sie für Mensch und Natur bedeutet, und suchen den
+            Sinn im Tun selbst.
+          </p>
+          <p className="btmm-sinn-schluss">
+            Heute wird oft kopflos drauflos gewirtschaftet, ohne Rücksicht auf Natur und Mensch. Wir wollen es
+            bewusst anders machen.
+          </p>
+          <Link href="/konzept/international#sinnmaximierung" className="btn-secondary">
+            Mehr dazu im Konzept
+          </Link>
+        </div>
+      </section>
+
       {/* ── Kernseiten (Seitenstruktur SEO, modular aus lib/seiten.ts) ── */}
       <JsonLd daten={[ORGANISATION_LD, { '@type': 'WebSite', name: BRAND_FULL, url: SITE_URL, inLanguage: 'de-DE', publisher: { '@id': ORGANISATION_LD['@id'] } }]} />
       <section className="btmm-kopf" style={{ paddingTop: '3rem' }}>
