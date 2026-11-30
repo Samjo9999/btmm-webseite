@@ -77,15 +77,28 @@ export default async function HomePage({ params: { locale } }: { params: { local
 
           <h1 style={{
             fontFamily: 'var(--font-garamond)',
-            fontSize: 'clamp(2rem, 5vw, 3.3rem)',
+            fontSize: 'clamp(2.2rem, 5.5vw, 3.6rem)',
             fontWeight: 700,
             color: 'var(--btmm-logo-text-glow, #faf9f9)',
-            marginBottom: '0.9rem',
+            marginBottom: '0.4rem',
             lineHeight: 1.1,
             textShadow: '0 2px 16px rgba(0,0,0,0.7), 0 1px 4px rgba(0,0,0,0.5)',
           }}>
-            Teilen, was allein teuer ist.
+            Wirtschaften auf Augenhöhe
           </h1>
+
+          <p style={{
+            fontFamily: 'var(--font-garamond)',
+            fontStyle: 'italic',
+            fontSize: 'clamp(1.35rem, 3vw, 1.9rem)',
+            fontWeight: 600,
+            color: '#ffffff',
+            marginBottom: '0.9rem',
+            lineHeight: 1.25,
+            textShadow: '0 2px 12px rgba(0,0,0,0.7)',
+          }}>
+            Teilen, was allein teuer ist.
+          </p>
 
           <p style={{
             fontSize: 'clamp(1.05rem, 2vw, 1.3rem)',
@@ -124,6 +137,57 @@ export default async function HomePage({ params: { locale } }: { params: { local
             </a>
           </p>
 
+        </div>
+      </section>
+
+      {/* ── INFINITY LOOP (direkt unter dem Hero, Nutzer 30.11.2026) ── */}
+      <section style={{
+        background: 'linear-gradient(135deg, #1a5a8a 0%, var(--btb-blau) 50%, #1a5a8a 100%)',
+        padding: '4rem 1.5rem',
+        textAlign: 'center',
+      }}>
+        <div className="container-btb" style={{ maxWidth: 680 }}>
+          <SectionReveal>
+            <Image
+              src="/infinity-gold.png"
+              alt="Infinity Loop – Back to Meaning Maximization"
+              width={200}
+              height={200}
+              style={{ margin: '0 auto 0.5rem', objectFit: 'contain' }}
+            />
+            <p style={{
+              fontFamily: 'var(--font-garamond)',
+              fontStyle: 'italic',
+              fontSize: '0.95rem',
+              color: 'var(--btb-creme)',
+              opacity: 0.85,
+              margin: '0 auto 1.25rem',
+              maxWidth: 420,
+            }}>
+              {t('infinity.caption')}
+            </p>
+          </SectionReveal>
+          <SectionReveal delay={0.2}>
+            <h2 style={{
+              fontFamily: 'var(--font-garamond)',
+              fontSize: 'clamp(1.6rem, 3.5vw, 2.4rem)',
+              color: 'var(--btb-creme)',
+              marginBottom: '0.75rem',
+              fontStyle: 'italic',
+            }}>
+              Wirtschaft neu denken
+            </h2>
+            <p style={{
+              color: 'var(--btb-creme)',
+              opacity: 0.85,
+              lineHeight: 1.75,
+              fontSize: '1.05rem',
+              maxWidth: 540,
+              margin: '0 auto',
+            }}>
+              Die heutige Wirtschaft ist in einem Zirkel gefangen: Wachstum um des Wachstums willen, Gewinn als Maß aller Dinge. Back to Meaning Maximization fragt: Was wäre anders, wenn wir Bedeutung, Gemeinschaft und Nachhaltigkeit ins Zentrum stellen würden?
+            </p>
+          </SectionReveal>
         </div>
       </section>
 
@@ -255,57 +319,6 @@ export default async function HomePage({ params: { locale } }: { params: { local
           >
             Zur App <ExternalLink size={15} />
           </a>
-        </div>
-      </section>
-
-      {/* ── 4. INFINITY LOOP ── */}
-      <section style={{
-        background: 'linear-gradient(135deg, #1a5a8a 0%, var(--btb-blau) 50%, #1a5a8a 100%)',
-        padding: '4rem 1.5rem',
-        textAlign: 'center',
-      }}>
-        <div className="container-btb" style={{ maxWidth: 680 }}>
-          <SectionReveal>
-            <Image
-              src="/infinity-gold.png"
-              alt="Infinity Loop – Back to Meaning Maximization"
-              width={200}
-              height={200}
-              style={{ margin: '0 auto 0.5rem', objectFit: 'contain' }}
-            />
-            <p style={{
-              fontFamily: 'var(--font-garamond)',
-              fontStyle: 'italic',
-              fontSize: '0.95rem',
-              color: 'var(--btb-creme)',
-              opacity: 0.85,
-              margin: '0 auto 1.25rem',
-              maxWidth: 420,
-            }}>
-              {t('infinity.caption')}
-            </p>
-          </SectionReveal>
-          <SectionReveal delay={0.2}>
-            <h2 style={{
-              fontFamily: 'var(--font-garamond)',
-              fontSize: 'clamp(1.6rem, 3.5vw, 2.4rem)',
-              color: 'var(--btb-creme)',
-              marginBottom: '0.75rem',
-              fontStyle: 'italic',
-            }}>
-              Wirtschaft neu denken
-            </h2>
-            <p style={{
-              color: 'var(--btb-creme)',
-              opacity: 0.85,
-              lineHeight: 1.75,
-              fontSize: '1.05rem',
-              maxWidth: 540,
-              margin: '0 auto',
-            }}>
-              Die heutige Wirtschaft ist in einem Zirkel gefangen: Wachstum um des Wachstums willen, Gewinn als Maß aller Dinge. Back to Meaning Maximization fragt: Was wäre anders, wenn wir Bedeutung, Gemeinschaft und Nachhaltigkeit ins Zentrum stellen würden?
-            </p>
-          </SectionReveal>
         </div>
       </section>
 

@@ -460,4 +460,4 @@ main#inhalt:focus { outline: none; }
 
 /* Start-Hero (30.11.2026): Was ist das? Für wen? muss auf den ersten Bildschirm passen – Logo kleiner, weniger Innenabstand. */
 .hero-text.btmm-start-hero { padding: 1.75rem 2rem 2rem; }
-.btmm-start-hero .btmm-hero-logo { width: clamp(120px, 20vh, 200px) !important; }
+.btmm-start-hero .btmm-hero-logo { width: clamp(110px, 17vh, 180px) !important; }
