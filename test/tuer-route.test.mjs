@@ -55,6 +55,7 @@ test('Locale-Middleware lässt /tuer aus; Rewrite zeigt auf die statische Tür',
     )
   }
 
-  const weiche = readFileSync(join(root, 'components/btmm/TuerWeiche.tsx'), 'utf8')
-  assert.match(weiche, /\/tuer\/index\.html\?lang=/)
+  // Die Tür ist kein Zwangseinstieg mehr (30.11.2026), bleibt aber von der Startseite aus erreichbar.
+  const start = readFileSync(join(root, 'app/[locale]/(seiten)/page.tsx'), 'utf8')
+  assert.match(start, /\/tuer\/index\.html\?lang=\$\{locale\}/)
 })

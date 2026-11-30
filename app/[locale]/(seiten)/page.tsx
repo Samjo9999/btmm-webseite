@@ -16,7 +16,6 @@ import { BRAND_FULL, BRAND_LONG } from '@/lib/brand'
 import { seitenMeta, ORGANISATION_LD, SITE_URL, SEITEN, KERNSEITEN, href } from '@/lib/seiten'
 import { JsonLd, Karte } from '@/components/btmm/Bausteine'
 import { SEITENBILDER } from '@/lib/seitenbilder'
-import { TuerWeiche } from '@/components/btmm/TuerWeiche'
 
 export const dynamic = 'force-dynamic'
 
@@ -30,7 +29,6 @@ export default async function HomePage({ params: { locale } }: { params: { local
 
   return (
     <>
-      <TuerWeiche locale={locale} />
       {/* ── 1. HERO ── */}
       <section style={{
         minHeight: '85vh',
@@ -64,49 +62,67 @@ export default async function HomePage({ params: { locale } }: { params: { local
             />
           </div>
 
+          {/* Hero beantwortet zuerst: Was ist das? Für wen ist das? (Feedback 30.11.2026) */}
+          <p style={{
+            fontSize: 'clamp(0.85rem, 1.6vw, 1rem)',
+            fontWeight: 600,
+            letterSpacing: '.08em',
+            textTransform: 'uppercase',
+            color: '#ffffff',
+            marginBottom: '0.75rem',
+            textShadow: '0 1px 6px rgba(0,0,0,0.7)',
+          }}>
+            {BRAND_LONG} · Genossenschaft im Aufbau
+          </p>
+
           <h1 style={{
             fontFamily: 'var(--font-garamond)',
             fontSize: 'clamp(2.2rem, 6vw, 4rem)',
             fontWeight: 700,
             color: 'var(--btmm-logo-text-glow, #faf9f9)',
-            marginBottom: '0.75rem',
+            marginBottom: '1rem',
             lineHeight: 1.1,
             textShadow: '0 2px 16px rgba(0,0,0,0.7), 0 1px 4px rgba(0,0,0,0.5)',
           }}>
-            {BRAND_LONG}
+            Teilen, was allein teuer ist.
           </h1>
 
           <p style={{
-            fontFamily: 'var(--font-garamond)',
-            fontSize: 'clamp(1.2rem, 2.5vw, 1.8rem)',
-            fontWeight: 500,
+            fontSize: 'clamp(1.05rem, 2vw, 1.3rem)',
             color: '#ffffff',
-            marginBottom: '1.5rem',
-            lineHeight: 1.4,
-            textShadow: '0 2px 12px rgba(0,0,0,0.7), 0 1px 4px rgba(0,0,0,0.5)',
+            lineHeight: 1.6,
+            maxWidth: 620,
+            margin: '0 auto 0.75rem',
+            textShadow: '0 1px 6px rgba(0,0,0,0.6)',
           }}>
-            Wirtschaften auf Augenhöhe
+            Wir teilen Einkauf, Auto, Raum und Werkzeug und wirtschaften gemeinsam, achtsam statt kopflos.
           </p>
 
           <p style={{
-            fontSize: 'clamp(0.95rem, 1.8vw, 1.1rem)',
+            fontSize: 'clamp(1.05rem, 2vw, 1.3rem)',
             color: '#ffffff',
-            lineHeight: 1.7,
-            maxWidth: 560,
-            margin: '0 auto 2.5rem',
+            lineHeight: 1.6,
+            maxWidth: 620,
+            margin: '0 auto 2.25rem',
             textShadow: '0 1px 6px rgba(0,0,0,0.6)',
           }}>
-            Back to Meaning Maximization verbindet wirtschaftliche Stärke mit menschlicher Würde — ein System, in dem Bedeutung über Gewinn geht.
+            Für alle, die mit weniger Geld besser leben und ihrer Arbeit wieder Sinn geben wollen: ab drei Leuten, Start in Freiburg, Ziel weltweit.
           </p>
 
           <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
-            <Link href="/konzept" className="btn-primary">
-              Das Konzept
+            <Link href={href(locale, 'soFunktionierts')} className="btn-primary">
+              So funktioniert&apos;s
             </Link>
             <Link href="/mitmachen" className="btn-secondary">
               Mitmachen
             </Link>
           </div>
+
+          <p style={{ marginTop: '1.25rem', fontSize: '0.95rem', textShadow: '0 1px 6px rgba(0,0,0,0.7)' }}>
+            <a href={`/tuer/index.html?lang=${locale}`} style={{ color: '#ffffff', textDecoration: 'underline' }}>
+              Lieber erst Fragen stellen? Unsere KI erklärt dir BtMM.
+            </a>
+          </p>
 
         </div>
       </section>
@@ -133,8 +149,8 @@ export default async function HomePage({ params: { locale } }: { params: { local
       {/* ── Kernseiten (Seitenstruktur SEO, modular aus lib/seiten.ts) ── */}
       <JsonLd daten={[ORGANISATION_LD, { '@type': 'WebSite', name: BRAND_FULL, url: SITE_URL, inLanguage: 'de-DE', publisher: { '@id': ORGANISATION_LD['@id'] } }]} />
       <section className="btmm-kopf" style={{ paddingTop: '3rem' }}>
-        <h2 style={{ color: 'var(--btmm-dunkel)', fontSize: 'clamp(1.8rem,3.5vw,2.6rem)', maxWidth: 820, margin: '0 auto .75rem' }}>{SEITEN.start.titel}</h2>
-        <p className="btmm-unterzeile">Wir teilen Einkauf, Auto, Raum und Werkzeug – klein anfangen ab drei Leuten. Später eine Genossenschaft: Start in Freiburg, Ziel weltweit.</p>
+        <h2 style={{ color: 'var(--btmm-dunkel)', fontSize: 'clamp(1.8rem,3.5vw,2.6rem)', maxWidth: 820, margin: '0 auto .75rem' }}>Wo willst du anfangen?</h2>
+        <p className="btmm-unterzeile">Die wichtigsten Seiten im Überblick: wie es funktioniert, was du sparst, was es kostet und was noch offen ist.</p>
         <div className="btmm-raster" style={{ maxWidth: 1100, margin: '2rem auto 0', textAlign: 'left' }}>
           {KERNSEITEN.map((k) => (
             <Karte key={k} titel={SEITEN[k].kurz} link={href(locale, k)} bild={SEITENBILDER[k]}>

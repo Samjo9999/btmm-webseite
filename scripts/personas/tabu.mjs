@@ -57,7 +57,7 @@ function dateien(dir, filter) {
 export function scanPfad(repo, seiten) {
   const res = { treffer: [], hinweise: [], gescannt: [] }
   const add = (r) => { res.treffer.push(...r.treffer); res.hinweise.push(...r.hinweise) }
-  const quellen = [...dateien(join(repo, 'public/tuer'), (p) => /\.(html|js|css)$/.test(p)), join(repo, 'components/btmm/PfadLeiste.tsx'), join(repo, 'components/btmm/TuerWeiche.tsx')]
+  const quellen = [...dateien(join(repo, 'public/tuer'), (p) => /\.(html|js|css)$/.test(p)), join(repo, 'components/btmm/PfadLeiste.tsx')]
   for (const f of quellen) if (existsSync(f)) { res.gescannt.push(relative(repo, f)); add(scanText(readFileSync(f, 'utf8'), relative(repo, f))) }
   if (seiten) for (const s of seiten.seiten) if (s.html) { res.gescannt.push(s.url); add(scanText(s.html, s.url)) }
   return res
