@@ -74,7 +74,8 @@
       "id": "weg-grundlagen",
       "dateien": [
         "public/tuer/bilder/weg/grundlagen.jpg",
-        "public/tuer/bilder/weg/grundlagen.webp"
+        "public/tuer/bilder/weg/grundlagen.webp",
+        "public/social/tag04.jpg"
       ],
       "verwendung": "Tür, Kennenlern-Weg: Motiv „Grundlagen“",
       "fotograf": "Or Hakim",
@@ -88,7 +89,8 @@
       "id": "weg-sparen",
       "dateien": [
         "public/tuer/bilder/weg/sparen.jpg",
-        "public/tuer/bilder/weg/sparen.webp"
+        "public/tuer/bilder/weg/sparen.webp",
+        "public/social/tag09.jpg"
       ],
       "verwendung": "Tür, Kennenlern-Weg: Motiv „Sparen“",
       "fotograf": "Edmond Ihoeghian",
@@ -186,7 +188,8 @@
       "id": "weg-vorbei",
       "dateien": [
         "public/tuer/bilder/weg/vorbei.jpg",
-        "public/tuer/bilder/weg/vorbei.webp"
+        "public/tuer/bilder/weg/vorbei.webp",
+        "public/social/tag06.jpg"
       ],
       "verwendung": "Tür, Kennenlern-Weg: Motiv „Vorbeikommen“",
       "fotograf": "Martin Podsiad",
@@ -200,7 +203,8 @@
       "id": "weg-anpacken",
       "dateien": [
         "public/tuer/bilder/weg/anpacken.jpg",
-        "public/tuer/bilder/weg/anpacken.webp"
+        "public/tuer/bilder/weg/anpacken.webp",
+        "public/social/tag08.jpg"
       ],
       "verwendung": "Tür, Kennenlern-Weg: Motiv „Anpacken“",
       "fotograf": "Nate Johnston",
@@ -214,7 +218,8 @@
       "id": "weg-folgen",
       "dateien": [
         "public/tuer/bilder/weg/folgen.jpg",
-        "public/tuer/bilder/weg/folgen.webp"
+        "public/tuer/bilder/weg/folgen.webp",
+        "public/social/tag02.jpg"
       ],
       "verwendung": "Tür, Kennenlern-Weg: Motiv „Folgen“",
       "fotograf": "Ashim D’Silva",
@@ -227,7 +232,8 @@
     {
       "id": "kosten-feld",
       "dateien": [
-        "public/images/kosten-feld.jpg"
+        "public/images/kosten-feld.jpg",
+        "public/social/tag05.jpg"
       ],
       "verwendung": "Seite „Kosten“, Kopfbild",
       "fotograf": "Jill Dimond",
