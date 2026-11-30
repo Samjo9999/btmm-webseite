@@ -1,13 +1,12 @@
 import type { Metadata } from 'next'
 import Image from 'next/image'
-import { ExternalLink } from 'lucide-react'
 import { HeroImageLightbox } from '@/components/HeroImageLightbox'
 
 export const dynamic = 'force-dynamic'
 
 export const metadata: Metadata = {
   title: 'Die BtMM-App – Back to Meaning Maximization',
-  description: 'Die BtMM-App ist der digitale Workspace von BtMM. Login unter app.b-t-m-m.com.',
+  description: 'Die BtMM-App ist der digitale Workspace von BtMM. Kommt bald.',
 }
 
 // Nutzer 20.11.2026: nur Link zur App und kurze Beschreibung, keine Funktionsliste.
@@ -42,15 +41,7 @@ export default async function AppPage() {
         <p style={{ color: 'var(--btb-creme)', opacity: 0.85, lineHeight: 1.75, maxWidth: 520, margin: '0 auto 2rem' }}>
           Die BtMM-App ist der digitale Workspace von BtMM.
         </p>
-        <a
-          href="https://app.b-t-m-m.com"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="btn-primary"
-          style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem' }}
-        >
-          Zur App <ExternalLink size={16} />
-        </a>
+        <p style={{ fontWeight: 700, color: 'var(--btb-creme)' }}>Kommt bald.</p>
       </div>
     </section>
   )

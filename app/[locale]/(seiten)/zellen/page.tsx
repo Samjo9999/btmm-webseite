@@ -12,27 +12,17 @@ export const metadata: Metadata = {
   description: 'Entdecke die BtMM-Zellen rund um die Welt. Lokale Gemeinschaften, ein gemeinsames System.',
 }
 
-// Sample cell data — in production, this would come from a database
+// Von Hand gepflegt, noch nicht an die App angebunden (Tabelle `cells`).
 const cells = [
   {
     id: 1,
     name: 'Freiburg (Gründungszelle)',
     location: 'Freiburg im Breisgau, Deutschland',
     coordinates: { lat: 48.0021, lon: 7.8421 },
-    members: 4,
-    focus: ['Körperarbeit', 'Handwerk', 'Beratung'],
-    status: 'aktiv',
-    color: 'var(--btb-rot)',
-  },
-  {
-    id: 2,
-    name: 'Berlin (Gründungsvorbereitung)',
-    location: 'Berlin, Deutschland',
-    coordinates: { lat: 52.5200, lon: 13.4050 },
-    members: 0,
-    focus: ['Bildung', 'Technologie'],
+    members: 1,
+    focus: ['Körperarbeit'],
     status: 'planung',
-    color: 'var(--btb-blau)',
+    color: 'var(--btb-rot)',
   },
 ]
 
