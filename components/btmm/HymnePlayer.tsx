@@ -1,5 +1,6 @@
 'use client'
 import { useEffect, useRef, useState } from 'react'
+import { Pause, Play } from 'lucide-react'
 
 /** Hymne auf der Mitmachen-Seite. Browser blockieren Ton ohne Klick meist (Autoplay-Regel):
  *  Wir versuchen es beim Aufruf, bei Blockierung bleibt ein gut sichtbarer Abspielen-Knopf. */
@@ -24,8 +25,10 @@ export function HymnePlayer({ titel = 'Die Hymne', hinweis = 'Back to Balance �
   return (
     <div className="btmm-hymne" style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '1rem', padding: '1rem 1.25rem', border: '1px solid rgba(0,0,0,0.12)', borderRadius: 12, background: 'rgba(255,255,255,0.6)' }}>
       <button type="button" onClick={umschalten} aria-label={laeuft ? 'Hymne anhalten' : 'Hymne abspielen'}
-        style={{ width: 52, height: 52, borderRadius: '50%', border: 'none', cursor: 'pointer', fontSize: 22, background: '#7a3c8a', color: '#fff', boxShadow: blockiert ? '0 0 0 6px rgba(122,60,138,0.25)' : 'none' }}>
-        {laeuft ? '❚❚' : '▶'}
+        style={{ width: 52, height: 52, borderRadius: '50%', border: 'none', cursor: 'pointer', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', background: '#7a3c8a', color: '#fff', boxShadow: blockiert ? '0 0 0 6px rgba(122,60,138,0.25)' : 'none' }}>
+        {laeuft
+          ? <Pause size={24} color="currentColor" fill="currentColor" aria-hidden="true" />
+          : <Play size={24} color="currentColor" fill="currentColor" aria-hidden="true" style={{ marginLeft: 3 }} />}
       </button>
       <div style={{ flex: '1 1 220px' }}>
         <strong>{titel}</strong>
