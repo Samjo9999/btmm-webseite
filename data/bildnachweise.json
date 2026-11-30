@@ -1,5 +1,5 @@
 {
-  "stand": "27.11.2026",
+  "stand": "30.11.2026",
   "lizenzUrl": "https://unsplash.com/license",
   "eigene": [
     {
@@ -412,6 +412,54 @@
       ],
       "verwendung": "Tür, Eingangsbild (Holztür); das Logo ist Teil der Grafik",
       "hinweis": "Grafik der Eingangstür, erstellt mit KI. Die Dateien entsprechen dem Stand vor dem Austausch der Weg- und Kostenbilder (27.11.2026)."
+    },
+    {
+      "id": "hymne1",
+      "dateien": [
+        "public/social/video/hymne1.mp4"
+      ],
+      "verwendung": "Social-Video Hymne 1, nicht auf der Website eingebunden",
+      "hinweis": "Video und Musik mit KI erstellt."
+    },
+    {
+      "id": "hymne2",
+      "dateien": [
+        "public/social/video/hymne2.mp4"
+      ],
+      "verwendung": "Social-Video Hymne 2, nicht auf der Website eingebunden",
+      "hinweis": "Video und Musik mit KI erstellt."
+    },
+    {
+      "id": "hymne2b",
+      "dateien": [
+        "public/social/video/hymne2b.mp4"
+      ],
+      "verwendung": "Social-Video Hymne 2b, nicht auf der Website eingebunden",
+      "hinweis": "Video und Musik mit KI erstellt."
+    },
+    {
+      "id": "hymne3",
+      "dateien": [
+        "public/social/video/hymne3.mp4"
+      ],
+      "verwendung": "Social-Video Hymne 3, nicht auf der Website eingebunden",
+      "hinweis": "Video und Musik mit KI erstellt."
+    },
+    {
+      "id": "hymne4",
+      "dateien": [
+        "public/social/video/hymne4.mp4"
+      ],
+      "verwendung": "Social-Video Hymne 4, nicht auf der Website eingebunden",
+      "hinweis": "Video und Musik mit KI erstellt."
+    },
+    {
+      "id": "hymne-audio",
+      "dateien": [
+        "public/audio/hymne.mp3"
+      ],
+      "verwendung": "Hymne, Abspieler auf der Seite Mitmachen; die Social-Videos nutzen Ausschnitte derselben Musik",
+      "hinweis": "Musik mit KI erstellt."
     }
   ]
 }

@@ -54,5 +54,8 @@
     "ru": "Русский",
     "ja": "日本語",
     "fr": "Français"
+  },
+  "hymne": {
+    "kiHinweisMusik": "音乐由人工智能制作"
   }
 }
