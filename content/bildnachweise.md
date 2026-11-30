@@ -9,18 +9,18 @@ Diese Datei wird aus `data/bildnachweise.json` erzeugt (`node scripts/bildnachwe
 | Datei | Fotograf | Quelle-URL | Lizenz | Abrufdatum |
 | --- | --- | --- | --- | --- |
 | `public/tuer/bilder/weg/arbeiten.jpg`<br>`public/tuer/bilder/weg/arbeiten.webp` | Craft Kitties | https://unsplash.com/photos/person-marking-wooden-board-with-pencil-GfYA6q5ESLI | Unsplash-Lizenz | 27.11.2026 |
-| `public/tuer/bilder/weg/grundlagen.jpg`<br>`public/tuer/bilder/weg/grundlagen.webp` | Or Hakim | https://unsplash.com/photos/a-group-of-people-eating-food-88mx2LvjTbA | Unsplash-Lizenz | 27.11.2026 |
-| `public/tuer/bilder/weg/sparen.jpg`<br>`public/tuer/bilder/weg/sparen.webp` | Edmond Ihoeghian | https://unsplash.com/photos/person-in-white-long-sleeve-shirt-holding-green-cucumber-KYVFM4T5WdE | Unsplash-Lizenz | 27.11.2026 |
+| `public/tuer/bilder/weg/grundlagen.jpg`<br>`public/tuer/bilder/weg/grundlagen.webp`<br>`public/social/tag04.jpg` | Or Hakim | https://unsplash.com/photos/a-group-of-people-eating-food-88mx2LvjTbA | Unsplash-Lizenz | 27.11.2026 |
+| `public/tuer/bilder/weg/sparen.jpg`<br>`public/tuer/bilder/weg/sparen.webp`<br>`public/social/tag09.jpg` | Edmond Ihoeghian | https://unsplash.com/photos/person-in-white-long-sleeve-shirt-holding-green-cucumber-KYVFM4T5WdE | Unsplash-Lizenz | 27.11.2026 |
 | `public/tuer/bilder/weg/wohnen.jpg`<br>`public/tuer/bilder/weg/wohnen.webp` | Steve Adams | https://unsplash.com/photos/yellow-flowers-on-the-garden-bY_q4VodUc0 | Unsplash-Lizenz | 27.11.2026 |
 | `public/tuer/bilder/weg/skeptisch.jpg`<br>`public/tuer/bilder/weg/skeptisch.webp` | Harshit Suryawanshi | https://unsplash.com/photos/a-magnifying-glass-sitting-on-top-of-an-open-book--LgSTma8GJs | Unsplash-Lizenz | 27.11.2026 |
 | `public/tuer/bilder/weg/dokumente.jpg`<br>`public/tuer/bilder/weg/dokumente.webp` | Babak Eshaghian | https://unsplash.com/photos/pens-on-paper-on-wooden-table-PdlPX0WcWHA | Unsplash-Lizenz | 27.11.2026 |
 | `public/tuer/bilder/weg/sinn.jpg`<br>`public/tuer/bilder/weg/sinn.webp` | Claudia Salini | https://unsplash.com/photos/yellow-string-lights-during-night-time-e5Ej96TifZk | Unsplash-Lizenz | 27.11.2026 |
 | `public/tuer/bilder/weg/gruenden.jpg`<br>`public/tuer/bilder/weg/gruenden.webp` | Blake Wisz | https://unsplash.com/photos/a-person-holding-a-plant-in-a-garden-Eg2LI9_3UMQ | Unsplash-Lizenz | 27.11.2026 |
 | `public/tuer/bilder/weg/freiburg.jpg`<br>`public/tuer/bilder/weg/freiburg.webp` | Shalev Cohen | https://unsplash.com/photos/a-group-of-people-sitting-outside-ycf-clT7Nho | Unsplash-Lizenz | 27.11.2026 |
-| `public/tuer/bilder/weg/vorbei.jpg`<br>`public/tuer/bilder/weg/vorbei.webp` | Martin Podsiad | https://unsplash.com/photos/a-couple-of-people-that-are-standing-on-some-steps-CqNMyQ_pvQo | Unsplash-Lizenz | 27.11.2026 |
-| `public/tuer/bilder/weg/anpacken.jpg`<br>`public/tuer/bilder/weg/anpacken.webp` | Nate Johnston | https://unsplash.com/photos/a-group-of-men-working-on-a-project-TltGIe9PK4Y | Unsplash-Lizenz | 27.11.2026 |
-| `public/tuer/bilder/weg/folgen.jpg`<br>`public/tuer/bilder/weg/folgen.webp` | Ashim D’Silva | https://unsplash.com/photos/people-walking-on-forest-during-daytime-oRuqQX_kFDA | Unsplash-Lizenz | 27.11.2026 |
-| `public/images/kosten-feld.jpg` | Jill Dimond | https://unsplash.com/photos/the-sun-is-shining-over-a-field-of-tall-grass-DzD5N4sghlc | Unsplash-Lizenz | 27.11.2026 |
+| `public/tuer/bilder/weg/vorbei.jpg`<br>`public/tuer/bilder/weg/vorbei.webp`<br>`public/social/tag06.jpg` | Martin Podsiad | https://unsplash.com/photos/a-couple-of-people-that-are-standing-on-some-steps-CqNMyQ_pvQo | Unsplash-Lizenz | 27.11.2026 |
+| `public/tuer/bilder/weg/anpacken.jpg`<br>`public/tuer/bilder/weg/anpacken.webp`<br>`public/social/tag08.jpg` | Nate Johnston | https://unsplash.com/photos/a-group-of-men-working-on-a-project-TltGIe9PK4Y | Unsplash-Lizenz | 27.11.2026 |
+| `public/tuer/bilder/weg/folgen.jpg`<br>`public/tuer/bilder/weg/folgen.webp`<br>`public/social/tag02.jpg` | Ashim D’Silva | https://unsplash.com/photos/people-walking-on-forest-during-daytime-oRuqQX_kFDA | Unsplash-Lizenz | 27.11.2026 |
+| `public/images/kosten-feld.jpg`<br>`public/social/tag05.jpg` | Jill Dimond | https://unsplash.com/photos/the-sun-is-shining-over-a-field-of-tall-grass-DzD5N4sghlc | Unsplash-Lizenz | 27.11.2026 |
 
 Verwendung und Bearbeitung:
 
