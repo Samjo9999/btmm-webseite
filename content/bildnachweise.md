@@ -1,6 +1,6 @@
 # Bildnachweise
 
-Stand 27.11.2026. Die Fotos stehen unter der Unsplash-Lizenz (https://unsplash.com/license): kostenlos nutzbar, auch gewerblich, ohne Namensnennungspflicht. Wir nennen die Fotografinnen und Fotografen trotzdem. Es handelt sich um echte Fotos. Die Grafik der Eingangstür wurde mit KI erstellt.
+Stand 30.11.2026. Die Fotos stehen unter der Unsplash-Lizenz (https://unsplash.com/license): kostenlos nutzbar, auch gewerblich, ohne Namensnennungspflicht. Wir nennen die Fotografinnen und Fotografen trotzdem. Es handelt sich um echte Fotos. Die Grafik der Eingangstür wurde mit KI erstellt. Video und Musik der Hymne wurden ebenfalls mit KI erstellt.
 
 Diese Datei wird aus `data/bildnachweise.json` erzeugt (`node scripts/bildnachweise-md.mjs`). Nicht von Hand ändern.
 
@@ -38,13 +38,21 @@ Verwendung und Bearbeitung:
 - weg-folgen: Tür, Kennenlern-Weg: Motiv „Folgen“. Veröffentlicht auf Unsplash am 28.04.2016. Zuschnitt auf 16:9, auf 1280×720 verkleinert, komprimiert.
 - kosten-feld: Seite „Kosten“, Kopfbild. Veröffentlicht auf Unsplash am 30.08.2024. Zuschnitt auf 16:9, auf 1920×1080 verkleinert, komprimiert.
 
-## Grafik der Eingangstür
+## Mit KI erstellt
 
 Die Grafik der Eingangstür (Holztür) wurde mit KI erstellt. Sie bleibt in der Fassung, die vor dem Austausch der Weg- und Kostenbilder im Einsatz war. Das Logo ist Teil der Grafik.
+
+Die Hymne-Videos (Bild und Ton) und die Hymne-Datei (Musik) wurden mit KI erstellt. Die Social-Videos sind nicht auf der Website eingebunden; die Musik läuft auf der Seite Mitmachen.
 
 | Datei | Hinweis |
 | --- | --- |
 | `public/tuer/bilder/holz/desktop-links.jpg`<br>`public/tuer/bilder/holz/desktop-links.webp`<br>`public/tuer/bilder/holz/desktop-rechts.jpg`<br>`public/tuer/bilder/holz/desktop-rechts.webp`<br>`public/tuer/bilder/holz/mobil-links.jpg`<br>`public/tuer/bilder/holz/mobil-links.webp`<br>`public/tuer/bilder/holz/mobil-rechts.jpg`<br>`public/tuer/bilder/holz/mobil-rechts.webp` | Grafik der Eingangstür, erstellt mit KI. Die Dateien entsprechen dem Stand vor dem Austausch der Weg- und Kostenbilder (27.11.2026). |
+| `public/social/video/hymne1.mp4` | Video und Musik mit KI erstellt. |
+| `public/social/video/hymne2.mp4` | Video und Musik mit KI erstellt. |
+| `public/social/video/hymne2b.mp4` | Video und Musik mit KI erstellt. |
+| `public/social/video/hymne3.mp4` | Video und Musik mit KI erstellt. |
+| `public/social/video/hymne4.mp4` | Video und Musik mit KI erstellt. |
+| `public/audio/hymne.mp3` | Musik mit KI erstellt. |
 
 ## Eigene Bilder und Marke
 

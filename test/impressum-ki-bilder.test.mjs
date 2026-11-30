@@ -15,9 +15,10 @@ test('Impressum: Bildnachweis mit Unsplash-Hinweis, Fotografen-Liste und Hinweis
   const koerper = src.indexOf('<h3>Hinweis zur Körperarbeit</h3>')
   assert.ok(urheber > 0 && hinweis > urheber && hinweis < koerper)
   assert.match(src, /id="bildnachweise"/)
-  assert.match(src, /Fotos: Unsplash, freie Lizenz\. Fotografinnen und Fotografen siehe Bildnachweise unten\. Die Grafik der Eingangstür wurde mit KI erstellt\./)
+  assert.match(src, /Fotos: Unsplash, freie Lizenz\. Fotografinnen und Fotografen siehe Bildnachweise unten\. Die Grafik der Eingangstür wurde mit KI erstellt\. Mit KI erstellt sind außerdem Bilder, Videos und Musik: Video und Musik der Hymne\./)
   assert.match(src, /BILD_HINWEIS\[locale\]/)
   assert.match(src, /bildnachweise\.fotos\.map/)
+  assert.match(src, /bildnachweise\.ki\.map/)
 })
 
 test('Impressum: in allen 11 Sprachen Unsplash-Fotos und Hinweis, dass die Eingangstür mit KI erstellt wurde', () => {

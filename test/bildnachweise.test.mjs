@@ -8,21 +8,21 @@ import { bildnachweiseMd } from '../scripts/bildnachweise-md.mjs'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 const d = JSON.parse(readFileSync(join(root, 'data/bildnachweise.json'), 'utf8'))
-const BILD = /\.(jpe?g|png|webp|gif|avif)$/i
+const MEDIEN = /\.(jpe?g|png|webp|gif|avif|mp4|mp3)$/i
 
 function dateien(dir) {
   const out = []
   for (const n of readdirSync(dir)) {
     const p = join(dir, n)
     if (statSync(p).isDirectory()) out.push(...dateien(p))
-    else if (BILD.test(n)) out.push(relative(root, p).split('\\').join('/'))
+    else if (MEDIEN.test(n)) out.push(relative(root, p).split('\\').join('/'))
   }
   return out
 }
 
 const erfasst = new Set([...d.fotos.flatMap((f) => f.dateien), ...d.eigene.map((e) => e.datei), ...d.ki.flatMap((k) => k.dateien)])
 
-test('jedes Bild unter public/ (außer public/vorschau) hat einen Bildnachweis-Eintrag', () => {
+test('jedes Bild und Medium (auch mp4/mp3) unter public/ (außer public/vorschau) hat einen Bildnachweis-Eintrag', () => {
   const alle = dateien(join(root, 'public')).filter((f) => !f.startsWith('public/vorschau/'))
   assert.ok(alle.length > 30)
   const fehlend = alle.filter((f) => !erfasst.has(f))
@@ -88,6 +88,19 @@ test('kosten-feld: Pfad in der Seite ist heil und die Datei existiert', () => {
   const s = readFileSync(join(root, 'app/[locale]/kosten/page.tsx'), 'utf8')
   assert.match(s, /\/images\/kosten-feld\.jpg/)
   assert.doesNotMatch(s, /\/images\/\.jpg/)
+})
+
+test('Hymne-Videos und Hymne-MP3 sind als KI-Inhalte nachgewiesen', () => {
+  for (const id of ['hymne1', 'hymne2', 'hymne2b', 'hymne3', 'hymne4']) {
+    const k = d.ki.find((x) => x.id === id)
+    assert.ok(k, id)
+    assert.deepEqual(k.dateien, [`public/social/video/${id}.mp4`])
+    assert.match(k.hinweis, /Video und Musik mit KI erstellt/)
+  }
+  const audio = d.ki.find((x) => x.id === 'hymne-audio')
+  assert.ok(audio)
+  assert.deepEqual(audio.dateien, ['public/audio/hymne.mp3'])
+  assert.match(audio.hinweis, /Musik mit KI erstellt/)
 })
 
 test('content/bildnachweise.md ist aus data/bildnachweise.json erzeugt und aktuell', () => {
