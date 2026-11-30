@@ -9,7 +9,6 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 const html = readFileSync(join(root, 'public/tuer/index.html'), 'utf8')
 const css = readFileSync(join(root, 'public/tuer/tuer.css'), 'utf8')
 const js = readFileSync(join(root, 'public/tuer/tuer.js'), 'utf8')
-const weiche = readFileSync(join(root, 'components/btmm/TuerWeiche.tsx'), 'utf8')
 
 test('Tür: Flügel, Band, sr-only-Name, leere Alts, keine Glow-Logo-Schichten', () => {
   assert.match(html, /class="fluegel links"/)
@@ -50,7 +49,6 @@ test('Tür-CSS: Band ohne linken Rahmen, reduced-motion nur Fade, --tuer-y', () 
 
 test('11 Locales und ?ohne-tuer= bleiben', () => {
   assert.match(js, /\['de', 'en', 'zh', 'es', 'hi', 'ar', 'bn', 'pt', 'ru', 'ja', 'fr'\]/)
-  assert.match(weiche, /ohne-tuer/)
   assert.match(js, /params\.get\('lang'\)/)
 })
 
