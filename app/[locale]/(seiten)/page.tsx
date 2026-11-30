@@ -50,7 +50,7 @@ export default async function HomePage({ params: { locale } }: { params: { local
           alt="Wald – ein hoch vernetztes Ökosystem"
         />
         <div className="hero-text btmm-start-hero" style={{ position: 'relative', maxWidth: 740, zIndex: 2 }}>
-          <div className="btmm-logo-nebel" style={{ marginBottom: '1.5rem', isolation: 'isolate' }}>
+          <div className="btmm-logo-nebel" style={{ marginBottom: '1rem', isolation: 'isolate' }}>
             <LogoLightbox
               src="/logo-glow-schrift-weiss.png"
               alt={`${BRAND_FULL} Logo`}
@@ -77,10 +77,10 @@ export default async function HomePage({ params: { locale } }: { params: { local
 
           <h1 style={{
             fontFamily: 'var(--font-garamond)',
-            fontSize: 'clamp(2.2rem, 6vw, 4rem)',
+            fontSize: 'clamp(2rem, 5vw, 3.3rem)',
             fontWeight: 700,
             color: 'var(--btmm-logo-text-glow, #faf9f9)',
-            marginBottom: '1rem',
+            marginBottom: '0.9rem',
             lineHeight: 1.1,
             textShadow: '0 2px 16px rgba(0,0,0,0.7), 0 1px 4px rgba(0,0,0,0.5)',
           }}>
