@@ -190,6 +190,7 @@ a{color:var(--lila)}
 .ki-hinweis{margin:0 0 8px;font-size:15px;line-height:1.35;color:var(--grau);border-left:3px solid var(--lila2);padding:4px 0 4px 10px}
 .ki-start{display:flex;justify-content:center;margin:4px 0 10px}
 .ki-start .knopf{min-height:44px}
+.ki-weg .ki-lieber-nicht{min-height:44px;min-width:44px}
 .ki-weg{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center;margin:0 0 10px}
 .ki-weg .knopf{min-height:44px}
 .ki-links{display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:center;width:100%;font-size:16px}

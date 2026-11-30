@@ -1,7 +1,9 @@
 /**
  * Gesprächsregeln der Tür-KI nach der Modell-Antwort:
- * klare Absicht sofort bedienen, höchstens eine Rückfrage, keine Floskel-Entschuldigungen,
+ * klare Absicht sofort bedienen, keine Floskel-Entschuldigungen,
  * schon die erste Antwort enthält einen internen Link (Standard: Einführung).
+ * Gesprächsleitfaden (30.11.2026): genau eine Frage pro Antwort; persönliche Fragen
+ * (Alter, Wohnort, Beruf) tragen beim ersten Mal einen Freiwilligkeitshinweis.
  */
 import type { TuerSprache } from './konfig.ts'
 import { ersteWeiterleitung, hatInternenLink } from './links.ts'
@@ -63,15 +65,101 @@ export function anzahlRueckfragen(verlauf: { rolle: string; text: string }[]): n
   return verlauf.filter((n) => n.rolle === 'assistant' && hatRueckfrage(n.text)).length
 }
 
+/** Erneute Frage nach dem Interesse (nach klarer Absicht unerwünscht). */
+const INTERESSE_FRAGE = /was interessiert sie|was m[öo]chten sie (genau|besonders|noch)|wof[üu]r interessieren sie sich|what (are you|interests you)|what (exactly |else )?would you like to know|qu.est-ce qui vous int[ée]resse|qu[ée] le interesa/i
+
+/** Fragesätze (ohne Markdown-Links, die keine Fragezeichen enthalten). */
+const FRAGESATZ = /[^.!?？؟。\n]*[?？؟]/g
+
+/** Höchstens eine Frage pro Antwort: alle Fragesätze außer dem letzten entfernen. */
+export function begrenzeAufEineFrage(text: string): string {
+  const t = String(text || '')
+  const fragen = t.match(FRAGESATZ) || []
+  if (fragen.length <= 1) return t.trim()
+  let rest = fragen.length - 1
+  const ohne = t.replace(FRAGESATZ, (z) => {
+    if (rest > 0) { rest--; return '' }
+    return z
+  })
+  return ohne.replace(/[ \t]{2,}/g, ' ').replace(/^\s+/, '').replace(/\s+([.!?])/g, '$1').trim()
+}
+
+export function anzahlFragen(text: string): number {
+  return (String(text || '').match(FRAGESATZ) || []).length
+}
+
+/** Persönliche Leitfaden-Fragen (Alter, Wohnort, Beruf/Leben), erkannt für Deutsch und Englisch. */
+const PERSOENLICHE_FRAGE: Partial<Record<TuerSprache, RegExp>> = {
+  de: /wie alt|ihr(em)? alter|altersgruppe|wo wohnen|wo leben sie|wohnort|in welcher (stadt|region|gegend)|beruf|beruflich|t[äa]tig|arbeiten sie|im leben/i,
+  en: /how old|your age|age group|where do you live|where are you based|which (city|region|area)|your (job|work|profession)|field of work|do for a living|in life/i,
+}
+const FREIWILLIG_MARKER = /nicht sagen|freiwillig|[üu]berspringen|wenn sie m[öo]chten|wenn sie wollen|optional|skip|rather not say|don'?t have to|only if you (want|like)|if you like/i
+
+export const FREIWILLIG_SATZ: Record<TuerSprache, string> = {
+  de: 'Die Frage ist freiwillig: Sie können sie überspringen oder „Lieber nicht sagen“ antworten.',
+  en: "This question is optional: you can skip it or answer \"I'd rather not say\".",
+  fr: 'Cette question est facultative : vous pouvez la passer ou répondre « Je préfère ne pas le dire ».',
+  es: 'La pregunta es voluntaria: puede saltarla o responder «Prefiero no decirlo».',
+  pt: 'A pergunta é facultativa: pode saltá-la ou responder «Prefiro não dizer».',
+  ru: 'Вопрос необязательный: его можно пропустить или ответить «Предпочитаю не говорить».',
+  ar: 'السؤال اختياري: يمكنكم تخطيه أو الإجابة «أفضّل ألا أقول».',
+  hi: 'यह सवाल वैकल्पिक है: आप इसे छोड़ सकते हैं या „मैं नहीं बताना चाहूँगा“ कह सकते हैं।',
+  bn: 'প্রশ্নটি ঐচ্ছিক: আপনি এটি বাদ দিতে পারেন বা „বলতে চাই না“ লিখতে পারেন।',
+  ja: 'この質問は任意です。飛ばすか「答えたくありません」とお答えください。',
+  zh: '此问题可自愿回答：您可以跳过，或回答“我不想说”。',
+}
+
+/** Hat die Person die Altersgruppe unter 16 genannt? Dann keine weiteren persönlichen Fragen (DS-Auflage 30.11.2026). */
+const UNTER_16 = /unter\s*16|j[üu]nger als 16|under\s*16|younger than 16|moins de 16|menos de 16|младше 16|до 16|أقل من 16|16 से कम|১৬-এর কম|16歳未満|16岁以下|\bich bin (?:[1-9]|1[0-5])(?: jahre)?\b|\bi(?:'m| am) (?:[1-9]|1[0-5])(?: years)?\b|\b(?:[1-9]|1[0-5]) jahre alt\b|\b(?:[1-9]|1[0-5]) years old\b/i
+
+export function istUnter16(verlauf: { rolle: string; text: string }[]): boolean {
+  return verlauf.some((n) => n.rolle === 'user' && UNTER_16.test(String(n.text || '')))
+}
+
+export function istPersoenlicheFrage(frage: string, sprache: TuerSprache): boolean {
+  const re = PERSOENLICHE_FRAGE[sprache]
+  return !!re && re.test(String(frage || ''))
+}
+
+/**
+ * Stellt die Antwort eine persönliche Frage und kam im Verlauf noch kein Freiwilligkeitshinweis vor,
+ * wird der Hinweis direkt an die Frage angehängt.
+ */
+export function ergaenzeFreiwilligkeit(
+  text: string,
+  verlauf: { rolle: string; text: string }[],
+  sprache: TuerSprache,
+): string {
+  const fragen = String(text || '').match(FRAGESATZ) || []
+  const frage = fragen[fragen.length - 1]
+  if (!frage || !istPersoenlicheFrage(frage, sprache)) return text
+  if (FREIWILLIG_MARKER.test(text)) return text
+  if (verlauf.some((n) => n.rolle === 'assistant' && FREIWILLIG_MARKER.test(n.text))) return text
+  const satz = FREIWILLIG_SATZ[sprache] || FREIWILLIG_SATZ.de
+  const i = text.lastIndexOf(frage) + frage.length
+  return (text.slice(0, i) + ' ' + satz + text.slice(i)).trim()
+}
+
 export function sichereDirektlieferung(
   antwort: string,
   verlauf: { rolle: string; text: string }[],
   sprache: TuerSprache,
 ): { text: string; weiterleitung?: string } {
-  let text = entferneFloskeln(antwort)
-  const klar = hatKlareAbsicht(verlauf)
-  const schonGefragt = anzahlRueckfragen(verlauf) >= 1
-  if ((klar || schonGefragt) && hatRueckfrage(text)) text = entferneSchlussfrage(text)
+  let text = begrenzeAufEineFrage(entferneFloskeln(antwort))
+  // #76: Nach klarer Absicht (mehr erfahren, Link) keine erneute Frage nach dem Interesse.
+  if (hatKlareAbsicht(verlauf)) {
+    const fragen = text.match(FRAGESATZ) || []
+    const letzte = fragen[fragen.length - 1]
+    if (letzte && INTERESSE_FRAGE.test(letzte)) text = entferneSchlussfrage(text)
+  }
+  // Unter 16: persönliche Frage am Ende entfernen.
+  if (istUnter16(verlauf)) {
+    const fragen = text.match(FRAGESATZ) || []
+    const letzte = fragen[fragen.length - 1]
+    if (letzte && istPersoenlicheFrage(letzte, sprache)) text = text.replace(letzte, '').replace(/[ \t]{2,}/g, ' ').trim()
+  } else {
+    text = ergaenzeFreiwilligkeit(text, verlauf, sprache)
+  }
   if (!hatInternenLink(text)) {
     const satz = STANDARD_LINK_SATZ[sprache] || STANDARD_LINK_SATZ.de
     text = text ? (text.replace(/[.!?]?$/, (z) => z || '.') + ' ' + satz) : satz

@@ -181,9 +181,20 @@
     return li;
   }
 
+  // DS-Auflage 30.11.2026: jede Frage freiwillig, Knopf „Lieber nicht sagen“ unter einer KI-Frage.
+  function letzteKiFrage() {
+    var n = st.nachrichten[st.nachrichten.length - 1];
+    return !!(n && n.rolle === 'assistant' && /[?\uFF1F\u061F]/.test(n.text));
+  }
   function wegLeiste(mitLinks, weiter) {
     var box = $('ki-weg');
     box.innerHTML = '';
+    if (!mitLinks && K.lieberNicht && letzteKiFrage()) {
+      var skip = document.createElement('button');
+      skip.type = 'button'; skip.className = 'knopf zweit ki-lieber-nicht'; skip.textContent = K.lieberNicht;
+      skip.addEventListener('click', function () { senden(K.lieberNicht); });
+      box.appendChild(skip);
+    }
     if (weiter) {
       var a = document.createElement('a');
       a.className = 'knopf'; a.href = BASIS + weiter; a.textContent = linkTitel(weiter);
