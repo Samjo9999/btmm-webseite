@@ -17,3 +17,16 @@ test('HymnePlayer: Knopf nennt per aria-label die naechste Aktion (kein zusaetzl
   assert.match(src, /aria-label=\{laeuft \? 'Hymne anhalten' : 'Hymne abspielen'\}/)
   assert.doesNotMatch(src, /aria-pressed/)
 })
+
+test('HymnePlayer: sichtbarer KI-Hinweis aus messages/common in allen 11 Sprachen', () => {
+  assert.match(src, /useTranslations\('common'\)/)
+  assert.match(src, /t\('hymne\.kiHinweisMusik'\)/)
+  assert.match(src, /className="btmm-hymne-ki"/)
+  const locales = ['de', 'en', 'fr', 'es', 'pt', 'ru', 'ar', 'hi', 'bn', 'ja', 'zh']
+  const de = JSON.parse(readFileSync(join(root, 'messages/de/common.json'), 'utf8'))
+  assert.equal(de.hymne.kiHinweisMusik, 'Musik mit KI erstellt')
+  for (const l of locales) {
+    const m = JSON.parse(readFileSync(join(root, `messages/${l}/common.json`), 'utf8'))
+    assert.ok(m.hymne?.kiHinweisMusik && m.hymne.kiHinweisMusik.length > 3, l)
+  }
+})
