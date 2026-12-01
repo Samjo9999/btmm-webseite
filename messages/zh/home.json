@@ -29,16 +29,9 @@
     "cta": "探索服务"
   },
   "app_teaser": {
-    "titel": "BtMM 应用",
-    "untertitel": "你的社区数字工具",
-    "pool_titel": "Pool",
-    "pool_text": "惠及每位成员的共享资源。",
-    "coins_titel": "BtMM-Coins",
-    "coins_text": "服务的内部结算。Coins 不是货币，也不能兑付为欧元。",
-    "workspace_titel": "工作空间",
-    "workspace_text": "用于项目和协作的共享数字工作空间。",
-    "cta": "探索应用",
-    "hinweis": "仅限成员"
+    "titel": "The BtMM App",
+    "text": "The digital workspace and community space of the planned cooperative. Appointments, messages, hours and shared decisions – in one place.",
+    "cta": "Discover the app"
   },
   "zellen_karte": {
     "titel": "全球 BtMM 细胞组",

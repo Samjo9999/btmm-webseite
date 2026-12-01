@@ -151,8 +151,18 @@ export function Footer() {
               App
             </h4>
             <p style={{ fontSize: '0.875rem', opacity: 0.7, marginBottom: '0.75rem', lineHeight: 1.5 }}>
-              Die BtMM-App für Mitglieder
+              {locale === 'de' ? 'Der digitale Arbeits- und Gemeinschaftsraum von BtMM' : 'The digital workspace and community space of BtMM'}
             </p>
+            <Link
+              href={l('/app')}
+              style={{
+                display: 'block', marginBottom: '0.5rem',
+                color: 'var(--btb-creme)', fontSize: '0.875rem', opacity: 0.75, textDecoration: 'none',
+              }}
+              className="hover:opacity-100"
+            >
+              {locale === 'de' ? 'Die App kennenlernen' : 'Discover the app'}
+            </Link>
             <a
               href="https://app.b-t-m-m.com"
               target="_blank"

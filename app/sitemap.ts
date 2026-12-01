@@ -5,7 +5,7 @@ import { VERTIEFUNGEN } from '@/lib/inhalte/vertiefungen'
 import { slugs as dokumentSlugs } from '@/lib/dokumente-web.mjs'
 import { interessenlisteAktiv } from '@/lib/interessenliste.mjs'
 
-// Öffentliche Seiten (ohne Körperarbeit-Unterseiten, /app und /vorschau).
+// Öffentliche Seiten (ohne Körperarbeit-Unterseiten und /vorschau).
 const PFADE = [
   '',
   '/so-funktionierts',
@@ -21,6 +21,7 @@ const PFADE = [
   '/angebote',
   '/angebote/back-to-balance',
   '/mitmachen',
+  '/app',
   '/gruendung',
   '/zellen',
   '/erfahrungen',

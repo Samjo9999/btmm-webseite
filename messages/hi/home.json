@@ -29,16 +29,9 @@
     "cta": "पेशकशें देखें"
   },
   "app_teaser": {
-    "titel": "BtMM ऐप",
-    "untertitel": "समुदाय के लिए आपका डिजिटल उपकरण",
-    "pool_titel": "Pool",
-    "pool_text": "साझा संसाधन जो हर सदस्य को लाभ पहुँचाते हैं।",
-    "coins_titel": "BtMM-Coins",
-    "coins_text": "सेवाओं का आंतरिक हिसाब। Coins पैसा नहीं हैं और उन्हें यूरो में नहीं चुकाया जा सकता।",
-    "workspace_titel": "कार्यक्षेत्र",
-    "workspace_text": "परियोजनाओं और सहयोग के लिए साझा डिजिटल कार्यक्षेत्र।",
-    "cta": "ऐप खोजें",
-    "hinweis": "केवल सदस्यों के लिए"
+    "titel": "The BtMM App",
+    "text": "The digital workspace and community space of the planned cooperative. Appointments, messages, hours and shared decisions – in one place.",
+    "cta": "Discover the app"
   },
   "zellen_karte": {
     "titel": "दुनिया भर में BtMM सेल",

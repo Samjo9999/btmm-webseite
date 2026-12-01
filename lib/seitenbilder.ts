@@ -8,4 +8,5 @@ export const SEITENBILDER: Record<string, string> = {
   offeneFragen: b('skeptisch'),
   faq: b('freiburg'),
   mitmachen: b('vorbei'),
+  app: b('arbeiten'),
 }

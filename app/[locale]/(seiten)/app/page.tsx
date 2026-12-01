@@ -1,57 +1,72 @@
 import type { Metadata } from 'next'
-import Image from 'next/image'
-import { ExternalLink } from 'lucide-react'
-import { HeroImageLightbox } from '@/components/HeroImageLightbox'
+import Link from 'next/link'
+import { getTranslations, setRequestLocale } from 'next-intl/server'
+import { Building2, Calendar, ClipboardList, Clock, ExternalLink, FileText, MessageCircle, type LucideIcon } from 'lucide-react'
+import { SeitenKopf, Abschnitt, Knopf, WeiterLinks, JsonLd, SeitenRahmen } from '@/components/btmm/Bausteine'
+import { seitenMeta, breadcrumbLd, absUrl, href, ORGANISATION_LD } from '@/lib/seiten'
 
-export const dynamic = 'force-dynamic'
+type P = { params: { locale: string } }
 
-export const metadata: Metadata = {
-  title: 'Die BtMM-App – Back to Meaning Maximization',
-  description: 'Die BtMM-App ist der digitale Workspace von BtMM. Login unter app.b-t-m-m.com.',
+const APP_URL = 'https://app.b-t-m-m.com'
+const APP_MAIL = 'office.btmm@gmail.com'
+
+// Nur diese sechs Funktionen sind in der echten App-Navigation belegt.
+const FUNKTIONEN: { schluessel: string; Icon: LucideIcon }[] = [
+  { schluessel: 'termine', Icon: Calendar },
+  { schluessel: 'nachrichten', Icon: MessageCircle },
+  { schluessel: 'zeiterfassung', Icon: Clock },
+  { schluessel: 'kundenRechnungen', Icon: FileText },
+  { schluessel: 'aufgaben', Icon: ClipboardList },
+  { schluessel: 'zellenAbstimmungen', Icon: Building2 },
+]
+
+export async function generateMetadata({ params: { locale } }: P): Promise<Metadata> {
+  const t = await getTranslations({ locale, namespace: 'app' })
+  return seitenMeta('app', locale, { titel: t('meta.titel'), beschreibung: t('meta.beschreibung') })
 }
 
-// Nutzer 20.11.2026: nur Link zur App und kurze Beschreibung, keine Funktionsliste.
-export default async function AppPage() {
+export default async function Seite({ params: { locale } }: P) {
+  setRequestLocale(locale)
+  const t = await getTranslations({ locale, namespace: 'app' })
   return (
-    <section style={{
-      position: 'relative',
-      overflow: 'hidden',
-      background: '#0a0f1e',
-      padding: '5rem 1.5rem 4rem', textAlign: 'center',
-    }}>
-      <Image
-        src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=1920&q=80"
-        alt="Nebelwald – Technologie trifft Natur"
-        fill
-        style={{ objectFit: 'cover' }}
-        priority
-      />
-      <HeroImageLightbox
-        src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=1920&q=80"
-        alt="Nebelwald – Technologie trifft Natur"
-      />
-      <div className="hero-text" style={{ maxWidth: 680, position: 'relative', zIndex: 2 }}>
-        <h1 style={{
-          fontFamily: 'var(--font-garamond)',
-          fontSize: 'clamp(2.2rem, 4vw, 3.5rem)',
-          color: 'var(--btb-creme)',
-          marginBottom: '1rem',
-        }}>
-          Die BtMM-App
-        </h1>
-        <p style={{ color: 'var(--btb-creme)', opacity: 0.85, lineHeight: 1.75, maxWidth: 520, margin: '0 auto 2rem' }}>
-          Die BtMM-App ist der digitale Workspace von BtMM.
-        </p>
-        <a
-          href="https://app.b-t-m-m.com"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="btn-primary"
-          style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem' }}
-        >
-          Zur App <ExternalLink size={16} />
-        </a>
+    <SeitenRahmen>
+      <JsonLd daten={[ORGANISATION_LD, breadcrumbLd(['start', 'app'], locale),
+        { '@type': 'WebPage', name: t('meta.titel'), url: absUrl('app', locale), description: t('meta.beschreibung') }]} />
+      <SeitenKopf titel={t('h1')} unterzeile={t('unterzeile')}
+        bild="/tuer/bilder/weg/arbeiten.webp" bildAlt={t('bildAlt')} />
+      <div className="btmm-inhalt">
+        <Abschnitt>
+          <p>{t('einleitung')}</p>
+        </Abschnitt>
+        <Abschnitt titel={t('funktionenTitel')}>
+          <div className="btmm-raster">
+            {FUNKTIONEN.map(({ schluessel, Icon }) => (
+              <div key={schluessel} className="btmm-karte">
+                <Icon size={28} color="currentColor" aria-hidden="true" style={{ marginBottom: '0.5rem' }} />
+                <h3>{t(`funktionen.${schluessel}.titel`)}</h3>
+                <p>{t(`funktionen.${schluessel}.text`)}</p>
+              </div>
+            ))}
+          </div>
+        </Abschnitt>
+        <Abschnitt titel={t('zugangTitel')}>
+          <p>{t('zugang')}</p>
+          <p>
+            {t.rich('interesse', {
+              mail: (teile) => <a href={`mailto:${APP_MAIL}`}>{teile}</a>,
+              mitmachen: (teile) => <Link href={href(locale, 'mitmachen')}>{teile}</Link>,
+            })}
+          </p>
+          <p style={{ marginTop: '1.5rem', display: 'flex', flexWrap: 'wrap', gap: '0.75rem' }}>
+            <a href={APP_URL} target="_blank" rel="noopener noreferrer" className="btmm-knopf"
+              style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem' }}>
+              {t('knopfApp')} <ExternalLink size={16} color="currentColor" aria-hidden="true" />
+            </a>
+            <Knopf link={href(locale, 'mitmachen')}>{t('knopfInteresse')}</Knopf>
+          </p>
+        </Abschnitt>
+        <WeiterLinks locale={locale} seiten={['mitmachen', 'faq', 'soFunktionierts']} />
       </div>
-    </section>
+    </SeitenRahmen>
   )
 }

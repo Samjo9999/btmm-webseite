@@ -29,16 +29,9 @@
     "cta": "Исследуй предложения"
   },
   "app_teaser": {
-    "titel": "Приложение BtMM",
-    "untertitel": "Твой цифровой инструмент для сообщества",
-    "pool_titel": "Pool",
-    "pool_text": "Общие ресурсы для всех участников.",
-    "coins_titel": "BtMM-Coins",
-    "coins_text": "Внутренний учёт услуг. Коины — это не деньги, и их нельзя выплатить в евро.",
-    "workspace_titel": "Workspace",
-    "workspace_text": "Цифровое рабочее пространство для проектов.",
-    "cta": "Открыть приложение",
-    "hinweis": "Только для участников"
+    "titel": "The BtMM App",
+    "text": "The digital workspace and community space of the planned cooperative. Appointments, messages, hours and shared decisions – in one place.",
+    "cta": "Discover the app"
   },
   "zellen_karte": {
     "titel": "Ячейки BtMM по всему миру",

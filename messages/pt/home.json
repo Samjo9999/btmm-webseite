@@ -29,16 +29,9 @@
     "cta": "Explorar ofertas"
   },
   "app_teaser": {
-    "titel": "A App BtMM",
-    "untertitel": "A sua ferramenta digital para a comunidade",
-    "pool_titel": "Pool",
-    "pool_text": "Recursos partilhados que beneficiam cada membro.",
-    "coins_titel": "BtMM-Coins",
-    "coins_text": "Contabilização interna de serviços. Os coins não são dinheiro e não podem ser pagos em euros.",
-    "workspace_titel": "Workspace",
-    "workspace_text": "Espaço de trabalho digital partilhado para projetos e colaboração.",
-    "cta": "Descubra a App",
-    "hinweis": "Apenas para membros"
+    "titel": "The BtMM App",
+    "text": "The digital workspace and community space of the planned cooperative. Appointments, messages, hours and shared decisions – in one place.",
+    "cta": "Discover the app"
   },
   "zellen_karte": {
     "titel": "Células BtMM pelo mundo",
