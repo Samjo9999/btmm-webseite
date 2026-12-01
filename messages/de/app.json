@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "titel": "Die BtMM-App – Arbeits- und Gemeinschaftsraum",
+    "beschreibung": "Die BtMM-App ist der digitale Arbeits- und Gemeinschaftsraum der geplanten Genossenschaft BtMM. Termine, Nachrichten, Stunden und Abstimmungen. Login unter app.b-t-m-m.com; neue Konten brauchen einen Einladungscode."
+  },
+  "h1": "Die BtMM-App",
+  "unterzeile": "Der digitale Arbeits- und Gemeinschaftsraum der geplanten Genossenschaft Back to Meaning Maximization.",
+  "einleitung": "Hier planst du die gemeinsame Arbeit, bleibst mit anderen in Verbindung und behältst Termine, Stunden und Aufgaben im Blick. Die App gehört zur geplanten Genossenschaft Back to Meaning Maximization – sie ist der Ort, an dem aus dem Konzept Alltag wird.",
+  "bildAlt": "Handwerkliche Arbeit an einer Holzplatte",
+  "funktionenTitel": "Was du in der App tun kannst",
+  "funktionen": {
+    "termine": { "titel": "Termine", "text": "Du planst Treffen und Termine und siehst sie in einem gemeinsamen Kalender." },
+    "nachrichten": { "titel": "Nachrichten", "text": "Du schreibst mit anderen in der Gemeinschaft, ohne die App zu verlassen." },
+    "zeiterfassung": { "titel": "Zeiterfassung", "text": "Du hältst Arbeitsstunden fest, nachvollziehbar und an einem Ort." },
+    "kundenRechnungen": { "titel": "Kunden und Rechnungen", "text": "Du führst Kundendaten und schreibst Rechnungen direkt in der App." },
+    "aufgaben": { "titel": "Aufgaben", "text": "Du legst Aufgaben an und behältst den Stand der Arbeit im Blick." },
+    "zellenAbstimmungen": { "titel": "Zellen und Abstimmungen", "text": "Du findest deine lokale Gruppe und stimmst über gemeinsame Anliegen ab." }
+  },
+  "zugangTitel": "So kommst du in die App",
+  "zugang": "Bestehende Konten melden sich unter app.b-t-m-m.com wie gewohnt an. Für ein neues Konto brauchst du zurzeit einen Einladungscode.",
+  "interesse": "Wenn du die App nutzen möchtest, schreib uns an <mail>office.btmm@gmail.com</mail> oder trag dein Interesse unter <mitmachen>Mitmachen</mitmachen> ein. Wir sagen dir, wie es weitergeht.",
+  "knopfApp": "Zur App öffnen",
+  "knopfInteresse": "Interesse eintragen"
+}

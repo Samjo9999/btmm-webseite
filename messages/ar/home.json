@@ -29,16 +29,9 @@
     "cta": "استكشف العروض"
   },
   "app_teaser": {
-    "titel": "تطبيق BtMM",
-    "untertitel": "أداتك الرقمية للمجتمع",
-    "pool_titel": "Pool",
-    "pool_text": "موارد مشتركة تعود بالنفع على كل عضو.",
-    "coins_titel": "BtMM-Coins",
-    "coins_text": "تسوية داخلية للخدمات. العملات (Coins) ليست مالاً ولا يمكن دفعها باليورو.",
-    "workspace_titel": "مساحة العمل",
-    "workspace_text": "مساحة عمل رقمية مشتركة للمشاريع والتعاون.",
-    "cta": "اكتشف التطبيق",
-    "hinweis": "للأعضاء فقط"
+    "titel": "The BtMM App",
+    "text": "The digital workspace and community space of the planned cooperative. Appointments, messages, hours and shared decisions – in one place.",
+    "cta": "Discover the app"
   },
   "zellen_karte": {
     "titel": "خلايا BtMM حول العالم",

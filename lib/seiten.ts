@@ -89,6 +89,14 @@ export const SEITEN = {
     kurz: 'Wissen',
     bereich: 'wissen',
   },
+  app: {
+    pfad: '/app',
+    titel: 'Die BtMM-App – Arbeits- und Gemeinschaftsraum',
+    beschreibung:
+      'Die BtMM-App ist der digitale Arbeits- und Gemeinschaftsraum der geplanten Genossenschaft BtMM. Termine, Nachrichten, Stunden und Abstimmungen. Login unter app.b-t-m-m.com; neue Konten brauchen einen Einladungscode.',
+    kurz: 'App',
+    bereich: 'kern',
+  },
   glossar: {
     pfad: '/wissen/glossar',
     titel: 'Glossar – Begriffe von BtMM einfach erklärt',
@@ -121,13 +129,20 @@ export function absUrl(s: SeitenSchluessel, locale = 'de') {
 }
 
 /** Metadata (Titel, Description, Canonical, OpenGraph) aus dem Register */
-export function seitenMeta(s: SeitenSchluessel, locale = 'de'): Metadata {
+export function seitenMeta(
+  s: SeitenSchluessel,
+  locale = 'de',
+  /** Übersetzte Texte (z. B. Englisch), sonst gilt der deutsche Register-Text */
+  text?: { titel: string; beschreibung: string },
+): Metadata {
   const seite = SEITEN[s]
+  const titel = text?.titel ?? seite.titel
+  const beschreibung = text?.beschreibung ?? seite.beschreibung
   return {
-    title: { absolute: `${seite.titel} | ${BRAND_FULL}` },
-    description: seite.beschreibung,
+    title: { absolute: `${titel} | ${BRAND_FULL}` },
+    description: beschreibung,
     alternates: { canonical: absUrl(s, locale) },
-    openGraph: { title: seite.titel, description: seite.beschreibung, url: absUrl(s, locale), locale: 'de_DE' },
+    openGraph: { title: titel, description: beschreibung, url: absUrl(s, locale), locale: 'de_DE' },
   }
 }
 

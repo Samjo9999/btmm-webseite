@@ -29,16 +29,9 @@
     "cta": "サービスを探索"
   },
   "app_teaser": {
-    "titel": "BtMMアプリ",
-    "untertitel": "コミュニティのためのデジタルツール",
-    "pool_titel": "Pool",
-    "pool_text": "全メンバーのための共有リソース。",
-    "coins_titel": "BtMM-Coins",
-    "coins_text": "サービスの内部精算。コインはお金ではなく、ユーロで払い出すことはできません。",
-    "workspace_titel": "Workspace",
-    "workspace_text": "プロジェクトのためのデジタルワークスペース。",
-    "cta": "アプリを見る",
-    "hinweis": "メンバー限定"
+    "titel": "The BtMM App",
+    "text": "The digital workspace and community space of the planned cooperative. Appointments, messages, hours and shared decisions – in one place.",
+    "cta": "Discover the app"
   },
   "zellen_karte": {
     "titel": "世界中のBtMMセル",

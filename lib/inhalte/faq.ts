@@ -48,4 +48,9 @@ export const FAQ: FaqEintrag[] = [
     antwort:
       'BtMM ist noch nicht gegründet, eine Mitgliedschaft ist derzeit nicht möglich. Du kannst uns trotzdem kennenlernen: Schreib an office@b-t-m-m.com.',
   },
+  {
+    frage: 'Wie komme ich zur BtMM-App?',
+    antwort:
+      'Eine kurze Vorstellung der App steht auf der Seite „App“. Die App selbst läuft unter app.b-t-m-m.com. Bestehende Konten melden sich dort wie gewohnt an. Für ein neues Konto brauchst du zurzeit einen Einladungscode. Wenn du die App nutzen möchtest, schreib an office.btmm@gmail.com oder geh auf Mitmachen.',
+  },
 ]

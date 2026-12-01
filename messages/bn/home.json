@@ -29,16 +29,9 @@
     "cta": "পরিষেবাসমূহ আবিষ্কার করুন"
   },
   "app_teaser": {
-    "titel": "BtMM অ্যাপ",
-    "untertitel": "সম্প্রদায়ের জন্য আপনার ডিজিটাল টুল",
-    "pool_titel": "Pool",
-    "pool_text": "যৌথ সম্পদ যা প্রতিটি সদস্যের উপকারে আসে।",
-    "coins_titel": "BtMM-Coins",
-    "coins_text": "সেবার অভ্যন্তরীণ হিসাব। Coins অর্থ নয় এবং ইউরোতে পরিশোধ করা যায় না।",
-    "workspace_titel": "ওয়ার্কস্পেস",
-    "workspace_text": "প্রকল্প ও সহযোগিতার জন্য যৌথ ডিজিটাল কর্মক্ষেত্র।",
-    "cta": "অ্যাপ আবিষ্কার করুন",
-    "hinweis": "শুধুমাত্র সদস্যদের জন্য"
+    "titel": "The BtMM App",
+    "text": "The digital workspace and community space of the planned cooperative. Appointments, messages, hours and shared decisions – in one place.",
+    "cta": "Discover the app"
   },
   "zellen_karte": {
     "titel": "বিশ্বজুড়ে BtMM সেল",

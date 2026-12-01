@@ -30,15 +30,8 @@
   },
   "app_teaser": {
     "titel": "Die BtMM-App",
-    "untertitel": "Dein digitales Werkzeug für die Gemeinschaft",
-    "pool_titel": "Pool",
-    "pool_text": "Gemeinsame Ressourcen, die jedem Mitglied zugutekommen.",
-    "coins_titel": "BtMM-Coins",
-    "coins_text": "Interne Verrechnung von Leistungen. Coins sind kein Geld und nicht in Euro auszahlbar.",
-    "workspace_titel": "Workspace",
-    "workspace_text": "Gemeinsamer digitaler Arbeitsraum für Projekte und Zusammenarbeit.",
-    "cta": "App entdecken",
-    "hinweis": "Nur für Mitglieder"
+    "text": "Der digitale Arbeits- und Gemeinschaftsraum der geplanten Genossenschaft. Termine, Nachrichten, Stunden und gemeinsame Entscheidungen – an einem Ort.",
+    "cta": "Die App kennenlernen"
   },
   "zellen_karte": {
     "titel": "BtMM-Zellen weltweit",

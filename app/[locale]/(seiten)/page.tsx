@@ -7,7 +7,7 @@ import { getTranslations } from 'next-intl/server'
 import { setRequestLocale } from 'next-intl/server'
 import Link from 'next/link'
 import Image from 'next/image'
-import { TrendingUp, Users, Leaf, Smartphone, CreditCard, Layout, ExternalLink } from 'lucide-react'
+import { TrendingUp, Users, Leaf, Smartphone, CreditCard, Layout } from 'lucide-react'
 import { AnimatedCounter, SectionReveal } from '@/components/AnimatedCounter'
 import { LogoLightbox } from '@/components/LogoLightbox'
 import { HeroImageLightbox } from '@/components/HeroImageLightbox'
@@ -294,7 +294,7 @@ export default async function HomePage({ params: { locale } }: { params: { local
         </div>
       </section>
 
-      {/* ── 3. APP TEASER (Nutzer 20.11.: nur Link + kurze Beschreibung) ── */}
+      {/* ── 3. APP TEASER (Kurztext, Funktionen stehen auf /app) ── */}
       <section className="section" style={{ background: 'var(--btb-weiss)' }}>
         <div className="container-btb" style={{ textAlign: 'center' }}>
           <SectionReveal>
@@ -304,21 +304,19 @@ export default async function HomePage({ params: { locale } }: { params: { local
               color: 'var(--btb-oliv)',
               marginBottom: '0.5rem',
             }}>
-              Die BtMM-App
+              {t('app_teaser.titel')}
             </h2>
-            <p style={{ opacity: 0.75, marginBottom: '2rem' }}>
-              Die BtMM-App ist der digitale Workspace von BtMM.
+            <p style={{ opacity: 0.75, marginBottom: '2rem', maxWidth: 560, marginInline: 'auto' }}>
+              {t('app_teaser.text')}
             </p>
           </SectionReveal>
-          <a
-            href="https://app.b-t-m-m.com"
-            target="_blank"
-            rel="noopener noreferrer"
+          <Link
+            href={href(locale, 'app')}
             className="btn-primary"
             style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem' }}
           >
-            Zur App <ExternalLink size={15} />
-          </a>
+            {t('app_teaser.cta')}
+          </Link>
         </div>
       </section>
 

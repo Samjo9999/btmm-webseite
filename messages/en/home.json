@@ -30,15 +30,8 @@
   },
   "app_teaser": {
     "titel": "The BtMM App",
-    "untertitel": "Your digital tool for the community",
-    "pool_titel": "Pool",
-    "pool_text": "Shared resources that benefit every member.",
-    "coins_titel": "BtMM Coins",
-    "coins_text": "Internal accounting of services. Coins are not money and cannot be paid out in euros.",
-    "workspace_titel": "Workspace",
-    "workspace_text": "Shared digital workspace for projects and collaboration.",
-    "cta": "Discover app",
-    "hinweis": "Members only"
+    "text": "The digital workspace and community space of the planned cooperative. Appointments, messages, hours and shared decisions – in one place.",
+    "cta": "Discover the app"
   },
   "zellen_karte": {
     "titel": "BtMM Cells Worldwide",

@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "titel": "The BtMM App – workspace and community space",
+    "beschreibung": "The BtMM App is the digital workspace and community space of the planned BtMM cooperative. Appointments, messages, hours and votes. Sign in at app.b-t-m-m.com; new accounts currently need an invite code."
+  },
+  "h1": "The BtMM App",
+  "unterzeile": "The digital workspace and community space of the planned Back to Meaning Maximization cooperative.",
+  "einleitung": "This is where you plan shared work, stay in touch with others, and keep appointments, hours and tasks in view. The app belongs to the planned Back to Meaning Maximization cooperative – it is where the concept becomes everyday practice.",
+  "bildAlt": "Craftwork on a wooden board",
+  "funktionenTitel": "What you can do in the app",
+  "funktionen": {
+    "termine": { "titel": "Appointments", "text": "You plan meetings and appointments and see them in a shared calendar." },
+    "nachrichten": { "titel": "Messages", "text": "You write with others in the community without leaving the app." },
+    "zeiterfassung": { "titel": "Time tracking", "text": "You record working hours, in one place and easy to follow." },
+    "kundenRechnungen": { "titel": "Customers and invoices", "text": "You keep customer records and write invoices directly in the app." },
+    "aufgaben": { "titel": "Tasks", "text": "You create tasks and keep track of the work." },
+    "zellenAbstimmungen": { "titel": "Cells and votes", "text": "You find your local group and vote on shared matters." }
+  },
+  "zugangTitel": "How to get into the app",
+  "zugang": "Existing accounts sign in at app.b-t-m-m.com as usual. A new account currently needs an invite code.",
+  "interesse": "If you would like to use the app, write to us at <mail>office.btmm@gmail.com</mail> or register your interest on <mitmachen>Join us</mitmachen>. We will tell you what comes next.",
+  "knopfApp": "Open the app",
+  "knopfInteresse": "Register interest"
+}
