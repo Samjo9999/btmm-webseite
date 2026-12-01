@@ -1,6 +1,6 @@
 # Soziale Zahlen
 
-**Dokument 19 · Version 1.22.0 · Stand 17. November 2026**
+**Dokument 19 · Version 1.23.1 · Stand 27. November 2026**
 
 > **BtMM ist noch nicht gegründet.** Entwurf, keine Rechts- oder Steuerberatung.
 
@@ -51,7 +51,7 @@ Alle Fallzahlen zum Fonds (wie viele Geburten, wie viele Rhythmustage, wie viele
 |---|---|---|---|
 | Geschäftsanteil | 100 €, einmalig, in Raten ab 10 € im Monat | jedes Mitglied | Satzung § 2 Abs. 1 (B) |
 | Förderbeitrag Unterstützer | ab 50 € im Jahr (10 % Rabatt auf externe Leistungen) | Unterstützer | Konzept, noch nicht in der Satzung (B) |
-| Förderbeitrag Förderkundin oder Förderkunde (vorläufig) | ab 1.000 € im Jahr | Förderkundinnen und Förderkunden | Konzept, noch nicht in der Satzung (B) |
+| Förderbeitrag vorläufiges Fördermitglied | ab 1.000 € im Jahr | Fördermitglieder | Satzung § 4 (B) |
 | Beitrag: Anteil an den Pflichtkosten plus Solidarbeitrag von 20 € im Monat (der Solidarbeitrag gilt erst ab 10 Mitgliedern, wenn der Fonds auszahlen darf) | siehe Tabelle | Mitglieder | Konzept (noch nicht in der Satzung) (B) |
 | Dienst-Umlage für bezahlte Gemeinschaftsdienste | rund 30 € im Monat (ab 20 Mitgliedern) | Mitglieder, wenn die Zelle Dienste einrichtet | Konzept (noch nicht in der Satzung) (B) |
 | Beitrag zum Lebensstandard-Wachstum | 5 bis 10 % der Ersparnis, Start 5 %, ab 10 Mitgliedern | Mitglieder; die Zelle kann in Notlage erlassen | Konzept (noch nicht in der Satzung) (B) |
@@ -70,7 +70,7 @@ Werte aus dem Rechner 09 v2.13.0, realistisches Szenario, wie im Vollkonzept, Ka
 | **Nutzen-Bilanz vor Dienst-Umlage, realistisch** | **+81** | **+198** | **+297** | **+325** | **+398** | **+553** | **+641** | **+756** |
 | pessimistisch | −71 | +49 | +152 | +179 | +205 | +355 | +446 | +546 |
 | optimistisch | +197 | +314 | +412 | +446 | +531 | +698 | +780 | +903 |
-| mit dem Planwert von 550 € Pflichtkosten (E, von Hand) | rund −19 | rund +131 | rund +257 | — | — | — | — | — |
+| in der Vorsichtsvariante von 550 € Pflichtkosten (E, von Hand) | rund −19 | rund +131 | rund +257 | — | — | — | — | — |
 
 **Was das heißt.** Mit den Unterstützern ist die Bilanz realistisch schon bei zwei Mitgliedern im Plus, pessimistisch erst ab drei. Liegt der Beitrag doch einmal über der Ersparnis, zahlt das Mitglied nach dem Konzept höchstens seine Ersparnis, und die Gründungsreserve (sechs Monate Pflichtkosten; Höhe nach dem Konzept (noch nicht in der Satzung) und Vollkonzept Kapitel 5) trägt den Rest. Die Zahlen hängen an den Unterstützern: Mit vier statt acht je Mitglied (pessimistisch) fällt die Bilanz zu zweit ins Minus.
 
@@ -106,11 +106,11 @@ In der Keim-Phase gibt es noch keine Genossenschaft. Es gibt keine Pflichtkosten
 | 10 | 204 – **311** – 418 € | +325 € | −14 € | 26 h |
 | 20 | 215 – **371** – 499 € | +398 € | −27 € | 31 h |
 
-Die Spalte „als eG“ ist die Nutzen-Bilanz vor Diensten und Lebensstandard-Beitrag. Der Beitrag der eG ist hier 135, 77, 30, 30 und 20 € (schlanke Kosten der eG von 350 € im Monat bis fünf Mitglieder, Unterstützer, Paket „Plus“; mit dem Planwert von 550 € liegt die Bilanz niedriger, siehe Kapitel 1). Der Solidarbeitrag von 20 € ist bis 9 Mitglieder nicht enthalten, weil er erst gilt, wenn der Fonds auszahlen darf (ab 10 wirtschaftlich aktiven Mitgliedern; Konzept, noch nicht in der Satzung). „Entspricht Arbeitsstunden“ teilt die Keim-Bilanz durch 12,05 € (Netto-Stundenlohn einer Anstellung anderswo zu 17 € brutto nach Lohnsteuer und Sozialversicherung, Rechner, Blatt Betriebe, Zeile 17); es ist eine Umrechnung, keine Messung.
+Die Spalte „als eG“ ist die Nutzen-Bilanz vor Diensten und Lebensstandard-Beitrag. Der Beitrag der eG ist hier 135, 77, 30, 30 und 20 € (schlanke Kosten der eG von 350 € im Monat bis fünf Mitglieder, Unterstützer, Paket „Plus“; in der Vorsichtsvariante von 550 € liegt die Bilanz niedriger, siehe Kapitel 1). Der Solidarbeitrag von 20 € ist bis 9 Mitglieder nicht enthalten, weil er erst gilt, wenn der Fonds auszahlen darf (Konzept, noch nicht in der Satzung: zehn Mitglieder mit mindestens [zehn] bezahlten Stunden im Monat, sechs Monate in Folge). „Entspricht Arbeitsstunden“ teilt die Keim-Bilanz durch 12,05 € (Netto-Stundenlohn einer Anstellung anderswo zu 17 € brutto nach Lohnsteuer und Sozialversicherung, Rechner, Blatt Betriebe, Zeile 17); es ist eine Umrechnung, keine Messung.
 
 **Was das heißt.**
 
-1. **Zu zweit und zu dritt ist die Keim-Phase ohne Genossenschaft besser, ab fünf Mitgliedern ist die Genossenschaft gleichauf oder besser.** Die festen Kosten der eG (im Rechner 350 € im Monat bis fünf Mitglieder, nach dem Planwert 550 €) und die kleinen Zahlen drücken die Bilanz der eG bei zwei und drei Menschen unter die Keim-Bilanz; ab fünf Mitgliedern ist die eG mit den Unterstützern gleichauf oder besser (bei fünf um rund 8 €, bei 20 um rund 27 €). Das stützt die Linie des Konzepts: gegründet wird erst, wenn der erste Betrieb anstellen will.
+1. **Zu zweit und zu dritt ist die Keim-Phase ohne Genossenschaft besser, ab fünf Mitgliedern ist die Genossenschaft gleichauf oder besser.** Die festen Kosten der eG (im Rechner 350 € im Monat bis fünf Mitglieder, in der Vorsichtsvariante 550 €) und die kleinen Zahlen drücken die Bilanz der eG bei zwei und drei Menschen unter die Keim-Bilanz; ab fünf Mitgliedern ist die eG mit den Unterstützern gleichauf oder besser (bei fünf um rund 8 €, bei 20 um rund 27 €). Das stützt die Linie des Konzepts: gegründet wird erst, wenn der erste Betrieb anstellen will.
 2. **Der Anfang kostet Zeit, nicht Geld, und mehr Zeit, als die Ersparnis zurückgibt.** Die drei Gründungsmitglieder sparen in der Keim-Phase rund 242 € im Monat, geben aber nach den Annahmen im Rechner 80 unbezahlte Aufbaustunden im Monat dazu (nach sechs Monaten: 480 Stunden). Das sind rechnerisch rund 3 € je Aufbaustunde. Aufbaustunden sind reines Ehrenamt ohne Anspruch und keine Auszahlung; sie geben nur einen Vorrang bei der Wohnraumvergabe (Konzept, noch nicht in der Satzung). Wer daneben Vollzeit arbeitet, käme mit 80 Aufbaustunden auf rund 58 Stunden in der Woche, über der Belastungsgrenze von 48 Stunden (Dokument 22, Abschnitt 3.4). Deshalb gilt das **Aufbau-Budget** (Vorschlag, S; Vollkonzept Kapitel 2): Arbeit, Ämter und Aufbau zusammen höchstens 48 Stunden in der Woche, bei einer vollen Stelle also rund 35 Aufbaustunden im Monat. Tabelle A2 rechnet, was das für die Dauer und die Zeit der Gründer heißt.
 3. **Bei 20 Mitgliedern ist die Keim-Ersparnis (371 €) schon rund die Hälfte von dem, was bei einer Million möglich ist (776 € vor Beitrag).**
 
@@ -348,7 +348,7 @@ Je 30 Prozentpunkte mehr Bleibende bringen gut 10 % mehr Mitglieder und eine um 
 
 Der härteste Fall für den Solidarfonds ist nicht die Geburt allein, sondern zwei Fälle im selben Jahr. Die Tabelle rechnet mit Rechner v2.13.0: 7 % der Lohnsumme für den Solidarfonds (im Konzept vorgesehen) und einem Grundlohn von rund 19,09 € bei drei, 19,13 € bei fünf und 20,00 € bei zehn Mitgliedern.
 
-Die Tabelle rechnet zwei solche Fälle: Geburt und Pflegefall, und zwei Geburten, für Zellen mit 10, 20 und 40 Mitgliedern (Einnahmen und Bedarf wie Tabelle C; Pflegefall als Brücke von 1.500 €; Pflegefall-Rate aus dem Altersmodell; Geburten nach Poisson mit 4 je 100 Betriebsmitglieder). Sie rechnet außerdem mit dem Bestand, den der Fonds hat, wenn er zu leisten beginnt: Er spart ab dem ersten Betrieb an und zahlt erst, wenn sechs Monate in Folge zehn Mitglieder wirtschaftlich aktiv waren (Konzept, noch nicht in der Satzung); der Solidarbeitrag ruht so lange.
+Die Tabelle rechnet zwei solche Fälle: Geburt und Pflegefall, und zwei Geburten, für Zellen mit 10, 20 und 40 Mitgliedern (Einnahmen und Bedarf wie Tabelle C; Pflegefall als Brücke von 1.500 €; Pflegefall-Rate aus dem Altersmodell; Geburten nach Poisson mit 4 je 100 Betriebsmitglieder). Sie rechnet außerdem mit dem Bestand, den der Fonds hat, wenn er zu leisten beginnt: Er spart ab dem ersten Betrieb an und zahlt erst, wenn sechs Monate in Folge zehn Mitglieder jeweils mindestens [zehn] bezahlte Stunden gearbeitet haben und der Lohn höchstens 10 % unter dem Lohnpfad lag (Konzept, noch nicht in der Satzung); der Solidarbeitrag ruht so lange.
 
 | | 10 Mitglieder (8 im Betrieb) | 20 Mitglieder (12) | 40 Mitglieder (22) |
 |---|---|---|---|
@@ -636,7 +636,7 @@ Die Brutto-Rente steht für den Plan-Grundlohn ohne die Zusatzrente aus dem Rent
 
 Dazu die Regeln, die den Richtwert absichern (Vorschlag für den Beschluss der Generalversammlung):
 
-1. **Frühestens im Reife-Korridor** (ab 20 Mitgliedern und sechs Halbjahren in Folge mit 20 € Grundlohn). Im Aufbau gilt: erst der Mindestlohn, dann die 20 €. Dazu muss der Solidarfonds schon leisten (Konzept, noch nicht in der Satzung); das fehlt nur, wenn von mindestens 20 Mitgliedern weniger als zehn wirtschaftlich aktiv sind.
+1. **Frühestens im Reife-Korridor** (ab 20 Mitgliedern und sechs Halbjahren in Folge mit 20 € Grundlohn). Im Aufbau gilt: erst der Mindestlohn, dann die 20 €. Dazu muss der Solidarfonds schon leisten (Konzept, noch nicht in der Satzung); das fehlt nur, wenn von mindestens 20 Mitgliedern weniger als zehn Mitglieder im Monat mindestens [zehn] bezahlte Stunden arbeiten.
 2. **Mit der Reife-Reserve gedeckt:** Die Reserven nach dem Konzept (noch nicht in der Satzung) haben ihr Ziel erreicht.
 3. **Schritte von höchstens 1 € im Jahr**, jeder Schritt ein Beschluss. Die Ratsche bei 20 € bleibt, wie sie ist. Für Anhebungen darüber gilt sie nicht automatisch: Sinkt der Überschuss dauerhaft, beschließt die Generalversammlung den Rückschritt; vorher trägt zuerst der Bonus die Lücke.
 4. **Nicht auf Kosten der Schwachen:** Zellen in der Aufbauphase und internationale Zellen werden nicht gefährdet (Konzept, noch nicht in der Satzung) (B).
@@ -729,7 +729,7 @@ Bis Fassung 1.15.0 stand hier der Vorschlag einer Beitragsstaffel in fünf Stufe
 - **Sichtbar in der Wirkung:** Die Zelle zeigt jedes Jahr, was die Gaben bewirkt haben, in der Lebensstandard-Bilanz (Konzept, noch nicht in der Satzung).
 - **Die Haltung dahinter:** Großzügigkeit als Übung, nicht als Schuld. In der buddhistischen Tradition steht das Geben am Anfang des Weges; es hängt eng mit dem zusammen, was Dokument 05 im Kapitel „Genug“ beschreibt.
 
-**Steuerlich offen:** Die Genossenschaft ist nicht gemeinnützig; sie stellt keine Spendenbescheinigungen aus. Der früher vorgesehene Förderverein ist gestrichen. Nach der Eintragung kann die Genossenschaft selbst Zuwendungen ohne Quittung und ohne Gegenleistung für Sozial- und Ökoprojekte für die Allgemeinheit annehmen (Weg A; nicht rechtssicher). Niemand stellt steuerbegünstigte Spendenbescheinigungen aus. Die steuerliche Einordnung (Betriebseinnahme oder Schenkung) ist noch zu klären. Mittel für solche Gaben bleiben vom Solidarfonds und vom Lebensstandard-Fonds getrennt und fließen nicht in Coins, Willkommensgeschenke oder Leistungen an Mitglieder als Mitglieder. Wie Förderbeitrag und Zuwendung zu versteuern sind, klärt die Steuerberatung (Steuer-Briefing, Frage 15).
+**Steuerlich offen:** Die Genossenschaft ist nicht gemeinnützig; sie stellt keine Spendenbescheinigungen aus. Wie Förderbeitrag und Zuwendung bei ihr zu versteuern sind, klärt die Steuerberatung (Steuer-Briefing, Frage 15).
 
 ## Härtefall
 
@@ -926,8 +926,8 @@ Ehrlich gesagt: Wer mit 55 oder 60 kommt, schließt die Lücke nicht mehr mit Vo
 
 Alle Vorschläge sind Setzungen, die rechtlich und steuerlich zu prüfen sind (nicht belegt):
 
-1. **Bonus als Vorsorge-Option** (die Alternative zum Rentenbeitrag im Lohn, siehe oben). Der Bonus je Stunde beträgt im Rechner ab 60 Mitgliedern etwa 1,11 €, bei 150 Stunden rund 167 € im Monat. Das deckt rechnerisch etwa vier Fünftel der nötigen Sparrate von 211 €. Aber: Der Bonus ist Arbeitsentgelt und sozialversicherungspflichtig, und die Coin-Rücklage hat **keinen gesetzlichen Insolvenzschutz** (Konzept, noch nicht in der Satzung) (B). Eine Vorsorge muss deshalb **außerhalb** der Genossenschaft angelegt werden. *Im Konzept nicht mehr vorgesehen: Der Bonus wird nur als Bonus-Coins gutgeschrieben, nie in Euro. Die Lücke von rund 211 € im Monat ist damit offen.*
-2. **Betriebliche Altersversorgung** über einen externen Anbieter, mit Entgeltumwandlung aus dem Bonus. Steuer- und Sozialabgabenfreiheit sind zu prüfen (nicht belegt). *Im Konzept nicht mehr vorgesehen: Der Bonus wird nur als Bonus-Coins gutgeschrieben, nie in Euro. Die Lücke von rund 211 € im Monat ist damit offen.*
+1. **Bonus als Vorsorge-Option** (die Alternative zum Rentenbeitrag im Lohn, siehe oben). Der Bonus je Stunde beträgt im Rechner ab 60 Mitgliedern etwa 1,11 €, bei 150 Stunden rund 167 € im Monat. Das deckt rechnerisch etwa vier Fünftel der nötigen Sparrate von 211 €. Aber: Der Bonus kann als Arbeitsentgelt gelten und dann sozialversicherungspflichtig sein (offen; Konzept, noch nicht in der Satzung), und die Coin-Rücklage hat **keinen gesetzlichen Insolvenzschutz** (Konzept, noch nicht in der Satzung) (B). Eine Vorsorge muss deshalb **außerhalb** der Genossenschaft angelegt werden. *Im Konzept wird der Bonus nur als Bonus-Coins gutgeschrieben, nie in Euro; als Sparrate ist er nicht mehr nutzbar. Offen ist damit nur dieser Zusatzweg. Der Rente-Stufenplan (Kurz gesagt, Punkt 7: Eigenvorsorge, dann betriebliche Altersversorgung mit 211 € Entgeltumwandlung und 15 % Zuschuss, ab rund 20 Mitgliedern Beitrag vom Betrieb) gilt unverändert.*
+2. **Betriebliche Altersversorgung** über einen externen Anbieter, mit Entgeltumwandlung aus dem Bonus. Steuer- und Sozialabgabenfreiheit sind zu prüfen (nicht belegt). *Entgeltumwandlung aus dem Bonus ist nicht möglich. Im Konzept (noch nicht in der Satzung): Der Teil des Bonus, der über der Grenze nach § 107 Abs. 2 Satz 5 GewO liegt, fließt als Beitrag des Betriebs in die betriebliche Altersversorgung, nie als Auszahlung. Ab 60 Mitgliedern ohne Rentenbeitrag im Lohn wären das bei Menschen mit niedrigem pfändbarem Teil bis rund 167 € im Monat (E). Ob dieser Beitrag steuer- und abgabenfrei ist, ist zu prüfen (nicht belegt).*
 3. **Information und Begleitung:** In der Zelle eine Rentenberatung durch die Deutsche Rentenversicherung anbieten.
 4. **Wohnen im Gemeinschaftseigentum:** Kostenmiete nach Tilgung sinkt (Konzept, noch nicht in der Satzung) (B). Das senkt die Fixkosten im Alter; ob und wie stark, zeigt der Zins-Check im Dokument 17.
 

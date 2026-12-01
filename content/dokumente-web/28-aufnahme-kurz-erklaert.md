@@ -1,6 +1,6 @@
 # BtMM — So wirst du Mitglied (kurz erklärt)
 
-**Dokument 28 · Version 1.9.1 · Stand 8. November 2026**
+**Dokument 28 · Version 1.11.0 · Stand 23. November 2026**
 
 > **BtMM ist noch nicht gegründet.** Entwurf, keine Rechts- oder Steuerberatung. Konzept, nicht Teil der Satzung v9.1.4.
 
@@ -8,7 +8,7 @@ Kontakt: office.btmm@gmail.com
 
 ---
 
-**Version 1.9.1 · November 2026**
+**Version 1.11.0 · November 2026**
 
 ## Worum es geht
 
@@ -20,9 +20,9 @@ Zwei Grenzen gibt es. Wer anderen Menschen die gleiche Würde abspricht, kann ni
 
 > **Wo du heute stehst, in drei Schritten.Heute:** Du wirst Unterstützer, sofort und ohne Prüfung. **Sobald die Rechtsprüfung des Keims da ist** (sie kommt vor dem ersten Vorverkauf): Du kannst Gründungsmitglied im Keim werden, mit der Keim-Absprache. **Mit der Gründung:** Du unterschreibst die Satzung und bist Mitglied der Genossenschaft. Die ersten drei Gründer sind schon heute Gründungsmitglieder im Keim; alle Weiteren, sobald die Prüfung da ist.
 
-Die Genossenschaft gibt es noch nicht. Gegründet wird so früh wie möglich: sobald der erste Betrieb Menschen anstellen will, sein Plan auch die Kosten der Genossenschaft trägt und wir mindestens drei sind; mit jedem weiteren Menschen sinken die Kosten je Kopf. Bis dahin arbeiten wir als Selbstständige zusammen; niemand wird angestellt (rechtlich offen, Fachleute fragen). Bis dahin wirst du Mitglied des Keims, als Gründungsmitglied, sobald die Prüfung da ist. Der Keim ist eine Verabredung, keine Gesellschaft: Du unterschreibst eine kurze Keim-Absprache, nach der es kein gemeinsames Vermögen und keine Pflichtbeiträge gibt und nach außen nur das Kleingewerbe eines Mitglieds handelt; dein Gründungsmitglied-Sein ist eine Zusage, keine Pflicht (Konzept, Kapitel 2). Mit der Gründung unterschreibst du die Satzung und bist Mitglied der Genossenschaft. Das bringt dir der Anfang:
+Die Genossenschaft gibt es noch nicht. Gegründet wird so früh wie möglich: sobald der erste Betrieb Menschen anstellen will, sein Plan auch die Kosten der Genossenschaft trägt und wir mindestens drei sind (empfohlen sind fünf). Bis dahin arbeiten wir als Selbstständige zusammen; niemand wird angestellt (rechtlich offen, Fachleute fragen). Bis dahin wirst du Mitglied des Keims, als Gründungsmitglied, sobald die Prüfung da ist. Der Keim ist eine Verabredung, keine Gesellschaft: Du unterschreibst eine kurze Keim-Absprache, nach der es kein gemeinsames Vermögen und keine Pflichtbeiträge gibt und nach außen nur das Kleingewerbe eines Mitglieds handelt; dein Gründungsmitglied-Sein ist eine Zusage, keine Pflicht (Konzept, Kapitel 2). Mit der Gründung unterschreibst du die Satzung und bist Mitglied der Genossenschaft. Das bringt dir der Anfang:
 
-**Stufenplan bis zur Gründung:** Bis zur Eintragung arbeiten die Beteiligten getrennt als Selbstständige; jede und jeder stellt eigene Rechnungen, es gibt keine gemeinsame Rechnung und keine Anstellung. Beim gemeinsamen Einkauf kauft jede:r auf eigene Rechnung; es gibt keine gemeinsame Kasse (sonst droht eine GbR mit gemeinsamer Haftung; rechtlich offen, Fachleute fragen). Ob die eG direkt zu dritt gegründet wird (§ 4 GenG), klärt die Erstberatung beim Prüfungsverband. Die Gründungskosten werden privat finanziert. Ein Betrag steht erst fest, wenn das Angebot des Verbands vorliegt; geplant sind bisher rund 4.500 € Gründungskosten (Rechner 09 v2.13.0, Jahreskreis Z.27).
+**Stufenplan bis zur Gründung:** Bis zur Eintragung arbeiten die Beteiligten getrennt als Selbstständige; jede und jeder stellt eigene Rechnungen, es gibt keine gemeinsame Rechnung und keine Anstellung. Beim gemeinsamen Einkauf kauft jede:r auf eigene Rechnung; es gibt keine gemeinsame Kasse (sonst droht eine GbR mit gemeinsamer Haftung; rechtlich offen, Fachleute fragen). Ob die eG direkt zu dritt gegründet wird (§ 4 GenG), klärt die Erstberatung beim Prüfungsverband. Die Gründungskosten werden privat finanziert. Ein Betrag steht erst fest, wenn das Angebot des Verbands vorliegt; geplant sind 1.392,50 € bis zur Eintragung (Finanzplan v3.12; Obergrenze 1.550 €).
 
 - **Sofort sparen.** Schon ohne Genossenschaft bleiben im Modell jedem rund 240 € im Monat, wenn drei Menschen gemeinsam einkaufen, Carsharing, Raum und Werkzeug teilen; zu fünft rund 290 €. Wer zusammenzieht, spart noch rund 250 € Miete.
 - **Den Ort selbst bauen.** Welche Betriebe, welche Regeln, welche Kultur: Das bestimmen die ersten Menschen. Die Satzung ist ein Entwurf, den die Gründer mitschreiben.
@@ -44,7 +44,7 @@ Ehrlich dazu: Gründungsmitglieder haben keine Sonderrechte (Konzept, noch nicht
 | **1. Ankommen** | Du wirst Unterstützer, mit Zeit oder ab 50 € im Jahr. Du kommst zu einem offenen Abend (einmal im Monat) und trägst dich in die Keim-Karte ein. | sofort |
 | **2. Kennenlernen** | Ein Arbeitstag in einem Betrieb oder Vorhaben, eine gemeinsame Mahlzeit und ein Gespräch mit deiner Patin oder deinem Paten. Dabei rechnet ihr durch, was du sparst, was du gibst und was du wirklich brauchst. | 4–8 Wochen |
 | **3. Kennenlernzeit** | Du sagst der Zelle, dass du Mitglied werden willst, und arbeitest in einem Vorhaben mit, etwa vier Stunden im Monat. Deine Aufbaustunden zählen als Ehrenamt, ohne Anspruch; bei der Aufnahme kann die Zelle über einen Eintrittsbonus abstimmen. | 3–6 Monate, höchstens 12 |
-| **4. Entscheidung und Beitritt** | Die Zelle entscheidet, und nur sie, im Konsent: Du wirst aufgenommen, wenn niemand einen begründeten schwerwiegenden Einwand hat. Ein Einwand muss sagen, was es braucht, damit es passt; dann verlängert sich deine Kennenlernzeit mit einer klaren Aufgabe. Nach zwölf Monaten wird entschieden. Danach unterschreibst du die Beitrittserklärung und übernimmst einen Geschäftsanteil von 100 €, auch in Raten ab 10 € im Monat. Der Vorstand trägt dich innerhalb von zwei Wochen ein. | eine Versammlung |
+| **4. Entscheidung und Beitritt** | Die Zelle entscheidet, und nur sie, im Konsent: Du wirst aufgenommen, wenn niemand einen begründeten schwerwiegenden Einwand hat. Ein Einwand muss sagen, was es braucht, damit es passt; dann verlängert sich deine Kennenlernzeit mit einer klaren Aufgabe. Nach zwölf Monaten wird entschieden. Danach unterschreibst du die Beitrittserklärung und übernimmst einen Geschäftsanteil von 100 €, auch in Raten ab 10 € im Monat. Der Vorstand lässt dich zu, trägt dich unverzüglich in die Mitgliederliste ein und sagt dir Bescheid (Satzung § 5 Abs. 2). | eine Versammlung |
 | **5. Nachgespräch** | Nach sechs Monaten sprecht ihr offen darüber, was trägt und was nicht. Danach auf Wunsch. Ein Wechsel der Stufe ist jederzeit möglich, auch zurück, ohne Begründung. | ein Treffen |
 
 ## Worauf geachtet wird und worauf nie
@@ -55,7 +55,7 @@ Ehrlich dazu: Gründungsmitglieder haben keine Sonderrechte (Konzept, noch nicht
 
 **Wenn etwas nicht passt** (zum Beispiel Besitzdenken an Gemeinschaftsdingen, Abwertung anderer, „Ich zahle, also bestimme ich“), folgen ein Gespräch und eine Aufgabe, kein Urteil.
 
-**Wenn jemand geschützt werden muss:** Hat eine Person einem Mitglied geschadet, können die Vertrauenspersonen die Aufnahme anhalten, ohne die Gründe vor allen zu nennen. Die Person wird von einer unabhängigen Ombudsperson gehört. Wer ausgeschlossen wurde, kann frühestens nach zwei Jahren wieder aufgenommen werden (Konzept, noch nicht in der Satzung).
+**Wenn jemand geschützt werden muss:** Hat eine Person einem Mitglied geschadet, können die Vertrauenspersonen (das Awareness-Team der Zelle; in einer Genossenschaft mit weniger als zehn Mitgliedern die Mitglieder, die nicht beteiligt sind) die Aufnahme anhalten, ohne die Gründe vor allen zu nennen. Die Person wird von einer unabhängigen Ombudsperson gehört, sobald es sie gibt (ab zehn Mitgliedern). Wer ausgeschlossen wurde, kann frühestens nach zwei Jahren wieder aufgenommen werden (Konzept, noch nicht in der Satzung).
 
 ## Du musst nicht alles aufgeben
 
@@ -79,7 +79,7 @@ Dein Beitrag hängt nicht an deinem Einkommen; nach Einkommen gestaffelt wird er
 - **Keine Genossenschaft heute.** Bis zur Gründung ist der Keim eine Gruppe ohne Rechtsform. Wer sich zu einem gemeinsamen Zweck verpflichtet, kann ohne es zu wollen eine Gesellschaft bürgerlichen Rechts bilden, deren Mitglieder persönlich für ihre Schulden haften (§ 705, § 721 BGB). Darum gibt es die Keim-Absprache, und darum prüft eine Rechtsberatung sie, bevor der Keim Menschen außerhalb der ersten drei aufnimmt oder vorverkauft. Bis das geklärt ist, nehmen wir dich als Unterstützer gern auf, als Gründungsmitglied im Keim erst danach. Den Geschäftsanteil zahlst du erst, wenn es die Genossenschaft gibt.
 - **Keine Anstellung im Keim, und keine Auskunft über deine Versicherung.** Ein eigenes Gewerbe kann ändern, wie du versichert bist: Wer familienversichert ist, verliert das, wenn das Einkommen regelmäßig über einer Grenze liegt (2026 rund 565 € im Monat, § 10 SGB V); wer Grundsicherung bezieht, meldet das Gewerbe dem Jobcenter, und das Einkommen wird zum Teil angerechnet; für Gartenarbeit kann ein Beitrag zur landwirtschaftlichen Berufsgenossenschaft fällig werden. Frag deshalb vor dem ersten Auftrag deine Krankenkasse und, wenn es dich betrifft, das Jobcenter. Wir helfen beim Fragen, entscheiden kann das nur die Stelle, die zuständig ist.
 - **Keine feste Ersparnis.** Alle Zahlen sind Modellrechnungen.
-- **Keine Rendite auf den Anteil.** Nach dem Satzungsentwurf kannst du die Mitgliedschaft in Textform mit einer Frist von einem Jahr zum Schluss eines Geschäftsjahres kündigen (Satzung § 6 Abs. 1). Das Geschäftsguthaben wird nach dem Ausscheiden nach § 73 GenG in Euro ausgezahlt (Satzung § 6 Abs. 4). Maßgeblich ist die Bilanz zum Ausscheiden; bei Verlusten kann das Guthaben unter dem eingezahlten Betrag liegen.
+- **Der Anteil kommt zurück.** Beim Austritt wird das Geschäftsguthaben nach dem Gesetz in Euro ausgezahlt (Satzung § 6 Abs. 4); wer will, wandelt es stattdessen ganz oder teilweise in Gutschein-Coins um, einlösbar zu internen Preisen (Konzept, noch nicht in der Satzung). Die Einzelheiten werden vor der Gründung geprüft.
 - **Keinen schnellen Platz.** Eine Patin oder ein Pate begleitet höchstens zwei Menschen zugleich. Sind alle belegt, wartest du als Unterstützer auf der Keim-Karte.
 - **Keinen Gründungstermin.** Gegründet wird, sobald der erste Betrieb anstellen will, auch die Kosten der Genossenschaft trägt und wir mindestens drei sind.
 

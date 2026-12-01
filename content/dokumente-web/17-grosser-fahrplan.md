@@ -1,6 +1,6 @@
 # Der große Fahrplan
 
-**Dokument 17 · Version 1.2.0 · Stand 2. November 2026**
+**Dokument 17 · Version 1.3.0 · Stand 26. November 2026**
 
 > **BtMM ist noch nicht gegründet.** Entwurf, keine Rechts- oder Steuerberatung.
 
@@ -58,7 +58,7 @@ Jahr und Größe sind die „typischen“ Setzungen des Rechners (zum Beispiel: 
 | Nr | Meilenstein | Ab Mitgliedern | Typisches Jahr | Kapital | Status |
 |---|---|---|---|---|---|
 | 1 | Keim: gemeinsamer Einkauf, Carsharing, erste Einnahmen | 2 | 1 | — | E |
-| 2 | Genossenschaft gründen, sobald der erste Betrieb anstellt | 3 | 1 | 4.500 € Gründungskosten | S |
+| 2 | Genossenschaft gründen, sobald der erste Betrieb anstellt | 3 | 1 | 1.392,50 € Gründungsaufwand (geplant; Obergrenze 1.550 €) | S |
 | 3 | Mindestlohn trägt den ersten Betrieb | 5 | 2 | — | S |
 | 4 | Grundlohn 20 €, erster Bonus, Meister im Team | 10 | 3 | — | S |
 | 5 | Aufsichtsrat nötig (mehr als 20 Mitglieder) | 21 | 4 | — | B |

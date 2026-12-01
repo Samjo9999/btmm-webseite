@@ -23,6 +23,7 @@ LILA, HELL = "#B058B3", "#E8D9EF"
 
 KOPF_RX = re.compile(r"\*\*Dokument\s+(\S+)\s+·\s+Version\s+(\S+)\s+·\s+Stand\s+([^*]+?)\*\*")
 # Gleicher Schutz wie test/dokumente-web.test.mjs: nichts Privates, nichts Internes im PDF.
+MAIL_RX = re.compile(r"(?<![\w.+@:/-])([\w.+-]+@[\w-]+(?:\.[\w-]+)+)(?![^<]*>)")
 VERBOTEN = re.compile(r"(?i:j\.s\.gartzke|office\.gartzke)|AENDERUNGEN|INTERN\b")
 
 
@@ -51,7 +52,8 @@ code, pre {{ font-family: 'Liberation Mono', monospace; font-size: 8.5pt }}
 pre {{ background: #f6f2f7; padding: 2mm; white-space: pre-wrap }}
 blockquote {{ background: {HELL}; border-left: 2.2pt solid {LILA}; margin: 3mm 0; padding: 3mm 4mm; color: #222 }}
 blockquote p:last-child {{ margin-bottom: 0 }}
-a {{ color: {LILA}; text-decoration: none }}
+a {{ color: {LILA}; text-decoration: none; hyphens: none }}
+.mail {{ hyphens: none; white-space: nowrap }}
 hr {{ border: none; border-top: 1pt solid #555; margin: 4mm 0 }}
 img {{ max-width: 100% }}
 """
@@ -89,6 +91,8 @@ def build(slug):
     body = markdown.markdown(gfm_absaetze(md), extensions=["tables", "fenced_code", "sane_lists", "attr_list"])
     # Zahl und Euro-Zeichen nicht trennen (schmale Tabellenspalten)
     body = re.sub(r"(\d) (€|%)", "\\1\u00a0\\2", body)
+    # Mailadressen nie trennen (sonst "of-fice.btmm@gmail.com" am Zeilenende); nur im Text, nicht in Tag-Attributen
+    body = MAIL_RX.sub(r'<span class="mail">\1</span>', body)
     # Lokal fehlende Bilder nicht als kaputte Links drucken
     def img(m):
         p = (md_path.parent / m.group(1)).resolve()

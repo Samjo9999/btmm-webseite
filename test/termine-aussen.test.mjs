@@ -35,6 +35,9 @@ test('Muster: gesetzlicher Mindestlohn und Fachtermine bleiben erlaubt', () => {
     'Die EU-Vorgabe muss bis Juni 2027 umgesetzt werden.',
     '20 Euro in der Kaufkraft vom Januar 2027, fortgeschrieben.',
     'Programm bis 31.12.2029 | für BtMM ab eingetragener eG, vor dem finanzierten Vorhaben.',
+    'Nach der Reform (geplant ab 1. August 2027) bis 18.000 €.',
+    'Inkrafttreten geplant zum 1. August 2027 (AFBG).',
+    'Ab August 2027 werden Zuschüsse des Arbeitgebers nicht mehr angerechnet.',
   ]
   for (const s of sauber) {
     assert.deepEqual(findeTermineInText(s, 'ok.md'), [], s)

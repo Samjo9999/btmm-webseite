@@ -1,6 +1,6 @@
 # Berufe ohne Abschluss
 
-**Dokument 20 · Version 1.0.1 · Stand 2. November 2026**
+**Dokument 20 · Version 1.1.0 · Stand 26. November 2026**
 
 > **BtMM ist noch nicht gegründet.** Entwurf, keine Rechts- oder Steuerberatung.
 

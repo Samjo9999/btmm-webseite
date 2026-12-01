@@ -34,7 +34,7 @@ Kontakt: office.btmm@gmail.com
 - **Keine Rendite und kein schnelles Geld.** Alle Zahlen sind Modellrechnungen auf offen genannten Annahmen, keine Prognosen.
 - **Kein Geld jetzt.** Vor der Eintragung der Genossenschaft nimmt niemand Geld an, außer für Leistungen, die du dafür bekommst. Alles andere sind Zusagen.
 - **Am Anfang keine Absicherung durch den Solidarfonds.** Der Fonds spart von Anfang an, zahlt aber erst, wenn mindestens zehn Mitglieder die Gemeinschaft wirklich nutzen und der Lohn läuft wie geplant. Bis dahin gelten bei Ausfall, Familienphase und Geburt nur die gesetzlichen Leistungen (Mutterschutz, Elterngeld, Entgeltfortzahlung). Wer früh ein Kind bekommt, trägt das zunächst selbst; die gegenseitige Hilfe der Mitglieder bleibt, ein Rechtsanspruch auf Geld besteht nicht. Wer vorhat, bald eine Familie zu gründen, soll das vor dem Einstieg wissen.
-- **Kein Selbstläufer.** Der Anfang braucht mindestens drei Menschen, die am selben Ort leben; angestrebt sind drei, und mit mehr Menschen sinken die Kosten je Kopf. Der erste Ort ist Freiburg. Bisher gibt es das Modell auf dem Papier und in der Rechnung, noch nicht im Alltag.
+- **Kein Selbstläufer.** Der Anfang braucht mindestens drei Menschen, die am selben Ort leben. Wir suchen rund 13 Gründungsmitglieder; das ist unser Ziel, keine Bedingung, und mit mehr Menschen sinken die Kosten je Kopf. Der erste Ort ist Freiburg. Bisher gibt es das Modell auf dem Papier und in der Rechnung, noch nicht im Alltag.
 
 ## Was du jetzt tun kannst
 

@@ -21,7 +21,7 @@ const GRUENDUNG_RE =
 
 /** Fach- oder Gesetzeskontext, in dem die Jahreszahl kein Außen-Termin der Genossenschaft ist. */
 const FACH_RE =
-  /mindestlohn|milov5?|milog|anmeldeschluss|lehrgang|fachkraft|infoblatt|umsetz(?:ung|t)|fusion|verbraucherpreis|kaufkraft|tariflohn|zusatzbeitrag|stundenlohn|ausschreibung|pr(?:ü|ue)fungsverband|programm\s+bis|g(?:ü|ue)ltigkeitsdatum|handwerkskammer/i
+  /mindestlohn|milov5?|milog|anmeldeschluss|lehrgang|fachkraft|infoblatt|umsetz(?:ung|t)|fusion|verbraucherpreis|kaufkraft|tariflohn|zusatzbeitrag|stundenlohn|ausschreibung|pr(?:ü|ue)fungsverband|programm\s+bis|g(?:ü|ue)ltigkeitsdatum|handwerkskammer|inkrafttreten|afbg|aufstiegs-baf(?:ö|oe)g|gesetzesreform|nach der reform|angerechnet/i
 
 function lokal(text, start, end, radius = 36) {
   return text.slice(Math.max(0, start - radius), Math.min(text.length, end + radius))
