@@ -1,6 +1,6 @@
 # Handwerk, Zulassungen & Meisterpflicht
 
-**Dokument 12 · Version 3.0.0 · Stand 2. November 2026**
+**Dokument 12 · Version 3.1.0 · Stand 13. November 2026**
 
 > **BtMM ist noch nicht gegründet.** Entwurf, keine Rechts- oder Steuerberatung.
 
@@ -10,7 +10,7 @@ Kontakt: office.btmm@gmail.com
 
 # Kurz gesagt
 
-Dieses Detaildokument geht in die Tiefe, wenn die Gemeinschaftsbetriebe nach außen Handwerk anbieten: Wann braucht es den Meisterbrief, welche Alternativen gibt es, wie passen Meisterpflicht und gleicher Stundenlohn zusammen, welche Zulassungen gelten zentral und welche für jede Tätigkeit einzeln, was kostet das und wer trägt die Kosten. Dazu kommt die Körperarbeit als Wellness-Sitzung. Kapitel 1 enthält die Liste „Was du ohne Abschluss tun darfst“, in fünf Stufen von „ganz frei“ bis „nur mit Nachweis“. Neu ab Version 3.0.0: Kapitel 7 für den Keim, die Zeit vor den ersten Gemeinschaftsbetrieben: welche Kleingewerbe ohne Meisterbrief passen, welche kurzen Kurse eine Stunde mehr wert machen, wie man ohne Ausbildung zum Gesellenbrief kommt und wie man all das mit wenig Geld bekommt.
+Dieses Detaildokument geht in die Tiefe, wenn die Gemeinschaftsbetriebe nach außen Handwerk anbieten: Wann braucht es den Meisterbrief, welche Alternativen gibt es, wie passen Meisterpflicht und gleicher Stundenlohn zusammen, welche Zulassungen gelten zentral und welche für jede Tätigkeit einzeln, was kostet das und wer trägt die Kosten. Dazu kommt die Körperarbeit als Wellness-Sitzung. Kapitel 1 enthält die Liste „Was du ohne Abschluss tun darfst“, in fünf Stufen von „ganz frei“ bis „nur mit Nachweis“. Neu ab Version 3.0.0: Kapitel 7 für den Keim, die Zeit vor den ersten Gemeinschaftsbetrieben: welche Kleingewerbe ohne Meisterbrief passen, welche kurzen Kurse eine Stunde mehr wert machen, wie man ohne Ausbildung zum Gesellenbrief kommt und wie man all das mit wenig Geld bekommt. Neu ab Version 3.1.0: Kapitel 7.5 erklärt das Aufstiegs-BAföG für den Meister im Detail, mit Beträgen, Erlass, Antrag in Freiburg, der Reform ab August 2027 und einem Rechenbeispiel.
 
 Wenn du neu bist, reicht das Dokument „11 Handwerk, Ergänzung“. Dieses hier ist zum Nachschlagen. Die Rechtslage ändert sich und hängt vom Einzelfall ab; vor jedem Angebot nach außen lohnt sich die Rückfrage bei der Handwerkskammer oder einer Beratung.
 
@@ -161,7 +161,7 @@ Alle 53 Handwerke der Anlage A [Z13]: Maurer und Betonbauer; Ofen- und Luftheizu
 | § 9 HwO — EU/EWR-Anerkennung | Berufserfahrung in einem anderen EU- oder EWR-Staat | Anerkennungsverfahren |
 | Externenprüfung (§ 45 Abs. 2 BBiG / § 37 Abs. 2 HwO) | Berufstätigkeit vom Eineinhalbfachen der Ausbildungszeit [Z8], bei drei Jahren Ausbildung also viereinhalb Jahre. Ausbildungszeiten in einem anderen, einschlägigen Beruf zählen mit; die Kammer kann ganz oder teilweise auf die Mindestzeit verzichten, wenn Zeugnisse die berufliche Handlungsfähigkeit glaubhaft machen [Z36] | Gesellen- oder Abschlussprüfung ohne Ausbildung; bei der Handwerkskammer Freiburg Antrag 30 €, Prüfung 210 bis 350 € [Z14] |
 | Feststellung der beruflichen Handlungsfähigkeit („Validierung“, §§ 41b ff. HwO, seit 1. Januar 2025) | Mindestens 25 Jahre, kein Abschluss im Beruf, Berufserfahrung vom Eineinhalbfachen der Ausbildungszeit [Z37] | Kein Berufsabschluss: Zwei Prüfende aus dem Gesellenprüfungsausschuss stellen vor allem praktisch und mündlich fest, was jemand kann. Bei vollständiger Vergleichbarkeit gibt es ein Zeugnis und Anspruch auf Zulassung zur Gesellenprüfung (§ 37 Abs. 3 HwO), bei überwiegender einen Bescheid, der die fehlenden Teile nennt [Z36, Z37]. Gebühren bei der Handwerkskammer Freiburg zusammen 450 bis 1.600 € [Z14] (Bs) |
-| Meisterprüfung mit Aufstiegs-BAföG | Lehrgang und Prüfung werden bis 18.000 € gefördert [Z9] | Teilzeit oder Vollzeit |
+| Meisterprüfung mit Aufstiegs-BAföG | Lehrgang und Prüfung werden bis 15.000 € gefördert, die Hälfte als Zuschuss [Z42]; nach der geplanten Reform ab 1. August 2027 bis 18.000 € [Z45] (Kapitel 7.5) | Teilzeit oder Vollzeit |
 
 > *Für die Gemeinschaftsbetriebe heißt das: Die Praxis in der Gemeinschaft kann zum Abschluss führen. Wer als angestelltes Mitglied in einem Gemeinschaftsbetrieb arbeitet, sammelt Berufsjahre. Die Betriebe dokumentieren Tätigkeit, Mentoring und Verantwortung deshalb so, dass sie für Externenprüfung und Ausübungsberechtigung als Nachweis taugen (Konzept Kapitel 12).*
 
@@ -289,13 +289,62 @@ Klein heißt: wenige Tage, wenige hundert Euro, sofort verwertbar. Mittel: Ein G
 
 1. **Erst fragen, dann buchen.** Vor jedem Vertrag Arbeitsagentur oder Jobcenter fragen: Bildungsgutschein für zugelassene Kurse [Z22]; Vermittlungsbudget für Kosten rund um eine konkrete Stelle oder Ausbildung, beantragt, bevor Kosten entstehen [Z29]; ob es auch eine Kursgebühr trägt, entscheidet das Jobcenter im Einzelfall (E). Seit dem 1. Juli 2026 prüft das Jobcenter zuerst, ob eine Vermittlung möglich ist (Dokument 21, Kapitel 2). Am stärksten ist ein Antrag mit einer Stelle oder einem Auftrag, der den Nachweis verlangt (E).
 2. **Kostenlos lernen, wo es geht.** Seminare der eigenen Berufsgenossenschaft [Z32]; im anstellenden Betrieb zahlt meist der Arbeitgeber Stapler und Hubarbeitsbühne (E).
-3. **Für den Meister: Aufstiegs-BAföG.** Die Hälfte der Lehrgangs- und Prüfungskosten als Zuschuss, der Rest als Darlehen; bei bestandener Prüfung wird die Hälfte des Darlehens erlassen, bei Gründung eines eigenen Betriebs das ganze; in Vollzeit kommt ein Unterhaltsbeitrag als Zuschuss dazu [Z31] (Bs). Dazu die Meisterprämie Baden-Württemberg (Dokument 21, Kapitel 2). Eine Reform zum Winter 2026/27 soll den Zuschuss erhöhen; vor dem Antrag prüfen (N). Ob die Betriebsleitung in der Genossenschaft als Gründung zählt, ist offen (N).
+3. **Für den Meister: Aufstiegs-BAföG.** Die Hälfte der Lehrgangs- und Prüfungskosten als Zuschuss, der Rest als Darlehen; bei bestandener Prüfung wird die Hälfte des Darlehens für die Gebühren erlassen, bei Gründung eines eigenen Betriebs der ganze Rest; in Vollzeit kommt ein Unterhaltsbeitrag als Zuschuss dazu [Z42, Z43] (B). Dazu die Meisterprämie Baden-Württemberg [Z47]. Die Reform tritt voraussichtlich am 1. August 2027 in Kraft, nicht schon im Winter 2026/27 [Z45]. Ob die Betriebsleitung in der Genossenschaft als Gründung zählt, ist offen (N). Alles im Detail: Kapitel 7.5.
 4. **Die Gemeinschaft hilft, sobald es sie gibt.** Den Qualifizierungsfonds gibt es erst in der Genossenschaft (Dokument 21, Kapitel 4). Im Keim bleibt der Zeit-Tausch: Wer einen Kurs gemacht hat, gibt sein Wissen in einer Lerngruppe weiter (S).
 5. **Die Reihenfolge.** Zuerst, was sofort Aufträge oder eine Stelle bringt (Stapler, Hubarbeitsbühne, Motorsäge), dann, was ein Feld öffnet (Lehmbau), dann der Meister (S). Wer keinen Abschluss hat, klärt früh mit der Kammer den Weg zum Gesellenbrief (7.2); das Gespräch kostet nichts (E), und jedes weitere Jahr im Beruf zählt (S).
 
 ## 7.4 Groß gedacht
 
 Ein Meisterbrief in der Gemeinschaft ist mehr als ein Abschluss: Mit einer Betriebsleitung öffnet sich ein ganzes Handwerk für alle Mitglieder, die dort arbeiten (Kapitel 3 und 4). Eine Fachkraft Lehmbau macht aus Erfahrung mit Lehm und Stroh ein Erwerbsfeld, das der Erde nützt statt ihr zu schaden. Und jeder kleine Nachweis, den jemand mitbringt, ist ein Baustein im Kompetenz-Inventar der ersten Zelle (Dokument 21, Kapitel 10): Wer früh festhält, wer welche Jahre, Kurse und Nachweise hat, sieht, welcher Nachweis der Engpass ist, und kann ihn gezielt fördern (S).
+
+## 7.5 Aufstiegs-BAföG für den Meister im Detail
+
+Das Aufstiegs-BAföG (Gesetz: AFBG, oft „Meister-BAföG“) ist die wichtigste Förderung auf dem Weg zum Meister. Es zahlt einen Teil der Lehrgangs- und Prüfungsgebühren und des Materials für das Meisterprüfungsprojekt, in Vollzeit auch Geld zum Leben. Ein Teil ist Zuschuss, der Rest ein günstiges Darlehen der KfW, das bei bestandener Prüfung zur Hälfte, bei einer eigenen Gründung ganz erlassen wird. Eine Altersgrenze gibt es nicht. Stand der Zahlen: 13. November 2026.
+
+**Wer gefördert wird.** Gefördert wird die Vorbereitung auf Meisterprüfungen im Handwerk nach §§ 42 bis 42d, 42f, 45 und 51a HwO (§ 2 Abs. 1 AFBG) [Z42] (B). In **Vollzeit** braucht der Kurs mindestens 400 Unterrichtsstunden zu 45 Minuten, endet innerhalb von 36 Monaten und hat in der Regel an vier Werktagen je Woche mindestens 25 Stunden; in **Teilzeit** mindestens 400 Stunden innerhalb von 48 Monaten und im Durchschnitt mindestens 18 Stunden im Monat (§ 2 Abs. 3 und 4 AFBG) [Z42] (B). Vor Beginn braucht man die Vorqualifikation, die die Prüfungsordnung verlangt, etwa den Gesellenbrief; sie kann bis zum Ende des ersten Abschnitts nachgeholt werden, vorher gibt es keinen Unterhaltsbeitrag (§ 9 AFBG). Ein Bachelor schadet nicht, ein Master schließt aus [Z42] (B). Wer erst über die Externenprüfung zum Gesellenbrief kommt (7.2), kann danach gefördert werden.
+
+| Posten | Heute (Stand 13.11.2026) | Nach der Reform (geplant ab 1. August 2027) | Hängt ab von Einkommen und Vermögen? |
+|---|---|---|---|
+| Lehrgangs- und Prüfungsgebühren | bis 15.000 €, 50 % Zuschuss, Rest KfW-Darlehen [Z42] | bis 18.000 € [Z45] | nein |
+| Meisterprüfungsprojekt (Material) | die Hälfte der nötigen Materialkosten, höchstens 2.000 €; davon 50 % Zuschuss, Rest Darlehen [Z42] | höchstens 4.000 € [Z45] | nein |
+| Erlass bei bestandener Prüfung | 50 % des Darlehens für die Gebühren [Z42] | 60 % [Z45] | nein |
+| Unterhalt in Vollzeit | bis 1.019 € im Monat für Alleinstehende, voller Zuschuss [Z43]; je 235 € mehr für Partner und je Kind [Z42] | nicht genannt | ja |
+| Kinderbetreuung für Alleinerziehende (Kind unter 14 oder mit Behinderung) | 150 € je Kind und Monat, Zuschuss, Voll- und Teilzeit [Z42] | 160 € [Z45] | nein |
+
+**Unterhalt in Vollzeit.** Vom eigenen Einkommen bleiben 353 € im Monat frei, ein Minijob ist anrechnungsfrei [Z43] (Bs). Vom Vermögen bleiben 45.000 € frei, dazu 2.300 € für Partner und je Kind (§ 17a AFBG) [Z42] (B); eine angemessene selbstgenutzte Wohnung und ein Auto zählen nicht [Z43] (Bs). In der Phase der Prüfungsvorbereitung kann der Unterhalt als Darlehen kommen (§ 12 Abs. 3 AFBG) [Z42]. In Teilzeit gibt es keinen Unterhaltsbeitrag, auch nach der Reform nicht [Z45, Z46].
+
+**Das Darlehen.** Es kommt von der KfW, zum 6-Monats-EURIBOR plus einem Prozentpunkt, auf Wunsch mit Festzins für bis zu zehn Jahre. Während des Kurses und zwei Jahre danach, höchstens sechs Jahre, fallen weder Zinsen noch Raten an. Danach wird in höchstens zehn Jahren zurückgezahlt, mindestens 128 € im Monat; bei niedrigem Einkommen kann man bis zu fünf Jahre freigestellt werden (§§ 13, 13a AFBG) [Z42] (B). Man muss das Darlehen nicht annehmen; der Zuschuss bleibt (E, nicht neu geprüft).
+
+**Erlass.** Bei bestandener Prüfung wird die Hälfte des noch nicht fälligen Darlehens für Lehrgangs- und Prüfungsgebühren erlassen (§ 13b Abs. 1 AFBG). Wer innerhalb von drei Jahren nach dem Kurs ein Unternehmen im Inland gründet, übernimmt oder erweitert, dort überwiegend unternehmerisch verantwortlich ist und es mindestens drei Jahre als Haupterwerb führt, bekommt auf Antrag den ganzen Rest dieses Darlehens erlassen (§ 13b Abs. 2 AFBG). Bei einem Kind unter 14, einem Kind mit Behinderung oder der Pflege eines Angehörigen ab Pflegegrad 3 und niedrigem Einkommen sind Stundung und Erlass möglich (§ 13b Abs. 3 AFBG) [Z42] (B). Das Darlehen für das Material fällt weder unter den Erlass bei bestandener Prüfung noch unter den bei Gründung; beide beziehen sich nur auf das Darlehen für die Gebühren (§ 13b Abs. 1 und 2 AFBG) [Z42] (B).
+
+**Antrag in Freiburg.** Zuständig ist das Amt für Ausbildungsförderung am Ort der Hauptwohnung, im Stadtkreis bei der Stadtverwaltung, im Landkreis beim Landratsamt; für Freiburg also die Stadtverwaltung [Z44] (B, Dienststelle vor dem Antrag über die Postleitzahlensuche auf aufstiegs-bafoeg.de prüfen). Der Antrag geht online über „AFBG Digital“ mit der BundID [Z43]. Unterhalt und Kinderbetreuungszuschlag gibt es frühestens ab dem Monat des Antrags; die Gebührenförderung kann bis zum Ende des Kurses beantragt werden; empfohlen ist der Antrag drei Monate vor Kursbeginn [Z44] (Bs). Hotline: 0800 622 36 34 [Z44].
+
+**Dazu in Baden-Württemberg.** Die **Meisterprämie** beträgt 1.500 € nach bestandener Meisterprüfung im Handwerk (Stand Januar 2026) [Z47] (Bs); der Koalitionsvertrag 2026 kündigt laut Handwerk BW eine Verdopplung auf 3.000 € an, ob und ab wann, ist offen [Z48] (Bs). Die **Meistergründungsprämie** ist ein Tilgungszuschuss von 10 % auf ein Gründungsdarlehen der L-Bank, höchstens 10.000 € [Z47, Z49] (Bs, vor einem Antrag bei der L-Bank prüfen).
+
+**Die Reform.** Die Bundesregierung hat am 15. Juli 2026 das Fünfte Gesetz zur Änderung des AFBG beschlossen (Drucksache 21/8412); erste Lesung am 14. Oktober 2026, Anhörung am 9. November 2026; Inkrafttreten geplant zum 1. August 2027 [Z45, Z46] (B). Neu: Gebühren bis 18.000 €, Material bis 4.000 €, Erlass bei Bestehen 60 %, Kinderbetreuung 160 €; Zuschüsse des Arbeitgebers werden nicht mehr angerechnet [Z45, Z46]. Die Sachverständigen begrüßen den Entwurf, halten ihn aber für zu klein; gefordert werden unter anderem eine zweite Förderung auf derselben Stufe, Unterhalt auch in Teilzeit und einfachere Regeln für die Kursdichte [Z46]. Beschlossen ist das Gesetz noch nicht (N): Vor einem Antrag gilt, was dann im Gesetz steht.
+
+**Durchgerechnet (E).** Annahmen: Meisterkurs Tischler 9.700 € für Lehrgang und Prüfung (obere Spanne aus Dokument 21, Kapitel 2), 2.000 € Material für das Meisterstück, Prüfung bestanden, berufsbegleitend in Teilzeit, ohne Unterhalt.
+
+| | Nach heutigem Recht | Nach der Reform (Zuschuss weiter 50 % angenommen) |
+|---|---|---|
+| Zuschuss Lehrgang und Prüfung | 4.850 € | 4.850 € |
+| Zuschuss Material (gefördert wird die Hälfte von 2.000 €, also 1.000 €; davon 50 %) | 500 € | 500 € |
+| Darlehen | 5.350 € | 5.350 € |
+| davon erlassen bei Bestehen | 2.425 € (50 % von 4.850 €) | 2.910 € (60 % von 4.850 €) |
+| bleibt zurückzuzahlen | 2.925 €, also rund 23 Monatsraten zu 128 € | 2.440 €, rund 19 Raten |
+| Meisterprämie BW | 1.500 € | 1.500 € (3.000 €, wenn die Verdopplung kommt) |
+| eigene Last nach Prämie | rund 1.425 € | rund 940 € (oder weniger) |
+
+Wer nach dem Meister einen eigenen Betrieb gründet und ihn drei Jahre im Haupterwerb führt, zahlt das Gebühren-Darlehen gar nicht zurück; es bliebe nur das Material-Darlehen von 500 €.
+
+**Was das für BtMM heißt.**
+- **Der Meister öffnet ein Handwerk für alle:** Mit einer Meisterin oder einem Meister als Betriebsleitung kann die Genossenschaft in die Handwerksrolle eingetragen werden, und alle Mitglieder dürfen dort arbeiten (Kapitel 3 und 4). Das Aufstiegs-BAföG macht diesen Schritt für eine Person mit wenig Geld tragbar (S).
+- **Teilzeit passt zur Genossenschaft:** Mindestens 18 Unterrichtsstunden im Monat lassen sich neben einer Stelle in einem Gemeinschaftsbetrieb schaffen; den Unterhalt gibt es dann aber nicht (S).
+- **Der volle Erlass bei Gründung** verlangt eine eigene Gründung oder Übernahme mit überwiegender unternehmerischer Verantwortung. Wer als Beschäftigter einen Gemeinschaftsbetrieb der Genossenschaft leitet, erfüllt das voraussichtlich nicht; ob die Betriebsleitung oder ein Vorstandsamt reicht, klären KfW und Rechtsberatung (N). Der Erlass bei bestandener Prüfung gilt in jedem Fall.
+- **Wer trägt den Rest?** Den Darlehensanteil trägt die Person. Ab August 2027 werden Zuschüsse des Arbeitgebers nicht mehr angerechnet [Z45]; ob und wie die Genossenschaft dann einen Teil übernehmen kann, ohne dass es als Lohn oder Sachbezug zählt, klärt die Steuerberatung (N; Dokument 21, Kapitel 4, Qualifizierungsfonds).
+- **Die Prämie gehört der Person.** Meisterprämie und Erlass sind persönliche Leistungen; sie werden nicht Teil der Genossenschaft. Teilen bleibt freiwillig (S).
+
+**Ehrlich gesagt:** Die Reform ist beschlossen im Kabinett, nicht im Bundestag. Kosten und Dauer der Meisterkurse in Freiburg und Umgebung sind nicht neu geprüft. Verbindlich ist allein der Bescheid des Amts für Ausbildungsförderung; dieses Kapitel ist keine Rechts- oder Steuerberatung.
 
 # Quellen
 
@@ -342,3 +391,11 @@ Ein Meisterbrief in der Gemeinschaft ist mehr als ein Abschluss: Mit einer Betri
 | Z39 | Arbeitshilfe „FbW – Externenprüfung“ eines Jobcenters (Stand 6.2.2015, über FragDenStaat) | https://media.frag-den-staat.de/files/foi/61163/Externenprfung.pdf | Beratung bei der Kammer verpflichtend; Vorbereitungslehrgang nicht vorgeschrieben, aber angeraten; Bildungsgutschein für den Vorbereitungslehrgang nach Zustimmung der Kammer (älterer Stand) |
 | Z40 | Bundesagentur für Arbeit: Bildungsgutschein · IBB: Weiterbildungsgeld | https://www.arbeitsagentur.de/karriere-und-weiterbildung/bildungsgutschein | 150 € Weiterbildungsgeld im Monat bei abschlussorientierter Weiterbildung; Prämie 1.000 € für die Zwischenprüfung, 1.500 € für die Abschlussprüfung; anrechnungsfrei neben dem Grundsicherungsgeld, das seit 1.7.2026 gilt (IBB, Sekundärquelle) |
 | Z41 | IHK-Weiterbildung: Elektrofachkraft für festgelegte Tätigkeiten (IHK), Kurs 2037625 · bfw Bremerhaven: Elektrofachkraft für festgelegte Tätigkeiten | https://ihk-weiterbildung.de/anmeldeformular/2037625/ · https://www.bfw.de/Media/bfw-Dateien/bfw_Nord/Flyer/Bremerhaven/bfw-Bremerhaven-Elektrofachkraft-f%C3%BCr-festgelegte-Taetigkeiten.pdf | Voraussetzung abgeschlossene Berufsausbildung oder gleichwertige berufliche Tätigkeit, Zielgruppe u. a. Küchenmontage; Zielgruppe mit abgebrochener oder abgeschlossener Ausbildung oder entsprechender Arbeitserfahrung |
+| Z42 | Aufstiegsfortbildungsförderungsgesetz (AFBG), §§ 2, 9, 10, 12, 13, 13a, 13b, 17, 17a, 19a | https://www.gesetze-im-internet.de/afbg/ | Förderfähige Maßnahmen, Höchstbeträge, Zuschussanteile, Darlehen, Erlass, Freibeträge, Zuständigkeit (abgerufen 13.11.2026) |
+| Z43 | BMBFSFJ / aufstiegs-bafoeg.de: „Wie wird gefördert?“, „Wer wird gefördert?“, „Antrag stellen“ | https://www.aufstiegs-bafoeg.de/aufstiegsbafoeg/de/die-foerderung/wie-wird-gefoerdert/wie-wird-gefoerdert_node.html | Unterhalt bis 1.019 €, Einkommensfreibetrag 353 €, keine Altersgrenze, AFBG Digital (abgerufen 13.11.2026) |
+| Z44 | Leistungsbeschreibung Baden-Württemberg „Aufstiegs-BAföG beantragen“ (Regierungspräsidium Stuttgart) | https://www.sexau.de/pb/-/514710/aufstiegs-bafoeg-beantragen/vbid521 | Zuständig: Amt für Ausbildungsförderung (Stadtverwaltung bzw. Landratsamt); Förderbeginn; Unterlagen; Hotline |
+| Z45 | Bundesregierung: Aufstiegs-BAföG-Reform 2026 · BMBFSFJ: Das „Aufstiegs-BAföG“ wird attraktiver (15.07.2026) | https://www.bundesregierung.de/breg-de/aktuelles/aufstiegs-bafoeg-reform-2026-1674632 · https://www.bmbfsfj.bund.de/bmbfsfj/aktuelles/alle-meldungen/das-aufstiegs-bafoeg-wird-attraktiver-291316 | Kabinett 15.07.2026; 18.000 €, 4.000 €, 60 % Erlass, 160 €; Inkrafttreten 1. August 2027 |
+| Z46 | Deutscher Bundestag: Anhörung zur Reform des Aufstiegs-BAföG (9.11.2026) · hib 796/2026 | https://www.bundestag.de/dokumente/textarchiv/2026/kw46-pa-bildung-1225666 · https://www.bundestag.de/presse/hib/kurzmeldungen-1223260 | Drucksache 21/8412; Kritik und Forderungen der Sachverständigen |
+| Z47 | Deutsche Handwerks Zeitung: Meisterbonus & Co (Stand Januar 2026) | https://www.deutsche-handwerks-zeitung.de/meisterbonus-co-hier-gibt-es-praemien-fuer-meisterschueler-145931/ | BW: Meisterprämie 1.500 €, Meistergründungsprämie bis 10.000 € |
+| Z48 | Handwerk BW: Pressemitteilung Nr. 23 vom 06.05.2026 zum Koalitionsvertrag | https://handwerk-bw.de/fileadmin/media/Pressemitteilungen/2026/PM_23_Handwerk_BW_reagiert_auf_Koalitionsvertrag.pdf | Angekündigte Verdopplung der Meisterprämie auf 3.000 € |
+| Z49 | Gründerplattform: Meistergründungsprämie | https://gruenderplattform.de/unternehmen-gruenden/meistergruendungspraemie | BW: Tilgungszuschuss 10 % auf L-Bank-Darlehen, höchstens 10.000 € (Stand der Seite unklar) |

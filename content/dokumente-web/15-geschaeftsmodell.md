@@ -19,7 +19,7 @@ Gründung: so bald wie möglich, sobald drei Mitglieder da sind (§ 4 GenG). Ein
 **Grundlagen** (Finanzplan und Variante sind interne Rechenunterlagen und nicht veröffentlicht):
 - [S] Satzung (Dokument 08) (v9.1.4, Entwurf)
 - [O] Ordnungen (Dokument 08a) (v2.0.3, Entwurf)
-- [P] Finanzplan v3.10 vom 24.11.2026 (Entwurf, Szenarien REAL / REAL-TURNUS / ZIEL / PESS, Planjahre; Rechengröße, kein Termin), gerechnet mit der Gebührenordnung des Prüfungsverbands: Beitrag 100 €/Jahr, Gründungsprüfung 750 € pauschal, Pflichtprüfung vorsichtig 1.000 € netto je Jahr (Variante REAL-TURNUS: Prüfung im 2-Jahres-Turnus).
+- [P] Finanzplan v3.12 vom 27.11.2026 (Entwurf, Szenarien REAL / REAL-TURNUS / ZIEL / PESS, Planjahre; Rechengröße, kein Termin; Detailtabellen teils noch v3.10), gerechnet mit der Gebührenordnung des Prüfungsverbands: Beitrag 100 €/Jahr, Gründungsprüfung 750 € pauschal, Pflichtprüfung vorsichtig 1.000 € netto je Jahr (Variante REAL-TURNUS: Prüfung im 2-Jahres-Turnus).
 - [V] Variante Mitgliedergeschäft v1.0 zu Finanzplan v3.10 vom 24.11.2026 (Entwurf, Varianten MG-0 und MG-10; Ergebnis REAL unverändert).
 
 ---
@@ -32,7 +32,7 @@ Gründung: so bald wie möglich, sobald drei Mitglieder da sind (§ 4 GenG). Ein
 - **Erstes Geschäftsfeld:** Körperarbeit unter der Marke Back to Balance, zwei Sitzungstage je Woche [P].
 - **Mitglieder:** mindestens 3 zur Gründung; Plan REAL/ZIEL 3 / 4 / 5 / 6 / 6 Mitglieder zum 31.12. der Jahre 1–5 (Rechengröße, kein Termin), PESS 3 / 3 / 4 / 4 (Jahre 2–5) [P].
 - **Ergebnis REAL der Jahre 1–5 (Rechengröße, kein Termin):** −4.094 / −1.084 / −82 / +471 / +383 € [P]. Bei Prüfung im 2-Jahres-Turnus: −4.094 / −1.084 / +413 / +1.066 / +978 €. ZIEL −3.520 / +106 / +1.278 / +1.984 / +1.355 €. PESS (Start in Jahr 2) −13.799 / −9.146 / −9.083 / −9.120 €.
-- **Kapital zur Gründungsversammlung:** Geschäftsanteile der Gründungsmitglieder rund 1.200 € [P]. Zusätzlich ist ein Nachrangdarlehen eingeplant (Planannahme, keine Zusage). Direktkredite sind für die Zeit nach der Gründung angedacht, Bedingungen noch offen und in rechtlicher Prüfung, nachrangig, Totalverlust möglich.
+- **Kapital zur Gründungsversammlung:** Geschäftsanteile im Plan REAL 3.600 € (9 × 400 €); gesucht werden rund 13 Gründungsmitglieder (Zielzahl, keine Bedingung, Gründung ab 3) [P]. Zusätzlich ist ein Nachrangdarlehen eingeplant (REAL 2.000 €, Planannahme, keine Zusage). Direktkredite sind für die Zeit nach der Gründung angedacht, Bedingungen noch offen und in rechtlicher Prüfung, nachrangig, Totalverlust möglich.
 - **Organe:** Vorstand (bei bis zu 20 Mitgliedern auch eine Person, § 24 Abs. 2 S. 3 GenG), kein Aufsichtsrat (§ 9 Abs. 1 S. 2 GenG), Generalversammlung mit Bevollmächtigtem (§ 39 Abs. 1 S. 2 GenG) (§§ 3–5 [S]).
 
 ## 2 Förderzweck und Mitgliedergeschäft
@@ -44,7 +44,7 @@ Die eG fördert den Erwerb und die Wirtschaft ihrer Mitglieder durch gemeinschaf
 | Förderweg | Was das Mitglied bekommt | Grundlage | Im Plan |
 |---|---|---|---|
 | **Arbeit und Einkommen (Produktivgenossenschaft)** | Mitglieder arbeiten in der eG gegen Lohn; jede bezahlte Stunde mindestens mit Mindestlohn, Arbeitszeitkonto, Arbeit auf Abruf mit festen Mindeststunden | § 1 Abs. 4 [S]; §§ 9–10 [O]; MiLoG; § 12 TzBfG | ja: Lohnsumme an Mitglieder inkl. Abgaben REAL 1.152 / 2.387 / 3.124 / 3.613 / 3.702 € (Jahre 1–5), ZIEL 1.508 / 3.094 / 3.956 / 4.606 / 4.719 €; Minijob, höchstens 231 €/Monat brutto REAL Jahr 4 [P] |
-| **Gemeinsame Infrastruktur für die eigene Tätigkeit** | Räume, Buchungssystem, Abrechnung, Versicherung, Steuerberatung und Prüfung werden gemeinsam getragen statt einzeln | § 1 Abs. 4 [S] | ja, als Fixkosten der eG: 3.644 €/Jahr zuzüglich Pflichtprüfung 1.190 € brutto (REAL) [P] |
+| **Gemeinsame Infrastruktur für die eigene Tätigkeit** | Räume, Buchungssystem, Abrechnung, Versicherung, Steuerberatung und Prüfung werden gemeinsam getragen statt einzeln | § 1 Abs. 4 [S] | ja, als Fixkosten der eG: 2.864 €/Jahr zuzüglich Pflichtprüfung 1.190 € brutto (REAL, Finanzplan v3.12) [P] |
 | **Körperarbeit für Mitglieder** | Mitglieder können die Leistungen der eG selbst in Anspruch nehmen | § 1 Abs. 4 [S] | 1 Sitzung je Mitglied und Quartal [ANNAHME], Teil der Planmenge; Umsatz mit Mitgliedern 782 / 1.434 / 1.793 / 2.152 / 2.152 € (Jahre 1–5); kein eigener Mitgliederpreis, ein Preis für alle [V] |
 | **Gemeinsame Einrichtungen** | gemeinsamer Einkauf, Mobilität, Räume, Werkzeug | § 1 Abs. 4 [S] | 0 € im Plan (erst ab mehr Mitgliedern) |
 | **Mitbestimmung und Beteiligung** | eine Stimme je Mitglied, monatlicher Bericht in Textform über Liquidität, Ergebnis und Fortführungsprognose | § 43 Abs. 3 GenG; § 5 Abs. 4, § 3 Abs. 5 [S] | – |
@@ -79,20 +79,20 @@ Der Vorstand weist im Lagebericht jährlich aus: Zahl der Mitglieder, bezahlte S
 
 ## 4 Mitglieder, Anteile, Mitgliedschaft
 - **Geschäftsanteil:** 100 €, Geldeinlage; sofort oder in Monatsraten ab 10 €, voll spätestens zehn Monate nach Zulassung (§ 2 Abs. 1 [S], § 7 Nr. 1 GenG). Mit Zustimmung des Vorstands bis zu zehn Anteile (§ 2 Abs. 2 [S], § 7a Abs. 1 GenG). Keine Nachschüsse (§ 2 Abs. 4 [S]).
-- **Plan:** Gründer 3 × 400 € = 1.200 €, voll bis zur Gründungsversammlung; neue Mitglieder je ein Anteil in zehn Raten à 10 €. Geschäftsguthaben 31.12. REAL/ZIEL 1.200 / 1.300 / 1.400 / 1.500 / 1.500 € (Jahre 1–5), PESS 1.200 / 1.200 / 1.300 / 1.300 € (Jahre 2–5) [P].
+- **Plan:** REAL 9 Gründer à 400 € = 3.600 €, voll bis zur Gründungsversammlung; Zielzahl rund 13 Gründungsmitglieder (keine Bedingung, Gründung ab 3). Neue Mitglieder je ein Anteil in zehn Raten à 10 €. Der ältere Geschäftsguthaben-Pfad (3 Gründer) in den Detailtabellen wird mit v3.12 nachgezogen [P].
 - **Kündigung:** in Textform mit einer Frist von einem Jahr zum Schluss des Geschäftsjahres (§ 6 Abs. 1 [S], § 65 Abs. 2 S. 1 GenG); Auseinandersetzung nach § 73 GenG (§ 6 Abs. 4 [S]).
 - **Wachstumsgrenze:** Aufnahme des 21. Mitglieds nur mit Zustimmung der Generalversammlung, mit vorsorglichen Wahlen und Satzungsänderungen (§ 3 Abs. 4 [S]).
-- **Stand:** 1 von mindestens 3 Gründungsmitgliedern; Mitgliederliste (§ 30 GenG).
+- **Stand:** 1 von mindestens 3 Gründungsmitgliedern (gesetzliches Minimum); gesucht werden rund 13. Mitgliederliste (§ 30 GenG).
 
 ## 5 Organisation und Kontrolle
 - **Vorstand:** von der Generalversammlung gewählt; bei bis zu 20 Mitgliedern auch eine Person (§ 3 Abs. 1 [S], § 24 Abs. 2 S. 3 GenG). Vorstand unbezahlt, nur Organaufgaben [P]. Die Besetzung steht noch nicht fest.
 - **Kein Aufsichtsrat:** Rechte bei der Generalversammlung, Bevollmächtigter für drei Jahre (§ 4 [S], § 9 Abs. 1 S. 2, § 39 Abs. 1 S. 2 GenG).
 - **Zustimmungsvorbehalte:** Kredite und Nachrang über den jährlichen Kreditrahmen, Investitionen und Dauerschuldverhältnisse über festgesetzte Beträge (§ 5 Abs. 7 [S], § 27 Abs. 1 S. 2 GenG). Nachrang nur mit qualifiziertem Rangrücktritt.
 - **Frühwarnung:** monatlicher Bericht gegen den beschlossenen Mindestpfad; sechs Monate darunter führen zur Einberufung der Generalversammlung und zu einem Ausgabenstopp (§ 3 Abs. 5 [S], § 12 [O]).
-- **Gründungsaufwand:** nur bis zum Budget der Gründungsversammlung (§ 11 [S]); Beschlussvorschlag Obergrenze 5.112 € (deckt auch eine Vorabprüfung der Satzung nach Aufwand), Plan REAL 1.392 € = Gründungsprüfung 892,50 € + Notar/Register 500 € [P].
+- **Gründungsaufwand:** nur bis zum Budget der Gründungsversammlung (§ 11 [S]); Beschlussvorschlag Obergrenze 1.550 € (Notar/Register vorsichtig 650 €), Plan REAL 1.392,50 € = Gründungsprüfung 892,50 € brutto + Notar/Register 500 € [P].
 - **Prüfungsverband:** Pflichtmitgliedschaft (§ 54 GenG, § 9 [S]); Pflichtprüfung im Plan vorsichtig 1.190 € brutto je Jahr zurückgestellt (REAL) [P].
 
-## 6 Planung der ersten fünf Jahre (aus Finanzplan v3.10)
+## 6 Planung der ersten fünf Jahre (Grundlage Finanzplan v3.12; GuV-Detailzahlen in dieser Tabelle noch Stand v3.10)
 
 ### 6.1 Plan-GuV REAL (Prüfung vorsichtig 1.000 €/Jahr, Lauf mit Nachrang als Planannahme)
 Rechengröße, kein Termin.

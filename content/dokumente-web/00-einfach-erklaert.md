@@ -1,6 +1,6 @@
 # BtMM einfach erklärt
 
-**Dokument 00 · Version 1.17.0 · Stand 2. November 2026**
+**Dokument 00 · Version 1.18.0 · Stand 26. November 2026**
 
 > **BtMM ist noch nicht gegründet.** Entwurf, keine Rechts- oder Steuerberatung.
 
@@ -113,7 +113,7 @@ Höfe, Läden, Werkstätten, Vereine und andere Genossenschaften können Partner
 
 # Vom Haus zur Stadt
 
-> **Wie es anfängt:** Erst leben, dann gründen. Am Anfang kaufen wir gemeinsam ein und tauschen Stunden, ganz ohne Genossenschaft. Gegründet wird, sobald der erste Betrieb Menschen anstellen will und auch die festen Kosten der Genossenschaft trägt. Das Gesetz verlangt drei Menschen; angestrebt sind drei, und wenn mehr dabei sind, sinken die Kosten je Kopf, gegründet wird auch dann. Wir gründen so früh wie möglich, sobald wir mindestens drei sind. Bis dahin arbeiten wir als Selbstständige zusammen; niemand wird angestellt (rechtlich offen, Fachleute fragen). Beim gemeinsamen Einkauf kauft jede:r auf eigene Rechnung; es gibt keine gemeinsame Kasse, sie ruht, bis Fachleute geklärt haben, dass sie ohne GbR-Haftung möglich ist (rechtlich offen, Fachleute fragen).
+> **Wie es anfängt:** Erst leben, dann gründen. Am Anfang kaufen wir gemeinsam ein und tauschen Stunden, ganz ohne Genossenschaft. Gegründet wird, sobald der erste Betrieb Menschen anstellen will und auch die festen Kosten der Genossenschaft trägt. Das Gesetz verlangt drei Menschen; wir suchen rund 13 Gründungsmitglieder. Das ist unser Ziel, keine Bedingung: Wir gründen so früh wie möglich, sobald wir mindestens drei sind. Bis dahin arbeiten wir als Selbstständige zusammen; niemand wird angestellt (rechtlich offen, Fachleute fragen). Beim gemeinsamen Einkauf kauft jede:r auf eigene Rechnung; es gibt keine gemeinsame Kasse, sie ruht, bis Fachleute geklärt haben, dass sie ohne GbR-Haftung möglich ist (rechtlich offen, Fachleute fragen).
 
 - **Haus** — ein Gemeinschaftshaus. Es wird nie verkauft.
 - **Quartier** — wie Vauban in Freiburg: Parken am Rand, Gärten statt Straßen.
