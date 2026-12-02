@@ -97,9 +97,10 @@ test('Seite je Dokument: Impressum-Link, Canonical, nur Deutsch mit Hinweis, sta
 
 test('Sitemap: Übersicht und alle 30 Dokumentseiten', () => {
   const q = lese('app/sitemap.ts')
-  assert.match(q, /'\/dokumente'/)
   assert.match(q, /dokumentSlugs\(\)/)
-  assert.match(q, /\/de\$\{pfad\}/)
+  const daten = lese('lib/sitemap-daten.mjs')
+  assert.match(daten, /'\/dokumente'/)
+  assert.match(daten, /\/de\$\{pfad\}/)
 })
 
 test('noindex nur auf Vorschau: Seiten setzen selbst kein noindex, Middleware und robots.ts regeln das', () => {

@@ -3,11 +3,20 @@ import { setRequestLocale } from 'next-intl/server'
 import { SeitenKopf, SeitenRahmen, WeiterLinks } from '@/components/btmm/Bausteine'
 import { GeldflussDiagramm } from '@/components/btmm/GeldflussDiagramm'
 import { NeueInhalteStil } from '@/components/btmm/NeueInhalteStil'
-import { SITE_URL } from '@/lib/seiten'
+import { SITE_URL, openGraphFuer, twitterFuer } from '@/lib/seiten'
 
 type P = { params: { locale: string } }
 export function generateMetadata({ params }: P): Metadata {
-  return { title: 'Geldfluss – Prozentzahlen einfach erklärt | BtMM', description: 'Vom Umsatz zu Grundlohn, Rücklagen, Bonus und gemeinsamer Zukunft: der BtMM-Geldfluss als übersichtliches Diagramm mit Prozenten und Beispielrechnung.', alternates: { canonical: `${SITE_URL}/${params.locale}/geldfluss` } }
+  const url = `${SITE_URL}/${params.locale}/geldfluss`
+  const title = 'Geldfluss – Prozentzahlen einfach erklärt | BtMM'
+  const description = 'Vom Umsatz zu Grundlohn, Rücklagen, Bonus und gemeinsamer Zukunft: der BtMM-Geldfluss als übersichtliches Diagramm mit Prozenten und Beispielrechnung.'
+  return {
+    title,
+    description,
+    alternates: { canonical: url },
+    openGraph: openGraphFuer({ title, description, url }),
+    twitter: twitterFuer(),
+  }
 }
 export default function GeldflussSeite({ params: { locale } }: P) {
   setRequestLocale(locale)

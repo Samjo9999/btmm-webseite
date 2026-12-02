@@ -13,7 +13,7 @@ import { SeitenKopf, Abschnitt, SeitenRahmen } from '@/components/btmm/Bausteine
 import { FaqLohn } from '@/components/btmm/FaqLohn'
 import { lueckenTexte } from '@/lib/inhalte/tuer-luecken'
 import { r3Texte } from '@/lib/inhalte/tuer-r3'
-import { SITE_URL, KONTAKT_MAIL, href } from '@/lib/seiten'
+import { SITE_URL, KONTAKT_MAIL, href, openGraphFuer, twitterFuer } from '@/lib/seiten'
 import { BRAND_FULL } from '@/lib/brand'
 import Link from 'next/link'
 
@@ -31,7 +31,13 @@ function kopf(t: ReturnType<typeof lueckenTexte>, thema: Thema, locale: string) 
 export function fuerDichMeta(thema: Thema, locale: string): Metadata {
   const k = kopf(lueckenTexte(locale), thema, locale)
   const url = `${SITE_URL}/${locale}/fuer-dich/${thema}`
-  return { title: { absolute: `${k.titel} | ${BRAND_FULL}` }, description: k.kurz, alternates: { canonical: url }, openGraph: { title: k.titel, description: k.kurz, url } }
+  return {
+    title: { absolute: `${k.titel} | ${BRAND_FULL}` },
+    description: k.kurz,
+    alternates: { canonical: url },
+    openGraph: openGraphFuer({ title: k.titel, description: k.kurz, url }),
+    twitter: twitterFuer(),
+  }
 }
 
 export async function FuerDichSeite({ locale, thema }: { locale: string; thema: Thema }) {

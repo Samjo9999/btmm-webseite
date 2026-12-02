@@ -13,6 +13,8 @@ import { ScrollToTop } from '@/components/ScrollToTop'
 import { BRAND_FULL } from '@/lib/brand'
 import { PfadLeiste } from '@/components/btmm/PfadLeiste'
 import { ZumInhalt } from '@/components/btmm/ZumInhalt'
+import { HreflangLinks } from '@/components/btmm/HreflangLinks'
+import { OG_BILD, SITE_ICONS, twitterFuer } from '@/lib/seiten'
 
 const ChatWidget = dynamic(
   () => import('@/components/ChatWidget').then(mod => ({ default: mod.ChatWidget })),
@@ -40,14 +42,14 @@ export const metadata: Metadata = {
   description:
     'BtMM – Back to Meaning Maximization: Teilen, was allein teuer ist. Genossenschaft im Aufbau: Start in Freiburg, Ziel weltweit. Klein anfangen ab 3 Leuten, kein Investment.',
   metadataBase: new URL('https://b-t-m-m.com'),
+  icons: SITE_ICONS,
   openGraph: {
     type: 'website',
     locale: 'de_DE',
-    url: 'https://b-t-m-m.com',
     siteName: BRAND_FULL,
-    images: [{ url: '/og-image.png', width: 1200, height: 630 }],
+    images: [OG_BILD],
   },
-  twitter: { card: 'summary_large_image' },
+  twitter: twitterFuer(),
 }
 
 export function generateStaticParams() {
@@ -75,6 +77,9 @@ export default async function LocaleLayout({
       dir={isRtl ? 'rtl' : 'ltr'}
       className={garamond.variable}
     >
+      <head>
+        <HreflangLinks />
+      </head>
       <body>
         <NextIntlClientProvider messages={messages}>
           <ZumInhalt locale={locale} />

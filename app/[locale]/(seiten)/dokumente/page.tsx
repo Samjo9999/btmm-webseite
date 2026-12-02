@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { Download, FileText } from 'lucide-react'
 import { BRAND_FULL } from '@/lib/brand'
+import { openGraphFuer, twitterFuer } from '@/lib/seiten'
 import { gruppiert, SITE } from '@/lib/dokumente-web.mjs'
 import pdfStand from '@/data/dokumente-pdf.json'
 
@@ -20,7 +21,8 @@ export function generateMetadata(): Metadata {
     title: { absolute: `${titel} | ${BRAND_FULL}` },
     description: text,
     alternates: { canonical: `${SITE}/de/dokumente` },
-    openGraph: { title: titel, description: text, url: `${SITE}/de/dokumente`, locale: 'de_DE' },
+    openGraph: openGraphFuer({ title: titel, description: text, url: `${SITE}/de/dokumente` }),
+    twitter: twitterFuer(),
   }
 }
 

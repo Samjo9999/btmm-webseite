@@ -4,6 +4,7 @@ import { notFound } from 'next/navigation'
 import { Download } from 'lucide-react'
 import { DokumentInhalt } from '@/components/DokumentInhalt'
 import { BRAND_FULL } from '@/lib/brand'
+import { openGraphFuer, twitterFuer } from '@/lib/seiten'
 import { lesen, slugs, gruppiert, beschreibung, pfad, downloadName, SITE } from '@/lib/dokumente-web.mjs'
 
 // Die Dokumente gibt es nur auf Deutsch. Andere Sprachen zeigen einen Hinweis und verweisen auf den deutschen Text.
@@ -22,7 +23,8 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
     title: { absolute: `${d.titel ?? 'Dokument'} (Version ${d.version}) | ${BRAND_FULL}` },
     description: beschreibung(d),
     alternates: { canonical: url },
-    openGraph: { title: d.titel ?? undefined, description: beschreibung(d), url, locale: 'de_DE' },
+    openGraph: openGraphFuer({ title: d.titel ?? 'Dokument', description: beschreibung(d), url }),
+    twitter: twitterFuer(),
   }
 }
 
