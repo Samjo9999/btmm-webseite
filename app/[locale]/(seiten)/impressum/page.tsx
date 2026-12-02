@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { SITE_URL, openGraphFuer, twitterFuer } from '@/lib/seiten'
 import { SectionReveal } from '@/components/AnimatedCounter'
 import contact from '@/data/contact.json'
 import { dseIpSatz } from '@/lib/tuerKi/dse-ip-satz.ts'
@@ -64,9 +65,17 @@ function tuerKiLive(): boolean {
   return an(process.env.TUER_KI_ENABLED) && an(process.env.WISSEN_LLM_ENABLED)
 }
 
-export const metadata: Metadata = {
-  title: 'Impressum & Datenschutz – Back to Meaning Maximization',
-  description: 'Impressum und Datenschutzerklärung von Back to Meaning Maximization, Freiburg im Breisgau.',
+export function generateMetadata({ params }: { params: { locale: string } }): Metadata {
+  const url = `${SITE_URL}/${params.locale}/impressum`
+  const title = 'Impressum & Datenschutz – Back to Meaning Maximization'
+  const description = 'Impressum und Datenschutzerklärung von Back to Meaning Maximization, Freiburg im Breisgau.'
+  return {
+    title,
+    description,
+    alternates: { canonical: url },
+    openGraph: openGraphFuer({ title, description, url }),
+    twitter: twitterFuer(),
+  }
 }
 
 export default async function ImpressumPage({ params }: { params: Promise<{ locale: string }> }) {

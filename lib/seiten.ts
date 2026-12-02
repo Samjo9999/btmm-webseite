@@ -7,6 +7,30 @@ import { BRAND_FULL } from '@/lib/brand'
 export const SITE_URL = 'https://b-t-m-m.com'
 export const KONTAKT_MAIL = 'office@b-t-m-m.com'
 
+export const OG_BILD_URL = `${SITE_URL}/og-image.png`
+export const OG_BILD = { url: OG_BILD_URL, width: 1200, height: 630 }
+
+export const SITE_ICONS: NonNullable<Metadata['icons']> = {
+  icon: [{ url: '/favicon.ico', sizes: 'any', type: 'image/x-icon' }],
+  apple: [{ url: '/logo.png', sizes: '512x512', type: 'image/png' }],
+}
+
+export function openGraphFuer(opts: { title: string; description: string; url: string }): NonNullable<Metadata['openGraph']> {
+  return {
+    type: 'website',
+    locale: 'de_DE',
+    siteName: BRAND_FULL,
+    title: opts.title,
+    description: opts.description,
+    url: opts.url,
+    images: [OG_BILD],
+  }
+}
+
+export function twitterFuer(): NonNullable<Metadata['twitter']> {
+  return { card: 'summary_large_image', images: [OG_BILD_URL] }
+}
+
 export type Seite = {
   pfad: string
   titel: string
@@ -138,11 +162,13 @@ export function seitenMeta(
   const seite = SEITEN[s]
   const titel = text?.titel ?? seite.titel
   const beschreibung = text?.beschreibung ?? seite.beschreibung
+  const url = absUrl(s, locale)
   return {
     title: { absolute: `${titel} | ${BRAND_FULL}` },
     description: beschreibung,
-    alternates: { canonical: absUrl(s, locale) },
-    openGraph: { title: titel, description: beschreibung, url: absUrl(s, locale), locale: 'de_DE' },
+    alternates: { canonical: url },
+    openGraph: openGraphFuer({ title: titel, description: beschreibung, url }),
+    twitter: twitterFuer(),
   }
 }
 

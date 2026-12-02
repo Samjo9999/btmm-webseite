@@ -4,7 +4,7 @@ import { notFound } from 'next/navigation'
 import { setRequestLocale } from 'next-intl/server'
 import { SeitenKopf, Abschnitt, Offen, Knopf, WeiterLinks, JsonLd, SeitenRahmen, Marke } from '@/components/btmm/Bausteine'
 import { VERTIEFUNGEN } from '@/lib/inhalte/vertiefungen'
-import { SITE_URL, KONTAKT_MAIL, breadcrumbLd } from '@/lib/seiten'
+import { SITE_URL, KONTAKT_MAIL, breadcrumbLd, openGraphFuer, twitterFuer } from '@/lib/seiten'
 
 type P = { params: { locale: string; slug: string } }
 
@@ -12,7 +12,13 @@ export function generateMetadata({ params }: P): Metadata {
   const artikel = VERTIEFUNGEN.find(a => a.slug === params.slug)
   if (!artikel) return {}
   const url = `${SITE_URL}/${params.locale}/wissen/${artikel.slug}`
-  return { title: `${artikel.titel} | BtMM`, description: artikel.kurz, alternates: { canonical: url }, openGraph: { title: artikel.titel, description: artikel.kurz, url } }
+  return {
+    title: `${artikel.titel} | BtMM`,
+    description: artikel.kurz,
+    alternates: { canonical: url },
+    openGraph: openGraphFuer({ title: artikel.titel, description: artikel.kurz, url }),
+    twitter: twitterFuer(),
+  }
 }
 
 export default function WissensSeite({ params: { locale, slug } }: P) {

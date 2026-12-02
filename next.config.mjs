@@ -10,7 +10,12 @@ const TUER_KI_UI = an(process.env.TUER_KI_ENABLED) && an(process.env.WISSEN_LLM_
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  poweredByHeader: false,
   async redirects() {
+    const datenschutz = [
+      { source: '/de/datenschutz', destination: '/de/impressum#datenschutz', permanent: true },
+      { source: '/datenschutz', destination: '/de/impressum#datenschutz', permanent: true },
+    ]
     // Alte Dokumentseiten und PDFs (vor 25.11.2026) -> neue Dokumentseiten, damit nur eine Fassung gilt.
     const alt = Object.entries(ALT_NACH_NEU).flatMap(([alt, neu]) => [
       { source: `/:locale/dokumente/${alt}`, destination: `/:locale/dokumente/${neu}`, permanent: true },
@@ -23,7 +28,7 @@ const nextConfig = {
         { source, destination: `/pdf/${slug}.pdf`, permanent: false }
       ))
     )
-    return [...alt, ...nurPdf]
+    return [...datenschutz, ...alt, ...nurPdf]
   },
   async rewrites() {
     return [
