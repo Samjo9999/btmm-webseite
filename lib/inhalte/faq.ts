@@ -6,7 +6,7 @@ export const FAQ: FaqEintrag[] = [
   {
     frage: 'Was ist BtMM?',
     antwort:
-      'BtMM heißt „Back to Meaning Maximization“. Wir sind Menschen, die teilen, was allein teuer ist: Einkauf, Auto, Raum und Werkzeug. Später wollen wir gemeinsame Betriebe und Häuser, die nie verkauft werden. Wir fangen klein an, mit drei Leuten in Freiburg.',
+      'BtMM heißt „Back to Meaning Maximization“. Eine Wirtschaft, in der Sinn mehr zählt als Gewinn. Start in Freiburg, Ziel weltweit. Wir teilen Einkauf, Auto, Raum und Werkzeug. Später wollen wir gemeinsame Betriebe und Häuser, die nie verkauft werden. Wir fangen klein an, mit drei Leuten in Freiburg.',
   },
   {
     frage: 'Muss ich Geld investieren?',
@@ -51,6 +51,6 @@ export const FAQ: FaqEintrag[] = [
   {
     frage: 'Wie komme ich zur BtMM-App?',
     antwort:
-      'Eine kurze Vorstellung der App steht auf der Seite „App“. Die App selbst läuft unter app.b-t-m-m.com. Bestehende Konten melden sich dort wie gewohnt an. Für ein neues Konto brauchst du zurzeit einen Einladungscode. Wenn du die App nutzen möchtest, schreib an office.btmm@gmail.com oder geh auf Mitmachen.',
+      'Eine kurze Vorstellung der App steht auf der Seite „App“. Die App selbst läuft unter app.b-t-m-m.com. Bestehende Konten melden sich dort wie gewohnt an. Für ein neues Konto brauchst du immer einen Zugangscode. Wenn du die App nutzen möchtest, schreib an office.btmm@gmail.com oder geh auf Mitmachen.',
   },
 ]

@@ -1,5 +1,10 @@
 {
+  "meta": {
+    "titel": "利益より意味が重んじられる経済。スタートは Freiburg、目指すのは世界。",
+    "beschreibung": "BtMM – Back to Meaning Maximization. 利益より意味が重んじられる経済。スタートは Freiburg、目指すのは世界。3人から小さく始める。投資ではない。"
+  },
   "hero": {
+    "slogan": "利益より意味が重んじられる経済。スタートは Freiburg、目指すのは世界。",
     "tagline": "支え合う経済。",
     "untertitel": "Back to Meaning Maximizationは経済的な力と人間の尊厳を結びつけます — 仕事と生活がバランスを保つ世界のために。",
     "cta_konzept": "コンセプトを知る",

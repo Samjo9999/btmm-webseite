@@ -1,5 +1,10 @@
 {
+  "meta": {
+    "titel": "一种意义重于利润的经济。始于 Freiburg，面向全世界。",
+    "beschreibung": "BtMM – Back to Meaning Maximization. 一种意义重于利润的经济。始于 Freiburg，面向全世界。从 3 人小规模起步，不是投资。"
+  },
   "hero": {
+    "slogan": "一种意义重于利润的经济。始于 Freiburg，面向全世界。",
     "tagline": "承载人心的经济。",
     "untertitel": "Back to Meaning Maximization 将经济实力与人的尊严相结合——为了一个工作与生活平衡的世界。",
     "cta_konzept": "了解理念",

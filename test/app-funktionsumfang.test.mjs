@@ -42,7 +42,7 @@ test('messages/de/app.json bleibt kurz, ehrlich und ohne erfundene Zahlen', () =
   assert.match(s, /15 Werkzeuge/)
   assert.match(s, /11 Sprachen/)
   assert.match(s, /Meinungsbild/)
-  assert.match(s, /Einladungscode/)
+  assert.match(s, /Neue Konten brauchen immer einen Zugangscode\./)
   assert.match(s, /app\.b-t-m-m\.com/)
   assert.match(s, /Arbeitsabsprache ohne Rechtswirkung/)
   assert.match(s, /Zur App öffnen/)
@@ -115,4 +115,25 @@ test('alle messages/*/app.json haben dieselbe Schlüsselstruktur wie de', () => 
     }
   }
   assert.deepEqual(abweichungen, [])
+})
+
+test('neue Konten brauchen immer einen Zugangscode, nicht zurzeit einen Einladungscode', () => {
+  const de = fs.readFileSync(deApp, 'utf8')
+  assert.match(de, /Neue Konten brauchen immer einen Zugangscode\./)
+  const messagesDir = path.join(root, 'messages')
+  const treffer = []
+  const walk = (dir) => {
+    for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+      const p = path.join(dir, e.name)
+      if (e.isDirectory()) walk(p)
+      else if (e.isFile()) {
+        const s = fs.readFileSync(p, 'utf8')
+        if (s.includes('zurzeit einen Einladungscode') || s.includes('aktuell einen Einladungscode')) {
+          treffer.push(path.relative(root, p))
+        }
+      }
+    }
+  }
+  walk(messagesDir)
+  assert.deepEqual(treffer, [])
 })

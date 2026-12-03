@@ -39,7 +39,7 @@ window.BTMM_TUER_TEXTE = {
       online: "Gut, dass du uns gefunden hast.",
       vorort: "Schön, dass wir uns schon begegnet sind.",
       skeptisch: "Gut, dass du genau hinschaust.",
-      sparen: "Da setzt BtMM an: teilen, was allein teuer ist.",
+      sparen: "Da setzt BtMM an: Eine Wirtschaft, in der Sinn mehr zählt als Gewinn. Start in Freiburg, Ziel weltweit.",
       arbeiten: "Arbeit hat bei BtMM einen festen Platz.",
       wohnen: "Wohnen ist eine der großen Fragen bei BtMM.",
       sinn: "Darum geht es im Kern: wirtschaften auf Augenhöhe.",
@@ -144,7 +144,7 @@ window.BTMM_TUER_TEXTE = {
     },
     echo: {
       freund: "Nice that someone told you about it.", online: "Good that you found us.", vorort: "Nice that we have already met.",
-      skeptisch: "Good that you are looking closely.", sparen: "That is where BtMM comes in: sharing what is expensive on your own.",
+      skeptisch: "Good that you are looking closely.", sparen: "That is where BtMM comes in: An economy where meaning matters more than profit. Starting in Freiburg, aiming worldwide.",
       arbeiten: "Work has a firm place in BtMM.", wohnen: "Housing is one of the big questions at BtMM.",
       sinn: "That is the heart of it: an economy among equals.", gruenden: "We are looking for the first members right now.",
       freiburg: "The first seed is growing in Freiburg.", weit: "You can also follow BtMM from afar.",
@@ -246,7 +246,7 @@ window.BTMM_TUER_TEXTE = {
     },
     echo: {
       freund: "C'est bien que quelqu'un t'en ait parlé.", online: "Content que tu nous aies trouvés.", vorort: "C'est bien que nous nous soyons déjà rencontrés.",
-      skeptisch: "C'est bien que tu regardes de près.", sparen: "C'est là qu'intervient BtMM : partager ce qui coûte cher quand on est seul.",
+      skeptisch: "C'est bien que tu regardes de près.", sparen: "C'est là qu'intervient BtMM : Une économie où le sens compte plus que le profit. Départ à Freiburg, horizon le monde entier.",
       arbeiten: "Le travail a une place bien à lui chez BtMM.", wohnen: "Le logement est l'une des grandes questions de BtMM.",
       sinn: "C'est l'essentiel : une économie d'égal à égal.", gruenden: "Nous cherchons en ce moment les premiers membres.",
       freiburg: "Le premier germe naît à Freiburg.", weit: "On peut aussi suivre BtMM de loin.",
@@ -348,7 +348,7 @@ window.BTMM_TUER_TEXTE = {
     },
     echo: {
       freund: "Qué bien que alguien te lo haya contado.", online: "Qué bien que nos hayas encontrado.", vorort: "Qué bien que ya nos hayamos visto.",
-      skeptisch: "Bien que mires con atención.", sparen: "Ahí es donde entra BtMM: compartir lo que solo resulta caro.",
+      skeptisch: "Bien que mires con atención.", sparen: "Ahí es donde entra BtMM: Una economía en la que el sentido cuenta más que el beneficio. Arranque en Freiburg, meta en el mundo entero.",
       arbeiten: "El trabajo tiene un lugar fijo en BtMM.", wohnen: "La vivienda es una de las grandes cuestiones de BtMM.",
       sinn: "De eso se trata en el fondo: una economía de igual a igual.", gruenden: "Ahora mismo buscamos a los primeros miembros.",
       freiburg: "El primer germen está naciendo en Friburgo.", weit: "BtMM también se puede seguir a distancia.",
@@ -450,7 +450,7 @@ window.BTMM_TUER_TEXTE = {
     },
     echo: {
       freund: "Que bom que alguém contou a você.", online: "Que bom que você nos encontrou.", vorort: "Que bom que já nos encontramos.",
-      skeptisch: "Bom que você olha com atenção.", sparen: "É aí que o BtMM entra: compartilhar o que sozinho sai caro.",
+      skeptisch: "Bom que você olha com atenção.", sparen: "É aí que o BtMM entra: Uma economia em que o sentido conta mais do que o lucro. Começo em Freiburg, destino o mundo inteiro.",
       arbeiten: "O trabalho tem um lugar fixo no BtMM.", wohnen: "A moradia é uma das grandes questões do BtMM.",
       sinn: "É disso que se trata no fundo: uma economia de igual para igual.", gruenden: "Estamos procurando agora os primeiros membros.",
       freiburg: "A primeira semente está nascendo em Friburgo.", weit: "O BtMM também pode ser acompanhado de longe.",
@@ -552,7 +552,7 @@ window.BTMM_TUER_TEXTE = {
     },
     echo: {
       freund: "Здорово, что кто-то тебе об этом рассказал.", online: "Хорошо, что ты нас нашёл(ла).", vorort: "Здорово, что мы уже встречались.",
-      skeptisch: "Хорошо, что ты смотришь внимательно.", sparen: "Именно здесь BtMM и помогает: делиться тем, что в одиночку дорого.",
+      skeptisch: "Хорошо, что ты смотришь внимательно.", sparen: "Именно здесь BtMM и помогает: Экономика, в которой смысл важнее прибыли. Старт в Freiburg, цель — весь мир.",
       arbeiten: "У работы в BtMM есть своё твёрдое место.", wohnen: "Жильё — один из главных вопросов в BtMM.",
       sinn: "В этом суть: хозяйствовать на равных.", gruenden: "Сейчас мы ищем первых участников.",
       freiburg: "Первый росток появляется во Фрайбурге.", weit: "За BtMM можно следить и издалека.",
@@ -654,7 +654,7 @@ window.BTMM_TUER_TEXTE = {
     },
     echo: {
       freund: "جميل أن أحدًا أخبرك عنه.", online: "يسعدنا أنك وجدتنا.", vorort: "جميل أننا التقينا من قبل.",
-      skeptisch: "جيد أنك تنظر بتمعّن.", sparen: "هنا يبدأ BtMM: أن نتشارك ما هو مكلف على الفرد وحده.",
+      skeptisch: "جيد أنك تنظر بتمعّن.", sparen: "هنا يبدأ BtMM: اقتصاد يكون فيه المعنى أهم من الربح. البداية في Freiburg، والهدف العالم كله.",
       arbeiten: "للعمل مكانة ثابتة في BtMM.", wohnen: "السكن من أكبر القضايا في BtMM.",
       sinn: "هذا هو جوهر الأمر: اقتصاد قائم على التكافؤ.", gruenden: "نبحث الآن عن الأعضاء الأوائل.",
       freiburg: "تنشأ البذرة الأولى في فرايبورغ.", weit: "يمكن متابعة BtMM من بعيد أيضًا.",
@@ -756,7 +756,7 @@ window.BTMM_TUER_TEXTE = {
     },
     echo: {
       freund: "अच्छा है कि किसी ने आपको इसके बारे में बताया।", online: "अच्छा है कि आपने हमें ढूँढ लिया।", vorort: "अच्छा है कि हम पहले मिल चुके हैं।",
-      skeptisch: "अच्छा है कि आप ध्यान से परखते हैं।", sparen: "यहीं से BtMM शुरू होता है: जो अकेले महँगा है, उसे बाँटना।",
+      skeptisch: "अच्छा है कि आप ध्यान से परखते हैं।", sparen: "यहीं से BtMM शुरू होता है: एक ऐसी अर्थव्यवस्था जहाँ अर्थ लाभ से अधिक मायने रखता है। शुरुआत Freiburg में, लक्ष्य पूरी दुनिया।",
       arbeiten: "BtMM में काम की एक पक्की जगह है।", wohnen: "आवास BtMM के बड़े सवालों में से एक है।",
       sinn: "असल बात यही है: बराबरी पर आधारित अर्थव्यवस्था।", gruenden: "हम अभी पहले सदस्यों की तलाश में हैं।",
       freiburg: "पहला अंकुर फ्राइबुर्ग में फूट रहा है।", weit: "BtMM को दूर से भी देखा-परखा जा सकता है।",
@@ -858,7 +858,7 @@ window.BTMM_TUER_TEXTE = {
     },
     echo: {
       freund: "ভালো যে কেউ আপনাকে এর কথা বলেছেন।", online: "ভালো যে আপনি আমাদের খুঁজে পেয়েছেন।", vorort: "ভালো যে আমাদের আগেই দেখা হয়েছে।",
-      skeptisch: "ভালো যে আপনি খুঁটিয়ে দেখছেন।", sparen: "এখানেই BtMM কাজ শুরু করে: একা যা ব্যয়বহুল, তা ভাগ করে নেওয়া।",
+      skeptisch: "ভালো যে আপনি খুঁটিয়ে দেখছেন।", sparen: "এখানেই BtMM কাজ শুরু করে: এমন একটি অর্থনীতি যেখানে লাভের চেয়ে অর্থপূর্ণতা বেশি গুরুত্বপূর্ণ। শুরু Freiburg-এ, লক্ষ্য সারা বিশ্ব।",
       arbeiten: "BtMM-এ কাজের একটি নির্দিষ্ট জায়গা আছে।", wohnen: "বাসস্থান BtMM-এর বড় প্রশ্নগুলোর একটি।",
       sinn: "মূল কথা এটাই: সমানে সমানে অর্থনীতি।", gruenden: "আমরা এখন প্রথম সদস্যদের খুঁজছি।",
       freiburg: "প্রথম অঙ্কুর গজাচ্ছে ফ্রাইবুর্গে।", weit: "দূর থেকেও BtMM-এর খোঁজ রাখা যায়।",
@@ -960,7 +960,7 @@ window.BTMM_TUER_TEXTE = {
     },
     echo: {
       freund: "誰かが話してくれたのですね。うれしいです。", online: "見つけてくださってありがとうございます。", vorort: "もうお会いしていたのですね。うれしいです。",
-      skeptisch: "しっかり見極めようとしているのは良いことです。", sparen: "まさにそこがBtMMの出発点です。一人では高くつくものを分かち合うこと。",
+      skeptisch: "しっかり見極めようとしているのは良いことです。", sparen: "まさにそこがBtMMの出発点です。利益より意味が重んじられる経済。スタートは Freiburg、目指すのは世界。",
       arbeiten: "BtMMでは仕事にしっかりとした居場所があります。", wohnen: "住まいはBtMMの大きなテーマの一つです。",
       sinn: "それが核心です。対等な立場での経済。", gruenden: "いま最初のメンバーを探しています。",
       freiburg: "最初の芽はフライブルクで育っています。", weit: "BtMMは遠くからでも追いかけられます。",
@@ -1062,7 +1062,7 @@ window.BTMM_TUER_TEXTE = {
     },
     echo: {
       freund: "真好，有人跟你讲起了它。", online: "很高兴你找到了我们。", vorort: "真好，我们已经见过面了。",
-      skeptisch: "你仔细审视，这很好。", sparen: "这正是 BtMM 的出发点：分享一个人承担起来很贵的东西。",
+      skeptisch: "你仔细审视，这很好。", sparen: "这正是 BtMM 的出发点：一种意义重于利润的经济。始于 Freiburg，面向全世界。",
       arbeiten: "工作在 BtMM 中有固定的位置。", wohnen: "居住是 BtMM 的重大议题之一。",
       sinn: "这就是核心：平等相待的经济。", gruenden: "我们正在寻找第一批成员。",
       freiburg: "第一颗种子正在弗莱堡发芽。", weit: "在远方也可以关注 BtMM。",

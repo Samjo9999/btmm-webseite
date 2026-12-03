@@ -43,9 +43,9 @@ export type Seite = {
 export const SEITEN = {
   start: {
     pfad: '/',
-    titel: 'Teilen, was allein teuer ist – Start in Freiburg',
+    titel: 'Eine Wirtschaft, in der Sinn mehr zählt als Gewinn. Start in Freiburg, Ziel weltweit.',
     beschreibung:
-      'BtMM: Einkauf, Auto, Raum und Werkzeug teilen. Genossenschaft im Aufbau, Start in Freiburg, Ziel weltweit. Ab 3 Leuten, kein Investment.',
+      'BtMM – Back to Meaning Maximization. Eine Wirtschaft, in der Sinn mehr zählt als Gewinn. Start in Freiburg, Ziel weltweit. Klein anfangen ab 3 Leuten, kein Investment.',
     kurz: 'Start',
     bereich: 'kern',
   },
@@ -117,7 +117,7 @@ export const SEITEN = {
     pfad: '/app',
     titel: 'Die BtMM-App – Arbeits- und Gemeinschaftsraum',
     beschreibung:
-      'Die BtMM-App ist der digitale Arbeits- und Gemeinschaftsraum der geplanten Genossenschaft BtMM. Gemeinschaft, Wissen, 15 Werkzeuge und Betrieb, in 11 Sprachen. Login unter app.b-t-m-m.com; neue Konten brauchen einen Einladungscode.',
+      'Die BtMM-App ist der digitale Arbeits- und Gemeinschaftsraum der geplanten Genossenschaft BtMM. Gemeinschaft, Wissen, 15 Werkzeuge und Betrieb, in 11 Sprachen. Login unter app.b-t-m-m.com; neue Konten brauchen immer einen Zugangscode.',
     kurz: 'App',
     bereich: 'kern',
   },
@@ -193,6 +193,6 @@ export const ORGANISATION_LD = {
   logo: `${SITE_URL}/logo.png`,
   email: KONTAKT_MAIL,
   address: { '@type': 'PostalAddress', addressLocality: 'Freiburg im Breisgau', addressCountry: 'DE' },
-  description: 'Geplante Genossenschaft, Start in Freiburg, Ziel weltweit: teilen, was allein teuer ist. BtMM ist eine geplante Genossenschaft und noch nicht gegründet.',
+  description: 'Eine Wirtschaft, in der Sinn mehr zählt als Gewinn. Start in Freiburg, Ziel weltweit. BtMM ist eine geplante Genossenschaft und noch nicht gegründet.',
   // foundingDate erst nach Eintragung setzen — öffentlich kein Gründungsdatum.
 }
