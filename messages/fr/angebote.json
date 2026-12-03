@@ -23,5 +23,11 @@
     "ausbauText": "Produits durables du quotidien envoyés directement, par exemple des lessives et produits d'entretien comme Sonett en grands conditionnements, de la cosmétique naturelle et des déodorants, des brosses à dents naturelles, ainsi que du ruban adhésif et des stylos écologiques.",
     "cta": "Rejoindre",
     "ctaHinweis": "Vous souhaitez être informé du lancement de la boutique ? Restez au courant via Rejoindre."
+  },
+  "zehnfinger": {
+    "titel": "Entraîneur de dactylographie à dix doigts",
+    "status": "En ligne",
+    "beschreibung": "Un entraîneur de dactylographie à dix doigts gratuit, directement dans le navigateur. Pour le clavier QWERTZ, avec un guidage coloré des doigts pour les touches et la lettre à taper actuellement. Sans inscription ; l'exercice reste local dans le navigateur.",
+    "cta": "Ouvrir dans le navigateur"
   }
 }

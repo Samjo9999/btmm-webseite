@@ -23,5 +23,11 @@
     "ausbauText": "Nachhaltige Alltagsprodukte im Direktversand, zum Beispiel Wasch- und Reinigungsmittel wie Sonett in Großgebinden, Naturkosmetik und Deos, Naturzahnbürsten sowie Öko-Klebeband und -Stifte.",
     "cta": "Mitmachen",
     "ctaHinweis": "Interesse am Shop-Start? Über Mitmachen bleibst du auf dem Laufenden."
+  },
+  "zehnfinger": {
+    "titel": "10-Finger-Trainer",
+    "status": "Online",
+    "beschreibung": "Kostenloser 10-Finger-Schreibtrainer direkt im Browser. Für die QWERTZ-Tastatur, mit farbiger Fingerführung für die Tasten und den aktuell zu tippenden Buchstaben. Ohne Anmeldung; die Übung läuft lokal im Browser.",
+    "cta": "Direkt im Browser öffnen"
   }
 }

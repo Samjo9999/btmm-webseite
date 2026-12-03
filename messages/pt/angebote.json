@@ -23,5 +23,11 @@
     "ausbauText": "Produtos quotidianos sustentáveis com envio direto, por exemplo detergentes e produtos de limpeza como Sonett em embalagens grandes, cosmética natural e desodorizantes, escovas de dentes naturais, bem como fita adesiva e canetas ecológicas.",
     "cta": "Participar",
     "ctaHinweis": "Tens interesse no arranque da loja? Mantém-te informado através de Participar."
+  },
+  "zehnfinger": {
+    "titel": "Treinador de digitação com 10 dedos",
+    "status": "Online",
+    "beschreibung": "Treinador gratuito de digitação com dez dedos, direto no navegador. Para teclado QWERTZ, com orientação colorida dos dedos para as teclas e o carácter que deve ser digitado agora. Sem registo; o exercício corre localmente no navegador.",
+    "cta": "Abrir no navegador"
   }
 }
