@@ -1,7 +1,29 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { getTranslations, setRequestLocale } from 'next-intl/server'
-import { Building2, Calendar, ClipboardList, Clock, ExternalLink, FileText, MessageCircle, type LucideIcon } from 'lucide-react'
+import {
+  BookOpen,
+  Building2,
+  Calculator,
+  ClipboardList,
+  Clock,
+  Compass,
+  ExternalLink,
+  FileText,
+  FolderOpen,
+  Globe,
+  Hammer,
+  Handshake,
+  Heart,
+  Inbox,
+  MessageCircle,
+  MessagesSquare,
+  Scale,
+  Search,
+  Smartphone,
+  ShoppingCart,
+  type LucideIcon,
+} from 'lucide-react'
 import { SeitenKopf, Abschnitt, Knopf, WeiterLinks, JsonLd, SeitenRahmen } from '@/components/btmm/Bausteine'
 import { seitenMeta, breadcrumbLd, absUrl, href, ORGANISATION_LD } from '@/lib/seiten'
 
@@ -10,14 +32,54 @@ type P = { params: { locale: string } }
 const APP_URL = 'https://app.b-t-m-m.com'
 const APP_MAIL = 'office.btmm@gmail.com'
 
-// Nur diese sechs Funktionen sind in der echten App-Navigation belegt.
-const FUNKTIONEN: { schluessel: string; Icon: LucideIcon }[] = [
-  { schluessel: 'termine', Icon: Calendar },
-  { schluessel: 'nachrichten', Icon: MessageCircle },
-  { schluessel: 'zeiterfassung', Icon: Clock },
-  { schluessel: 'kundenRechnungen', Icon: FileText },
-  { schluessel: 'aufgaben', Icon: ClipboardList },
-  { schluessel: 'zellenAbstimmungen', Icon: Building2 },
+const BEREICHE: {
+  schluessel: string
+  punkte: { schluessel: string; Icon: LucideIcon }[]
+}[] = [
+  {
+    schluessel: 'gemeinschaft',
+    punkte: [
+      { schluessel: 'universum', Icon: Search },
+      { schluessel: 'einfuehrung', Icon: Compass },
+      { schluessel: 'willkommen', Icon: Handshake },
+      { schluessel: 'uebersicht', Icon: Building2 },
+    ],
+  },
+  {
+    schluessel: 'wissen',
+    punkte: [
+      { schluessel: 'wiki', Icon: BookOpen },
+      { schluessel: 'forum', Icon: MessagesSquare },
+      { schluessel: 'nachrichten', Icon: MessageCircle },
+      { schluessel: 'anliegen', Icon: Inbox },
+      { schluessel: 'entscheidungen', Icon: Scale },
+    ],
+  },
+  {
+    schluessel: 'werkzeuge',
+    punkte: [
+      { schluessel: 'aufgaben', Icon: ClipboardList },
+      { schluessel: 'alltag', Icon: ShoppingCart },
+      { schluessel: 'branchen', Icon: Hammer },
+    ],
+  },
+  {
+    schluessel: 'betrieb',
+    punkte: [
+      { schluessel: 'zeitTermine', Icon: Clock },
+      { schluessel: 'kunden', Icon: FileText },
+      { schluessel: 'buchhaltungLager', Icon: Calculator },
+      { schluessel: 'doku', Icon: Heart },
+      { schluessel: 'partner', Icon: FolderOpen },
+    ],
+  },
+  {
+    schluessel: 'alltag',
+    punkte: [
+      { schluessel: 'sprachen', Icon: Globe },
+      { schluessel: 'nutzung', Icon: Smartphone },
+    ],
+  },
 ]
 
 export async function generateMetadata({ params: { locale } }: P): Promise<Metadata> {
@@ -38,18 +100,23 @@ export default async function Seite({ params: { locale } }: P) {
         <Abschnitt>
           <p>{t('einleitung')}</p>
         </Abschnitt>
-        <Abschnitt titel={t('funktionenTitel')}>
-          <div className="btmm-raster">
-            {FUNKTIONEN.map(({ schluessel, Icon }) => (
-              <div key={schluessel} className="btmm-karte">
-                <Icon size={28} color="currentColor" aria-hidden="true" style={{ marginBottom: '0.5rem' }} />
-                <h3>{t(`funktionen.${schluessel}.titel`)}</h3>
-                <p>{t(`funktionen.${schluessel}.text`)}</p>
-              </div>
-            ))}
-          </div>
-        </Abschnitt>
+        {BEREICHE.map(({ schluessel, punkte }) => (
+          <Abschnitt key={schluessel} titel={t(`bereiche.${schluessel}.titel`)}>
+            <p>{t(`bereiche.${schluessel}.einleitung`)}</p>
+            <div className="btmm-raster">
+              {punkte.map(({ schluessel: punkt, Icon }) => (
+                <div key={punkt} className="btmm-karte">
+                  <Icon size={28} color="currentColor" aria-hidden="true" style={{ marginBottom: '0.5rem' }} />
+                  <h3>{t(`bereiche.${schluessel}.punkte.${punkt}.titel`)}</h3>
+                  <p>{t(`bereiche.${schluessel}.punkte.${punkt}.text`)}</p>
+                </div>
+              ))}
+            </div>
+            {schluessel === 'wissen' ? <p style={{ marginTop: '1.25rem' }}>{t('bereiche.wissen.hinweis')}</p> : null}
+          </Abschnitt>
+        ))}
         <Abschnitt titel={t('zugangTitel')}>
+          <p>{t('rahmen')}</p>
           <p>{t('zugang')}</p>
           <p>
             {t.rich('interesse', {

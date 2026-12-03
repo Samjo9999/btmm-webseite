@@ -1,0 +1,125 @@
+{
+  "meta": {
+    "titel": "A app BtMM – espaço de trabalho e de comunidade",
+    "beschreibung": "A app BtMM é o espaço digital de trabalho e de comunidade da cooperativa prevista BtMM. Comunidade, conhecimento, 15 ferramentas e atividade, em 11 línguas. Entrada em app.b-t-m-m.com; uma conta nova precisa neste momento de um código de convite."
+  },
+  "h1": "A app BtMM",
+  "unterzeile": "O espaço digital de trabalho e de comunidade da cooperativa prevista Back to Meaning Maximization.",
+  "einleitung": "Aqui planeias o trabalho partilhado, manténs-te em contacto com outras pessoas e acompanhas compromissos, horas e tarefas. A app pertence à cooperativa prevista Back to Meaning Maximization: é o lugar onde o conceito se torna o dia a dia.",
+  "bildAlt": "Trabalho artesanal numa tábua de madeira",
+  "bereiche": {
+    "gemeinschaft": {
+      "titel": "Comunidade, chegada e células",
+      "einleitung": "Depois de entrares, chegas à página inicial central, o Universo. Aí vês a tua situação, a tua célula, os compromissos e a entrada nas várias áreas. A pesquisa no topo encontra páginas e funções.",
+      "punkte": {
+        "universum": {
+          "titel": "Página inicial com pesquisa",
+          "text": "Na página inicial central vês a tua situação, a tua célula, os compromissos e o caminho para as áreas. A pesquisa no topo encontra páginas e funções."
+        },
+        "einfuehrung": {
+          "titel": "Introdução no primeiro acesso",
+          "text": "Na primeira visita, uma introdução breve, que podes saltar, guia-te pelas áreas mais importantes. Mais tarde podes voltar a vê-la nas definições do perfil."
+        },
+        "willkommen": {
+          "titel": "Caminho de boas-vindas",
+          "text": "Chegas ao teu ritmo: podes registar um interesse sem compromisso e, se quiseres, escolher uma madrinha ou um padrinho. O caminho de boas-vindas não cria qualquer direito a ser admitido."
+        },
+        "uebersicht": {
+          "titel": "Membros e células",
+          "text": "Vês quem participa, abres perfis e encontras grupos e atividades locais."
+        }
+      }
+    },
+    "wissen": {
+      "titel": "Conhecimento, intercâmbio e decisões",
+      "einleitung": "Guardam o conhecimento num só sítio, falam uns com os outros e encontram um caminho comum da pergunta ao resultado.",
+      "hinweis": "Antes do registo da cooperativa, o caminho de decisão e o livro de deliberações são uma consulta de opinião e um acordo de trabalho sem efeito jurídico. Não substituem uma ata assinada.",
+      "punkte": {
+        "wiki": {
+          "titel": "Wiki com cuidado do conhecimento",
+          "text": "A comunidade regista o conhecimento em artigos, com modelos, responsabilidade, um ritmo de revisão e um historial."
+        },
+        "forum": {
+          "titel": "Fórum comum",
+          "text": "Abres temas e discutes-os com outras pessoas da comunidade."
+        },
+        "nachrichten": {
+          "titel": "Mensagens",
+          "text": "Escreves com pessoas ou em grupos, anexas ficheiros e podes iniciar uma videochamada nas mensagens diretas."
+        },
+        "anliegen": {
+          "titel": "Caixa de preocupações",
+          "text": "Registas uma observação ou uma ideia em poucas frases. Por omissão, permanece privada. Mais tarde podes partilhá-la de forma consciente."
+        },
+        "entscheidungen": {
+          "titel": "Da pergunta à deliberação",
+          "text": "No caminho de decisão, uma pergunta torna-se um resultado comum. O que ficou registado aparece no livro de deliberações, juntamente com a concretização. Antes do registo da cooperativa, isto vale como consulta de opinião e acordo de trabalho sem efeito jurídico."
+        }
+      }
+    },
+    "werkzeuge": {
+      "titel": "Projetos, ferramentas e caixa de ferramentas",
+      "einleitung": "Ativas ou desativas as ferramentas conforme precisas. Há 15 módulos de ferramentas – do trabalho partilhado a módulos profissionais opcionais.",
+      "punkte": {
+        "aufgaben": {
+          "titel": "Tarefas e projetos",
+          "text": "Crias tarefas, atribuis-as e acompanhas o progresso. Os projetos maiores aparecem numa lista própria, com a equipa e o estado."
+        },
+        "alltag": {
+          "titel": "Compras, despesas, notas e turnos",
+          "text": "Manténs uma lista de compras partilhada, divides despesas, guardas notas e listas de verificação e organizas os turnos de forma transparente."
+        },
+        "branchen": {
+          "titel": "Módulos profissionais",
+          "text": "Quando precisares, ativas ferramentas especializadas, por exemplo para a construção em madeira ou a cozinha."
+        }
+      }
+    },
+    "betrieb": {
+      "titel": "Atividade, clientes e compromissos",
+      "einleitung": "Para o trabalho diário da atividade, o registo de tempo, os compromissos, os clientes e os documentos associados estão num só sítio.",
+      "punkte": {
+        "zeitTermine": {
+          "titel": "Registo de tempo e compromissos",
+          "text": "Registas as horas de trabalho e planeias os compromissos num calendário partilhado. As clientas e os clientes podem pedir um horário numa página pública de marcação, sem entrar na app."
+        },
+        "kunden": {
+          "titel": "Clientes, orçamentos e faturas",
+          "text": "Manténs os dados de clientes, geres orçamentos e crias faturas diretamente na app."
+        },
+        "buchhaltungLager": {
+          "titel": "Contabilidade e stock",
+          "text": "Registas receitas, despesas e stock de forma clara e acompanhável."
+        },
+        "doku": {
+          "titel": "Documentação e trabalho corporal",
+          "text": "As atividades que oferecem estes serviços podem manter entradas de documentação e, quando isso faz parte da oferta, sessões e planos de tratamento de trabalho corporal."
+        },
+        "partner": {
+          "titel": "Parceiros, encomendas conjuntas e documentos",
+          "text": "Mantêm parceiros, organizam encomendas conjuntas e guardam ficheiros e modelos partilhados."
+        }
+      }
+    },
+    "alltag": {
+      "titel": "Dia a dia, línguas, telemóvel e segurança",
+      "einleitung": "A interface está disponível em 11 línguas: Deutsch, English, Français, Español, 中文, العربية, हिन्दी, Русский, Português, Türkçe e 日本語.",
+      "punkte": {
+        "sprachen": {
+          "titel": "Línguas, aspeto e acessibilidade",
+          "text": "Defines a língua, o aspeto claro ou escuro e as ajudas de acessibilidade – por exemplo o contraste, o tamanho do texto e o movimento reduzido."
+        },
+        "nutzung": {
+          "titel": "Navegador, app web e Android",
+          "text": "Usas a app no navegador, instalas-na como app web no ecrã inicial ou abres-na no lançador Android. Podes entrar com e-mail ou com o Google. No lançador podes, se quiseres, ativar o desbloqueio local do dispositivo ou a biometria; a verificação permanece no dispositivo."
+        }
+      }
+    }
+  },
+  "zugangTitel": "Acesso e enquadramento",
+  "rahmen": "A BtMM é uma cooperativa prevista, em constituição, e ainda não foi fundada. O objetivo é cerca de 13 membros fundadores; isso é uma orientação, não um requisito. Será fundada o mais cedo possível, assim que houver pelo menos três membros.",
+  "zugang": "As contas existentes entram como habitualmente em app.b-t-m-m.com. Uma conta nova precisa neste momento de um código de convite.",
+  "interesse": "Se quiseres usar a app, escreve-nos para <mail>office.btmm@gmail.com</mail> ou regista o teu interesse em <mitmachen>Participar</mitmachen>. Dizemos-te como segue.",
+  "knopfApp": "Abrir a app",
+  "knopfInteresse": "Registar interesse"
+}
