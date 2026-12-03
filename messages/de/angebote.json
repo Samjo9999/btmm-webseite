@@ -11,5 +11,17 @@
     "titel": "Weitere Angebote",
     "text": "Weitere Angebote sind in Planung. Bleiben Sie informiert und werden Sie Teil der Bewegung.",
     "cta": "Mitmachen"
+  },
+  "shop": {
+    "titel": "BtMM-Shop",
+    "status": "Im Aufbau",
+    "beschreibung": "Der BtMM-Shop wird gerade aufgebaut. Ein öffentlicher Verkauf findet noch nicht statt.",
+    "sortimentToggle": "Geplantes Sortiment ansehen",
+    "startTitel": "Zum Start: Bio-T-Shirts (Print-on-Demand)",
+    "startText": "Bio-Baumwoll-T-Shirts von Stanley/Stella für Erwachsene und Kinder mit BtMM-Motiven – unter anderem Natur und Tiere, spirituelle und symbolische Motive, „We Are All One Family“ und der brennende Lotus – sowie Uni-Bio-Shirts ohne Motiv.",
+    "ausbauTitel": "Geplanter Ausbau: Öko-Alltagssortiment",
+    "ausbauText": "Nachhaltige Alltagsprodukte im Direktversand, zum Beispiel Wasch- und Reinigungsmittel wie Sonett in Großgebinden, Naturkosmetik und Deos, Naturzahnbürsten sowie Öko-Klebeband und -Stifte.",
+    "cta": "Mitmachen",
+    "ctaHinweis": "Interesse am Shop-Start? Über Mitmachen bleibst du auf dem Laufenden."
   }
 }

@@ -11,5 +11,17 @@
     "titel": "Más ofertas",
     "text": "Estamos planificando más ofertas. Mantente informado y forma parte del movimiento.",
     "cta": "Participar"
+  },
+  "shop": {
+    "titel": "Tienda BtMM",
+    "status": "En preparación",
+    "beschreibung": "La tienda BtMM se está creando en este momento. Todavía no hay venta al público.",
+    "sortimentToggle": "Ver el surtido previsto",
+    "startTitel": "Al comienzo: camisetas ecológicas (impresión bajo demanda)",
+    "startText": "Camisetas de algodón ecológico Stanley/Stella para adultos y niños, con motivos BtMM – entre ellos naturaleza y animales, motivos espirituales y simbólicos, «We Are All One Family» y el loto en llamas – así como camisetas ecológicas lisas, sin motivo.",
+    "ausbauTitel": "Ampliación prevista: surtido ecológico de uso diario",
+    "ausbauText": "Productos cotidianos sostenibles con envío directo, por ejemplo detergentes y productos de limpieza como Sonett en envases grandes, cosmética natural y desodorantes, cepillos de dientes naturales, así como cinta adhesiva y bolígrafos ecológicos.",
+    "cta": "Participar",
+    "ctaHinweis": "¿Te interesa el lanzamiento de la tienda? Mantente informado a través de Participar."
   }
 }

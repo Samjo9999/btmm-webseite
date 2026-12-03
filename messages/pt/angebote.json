@@ -11,5 +11,17 @@
     "titel": "Mais ofertas",
     "text": "Mais ofertas estão em planeamento. Mantém-te informado e faz parte do movimento.",
     "cta": "Participar"
+  },
+  "shop": {
+    "titel": "Loja BtMM",
+    "status": "Em preparação",
+    "beschreibung": "A loja BtMM está neste momento a ser criada. Ainda não há venda ao público.",
+    "sortimentToggle": "Ver o sortido previsto",
+    "startTitel": "No arranque: t-shirts biológicas (impressão sob encomenda)",
+    "startText": "T-shirts de algodão biológico Stanley/Stella para adultos e crianças, com motivos BtMM – entre eles natureza e animais, motivos espirituais e simbólicos, «We Are All One Family» e o lótus em chamas – bem como t-shirts biológicas lisas, sem motivo.",
+    "ausbauTitel": "Expansão prevista: sortido ecológico do dia a dia",
+    "ausbauText": "Produtos quotidianos sustentáveis com envio direto, por exemplo detergentes e produtos de limpeza como Sonett em embalagens grandes, cosmética natural e desodorizantes, escovas de dentes naturais, bem como fita adesiva e canetas ecológicas.",
+    "cta": "Participar",
+    "ctaHinweis": "Tens interesse no arranque da loja? Mantém-te informado através de Participar."
   }
 }

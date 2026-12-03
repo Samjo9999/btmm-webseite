@@ -4,6 +4,7 @@ import { getTranslations } from 'next-intl/server'
 import { SectionReveal } from '@/components/AnimatedCounter'
 import { HeroImageLightbox } from '@/components/HeroImageLightbox'
 import { AngeboteAccordion } from '@/components/AngeboteAccordion'
+import { BtmmShopKarte } from '@/components/BtmmShopKarte'
 
 export const dynamic = 'force-dynamic'
 
@@ -66,6 +67,9 @@ export default async function AngebotePage() {
       {/* Angebote */}
       <section className="section" style={{ background: 'var(--btb-creme)', position: 'relative', overflow: 'hidden' }}>
         <div className="container-btb" style={{ maxWidth: 800, position: 'relative', zIndex: 1 }}>
+          <SectionReveal>
+            <BtmmShopKarte />
+          </SectionReveal>
           <SectionReveal>
             <AngeboteAccordion />
           </SectionReveal>
