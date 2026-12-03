@@ -1,6 +1,6 @@
 # Bildnachweise
 
-Stand 30.11.2026. Die Fotos stehen unter der Unsplash-Lizenz (https://unsplash.com/license): kostenlos nutzbar, auch gewerblich, ohne Namensnennungspflicht. Wir nennen die Fotografinnen und Fotografen trotzdem. Es handelt sich um echte Fotos. Die Grafik der Eingangstür wurde mit KI erstellt. Video und Musik der Hymne wurden ebenfalls mit KI erstellt.
+Stand 03.12.2026. Die Fotos stehen unter der Unsplash-Lizenz (https://unsplash.com/license): kostenlos nutzbar, auch gewerblich, ohne Namensnennungspflicht. Wir nennen die Fotografinnen und Fotografen trotzdem. Es handelt sich um echte Fotos. Die Grafik der Eingangstür wurde mit KI erstellt. Video und Musik der Hymne wurden ebenfalls mit KI erstellt.
 
 Diese Datei wird aus `data/bildnachweise.json` erzeugt (`node scripts/bildnachweise-md.mjs`). Nicht von Hand ändern.
 
@@ -71,6 +71,11 @@ Die Hymne-Videos (Bild und Ton) und die Hymne-Datei (Musik) wurden mit KI erstel
 | `public/logo.png` | Eigene Marke BtMM (Logo bzw. Vorschaubild mit Logo) |
 | `public/og-image.png` | Eigene Marke BtMM (Logo bzw. Vorschaubild mit Logo) |
 | `public/press/logo.png` | Eigene Marke BtMM (Logo bzw. Vorschaubild mit Logo) |
+| `public/images/app/dashboard-sidebar.webp` | Eigener Screenshot der BtMM-App mit fiktiven Musterdaten (keine personenbezogenen Echtdaten) |
+| `public/images/app/werkzeuge.webp` | Eigener Screenshot der BtMM-App mit fiktiven Musterdaten (keine personenbezogenen Echtdaten) |
+| `public/images/app/entscheidungen.webp` | Eigener Screenshot der BtMM-App mit fiktiven Musterdaten (keine personenbezogenen Echtdaten) |
+| `public/images/app/wissen.webp` | Eigener Screenshot der BtMM-App mit fiktiven Musterdaten (keine personenbezogenen Echtdaten) |
+| `public/images/app/aufgaben.webp` | Eigener Screenshot der BtMM-App mit fiktiven Musterdaten (keine personenbezogenen Echtdaten) |
 
 ## Per Link eingebundene Unsplash-Kopfbilder
 

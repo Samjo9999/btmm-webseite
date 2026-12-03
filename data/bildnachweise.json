@@ -1,5 +1,5 @@
 {
-  "stand": "30.11.2026",
+  "stand": "03.12.2026",
   "lizenzUrl": "https://unsplash.com/license",
   "eigene": [
     {
@@ -53,6 +53,26 @@
     {
       "datei": "public/press/logo.png",
       "hinweis": "Eigene Marke BtMM (Logo bzw. Vorschaubild mit Logo)"
+    },
+    {
+      "datei": "public/images/app/dashboard-sidebar.webp",
+      "hinweis": "Eigener Screenshot der BtMM-App mit fiktiven Musterdaten (keine personenbezogenen Echtdaten)"
+    },
+    {
+      "datei": "public/images/app/werkzeuge.webp",
+      "hinweis": "Eigener Screenshot der BtMM-App mit fiktiven Musterdaten (keine personenbezogenen Echtdaten)"
+    },
+    {
+      "datei": "public/images/app/entscheidungen.webp",
+      "hinweis": "Eigener Screenshot der BtMM-App mit fiktiven Musterdaten (keine personenbezogenen Echtdaten)"
+    },
+    {
+      "datei": "public/images/app/wissen.webp",
+      "hinweis": "Eigener Screenshot der BtMM-App mit fiktiven Musterdaten (keine personenbezogenen Echtdaten)"
+    },
+    {
+      "datei": "public/images/app/aufgaben.webp",
+      "hinweis": "Eigener Screenshot der BtMM-App mit fiktiven Musterdaten (keine personenbezogenen Echtdaten)"
     }
   ],
   "fotos": [
