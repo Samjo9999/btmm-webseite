@@ -26,8 +26,8 @@
   },
   "zehnfinger": {
     "titel": "10-Finger-Trainer",
-    "status": "Online",
-    "beschreibung": "Kostenloser 10-Finger-Schreibtrainer direkt im Browser. Für die QWERTZ-Tastatur, mit farbiger Fingerführung für die Tasten und den aktuell zu tippenden Buchstaben. Ohne Anmeldung; die Übung läuft lokal im Browser.",
-    "cta": "Direkt im Browser öffnen"
+    "status": "Windows-Download",
+    "beschreibung": "Kostenloser 10-Finger-Schreibtrainer für Windows (64-Bit-Installer, rund 2,2 MB). Läuft lokal ohne Anmeldung, mit QWERTZ-Tastatur und farbiger Fingerführung für die Tasten und den aktuell zu tippenden Buchstaben.",
+    "cta": "Für Windows herunterladen (EXE)"
   }
 }
