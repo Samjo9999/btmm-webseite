@@ -1,29 +1,8 @@
 import type { Metadata } from 'next'
+import Image from 'next/image'
 import Link from 'next/link'
 import { getTranslations, setRequestLocale } from 'next-intl/server'
-import {
-  BookOpen,
-  Building2,
-  Calculator,
-  ClipboardList,
-  Clock,
-  Compass,
-  ExternalLink,
-  FileText,
-  FolderOpen,
-  Globe,
-  Hammer,
-  Handshake,
-  Heart,
-  Inbox,
-  MessageCircle,
-  MessagesSquare,
-  Scale,
-  Search,
-  Smartphone,
-  ShoppingCart,
-  type LucideIcon,
-} from 'lucide-react'
+import { ExternalLink } from 'lucide-react'
 import { SeitenKopf, Abschnitt, Knopf, WeiterLinks, JsonLd, SeitenRahmen } from '@/components/btmm/Bausteine'
 import { seitenMeta, breadcrumbLd, absUrl, href, ORGANISATION_LD } from '@/lib/seiten'
 
@@ -32,55 +11,43 @@ type P = { params: { locale: string } }
 const APP_URL = 'https://app.b-t-m-m.com'
 const APP_MAIL = 'office.btmm@gmail.com'
 
-const BEREICHE: {
-  schluessel: string
-  punkte: { schluessel: string; Icon: LucideIcon }[]
-}[] = [
-  {
-    schluessel: 'gemeinschaft',
-    punkte: [
-      { schluessel: 'universum', Icon: Search },
-      { schluessel: 'einfuehrung', Icon: Compass },
-      { schluessel: 'willkommen', Icon: Handshake },
-      { schluessel: 'uebersicht', Icon: Building2 },
-    ],
-  },
-  {
-    schluessel: 'wissen',
-    punkte: [
-      { schluessel: 'wiki', Icon: BookOpen },
-      { schluessel: 'forum', Icon: MessagesSquare },
-      { schluessel: 'nachrichten', Icon: MessageCircle },
-      { schluessel: 'anliegen', Icon: Inbox },
-      { schluessel: 'entscheidungen', Icon: Scale },
-    ],
-  },
-  {
-    schluessel: 'werkzeuge',
-    punkte: [
-      { schluessel: 'aufgaben', Icon: ClipboardList },
-      { schluessel: 'alltag', Icon: ShoppingCart },
-      { schluessel: 'branchen', Icon: Hammer },
-    ],
-  },
-  {
-    schluessel: 'betrieb',
-    punkte: [
-      { schluessel: 'zeitTermine', Icon: Clock },
-      { schluessel: 'kunden', Icon: FileText },
-      { schluessel: 'buchhaltungLager', Icon: Calculator },
-      { schluessel: 'doku', Icon: Heart },
-      { schluessel: 'partner', Icon: FolderOpen },
-    ],
-  },
-  {
-    schluessel: 'alltag',
-    punkte: [
-      { schluessel: 'sprachen', Icon: Globe },
-      { schluessel: 'nutzung', Icon: Smartphone },
-    ],
-  },
+const SCREENS: { schluessel: 'werkzeuge' | 'entscheidungen' | 'wissen' | 'aufgaben'; datei: string; breite: number; hoehe: number }[] = [
+  { schluessel: 'werkzeuge', datei: '/images/app/werkzeuge.webp', breite: 1280, hoehe: 800 },
+  { schluessel: 'entscheidungen', datei: '/images/app/entscheidungen.webp', breite: 1280, hoehe: 800 },
+  { schluessel: 'wissen', datei: '/images/app/wissen.webp', breite: 1280, hoehe: 800 },
+  { schluessel: 'aufgaben', datei: '/images/app/aufgaben.webp', breite: 1280, hoehe: 800 },
 ]
+
+function AppOeffnenKnopf({ beschriftung }: { beschriftung: string }) {
+  return (
+    <a href={APP_URL} target="_blank" rel="noopener noreferrer" className="btmm-knopf"
+      style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem' }}>
+      {beschriftung} <ExternalLink size={16} color="currentColor" aria-hidden="true" />
+    </a>
+  )
+}
+
+function BildRahmen({ src, alt, breite, hoehe, prioritaet = false }: { src: string; alt: string; breite: number; hoehe: number; prioritaet?: boolean }) {
+  return (
+    <figure style={{ margin: '1.25rem 0 0' }}>
+      <Image
+        src={src}
+        alt={alt}
+        width={breite}
+        height={hoehe}
+        priority={prioritaet}
+        sizes="(max-width: 900px) 100vw, 900px"
+        style={{
+          width: '100%',
+          height: 'auto',
+          borderRadius: '12px',
+          border: '1px solid rgba(120, 2, 104, 0.18)',
+          boxShadow: '0 8px 28px rgba(120, 2, 104, 0.08)',
+        }}
+      />
+    </figure>
+  )
+}
 
 export async function generateMetadata({ params: { locale } }: P): Promise<Metadata> {
   const t = await getTranslations({ locale, namespace: 'app' })
@@ -94,25 +61,44 @@ export default async function Seite({ params: { locale } }: P) {
     <SeitenRahmen>
       <JsonLd daten={[ORGANISATION_LD, breadcrumbLd(['start', 'app'], locale),
         { '@type': 'WebPage', name: t('meta.titel'), url: absUrl('app', locale), description: t('meta.beschreibung') }]} />
-      <SeitenKopf titel={t('h1')} unterzeile={t('unterzeile')}
-        bild="/tuer/bilder/weg/arbeiten.webp" bildAlt={t('bildAlt')} />
+      <SeitenKopf titel={t('h1')} unterzeile={t('unterzeile')} />
       <div className="btmm-inhalt">
         <Abschnitt>
-          <p>{t('einleitung')}</p>
+          <p style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '0.85rem 1.25rem' }}>
+            <AppOeffnenKnopf beschriftung={t('knopfApp')} />
+            <Link href={href(locale, 'mitmachen')} style={{ fontSize: '1.05rem' }}>{t('knopfInteresse')}</Link>
+          </p>
+          <p style={{ marginTop: '0.6rem', fontSize: '1rem', opacity: 0.85 }}>{t('interesseHinweis')}</p>
+          <BildRahmen
+            src="/images/app/dashboard-sidebar.webp"
+            alt={t('heroBildAlt')}
+            breite={1440}
+            hoehe={900}
+            prioritaet
+          />
         </Abschnitt>
-        {BEREICHE.map(({ schluessel, punkte }) => (
-          <Abschnitt key={schluessel} titel={t(`bereiche.${schluessel}.titel`)}>
-            <p>{t(`bereiche.${schluessel}.einleitung`)}</p>
-            <div className="btmm-raster">
-              {punkte.map(({ schluessel: punkt, Icon }) => (
-                <div key={punkt} className="btmm-karte">
-                  <Icon size={28} color="currentColor" aria-hidden="true" style={{ marginBottom: '0.5rem' }} />
-                  <h3>{t(`bereiche.${schluessel}.punkte.${punkt}.titel`)}</h3>
-                  <p>{t(`bereiche.${schluessel}.punkte.${punkt}.text`)}</p>
-                </div>
+        {SCREENS.map(({ schluessel, datei, breite, hoehe }) => (
+          <Abschnitt key={schluessel} titel={t(`screens.${schluessel}.titel`)}>
+            <p>{t(`screens.${schluessel}.text`)}</p>
+            <p style={{ display: 'flex', flexWrap: 'wrap', gap: '0.4rem', marginTop: '0.85rem' }}>
+              {(['a', 'b', 'c', 'd'] as const).map((k) => (
+                <span
+                  key={k}
+                  style={{
+                    display: 'inline-block',
+                    padding: '0.2rem 0.7rem',
+                    borderRadius: '999px',
+                    border: '1px solid rgba(120, 2, 104, 0.22)',
+                    background: 'rgba(158, 87, 164, 0.08)',
+                    color: 'var(--btmm-dunkel, #780268)',
+                    fontSize: '0.9rem',
+                  }}
+                >
+                  {t(`screens.${schluessel}.badges.${k}`)}
+                </span>
               ))}
-            </div>
-            {schluessel === 'wissen' ? <p style={{ marginTop: '1.25rem' }}>{t('bereiche.wissen.hinweis')}</p> : null}
+            </p>
+            <BildRahmen src={datei} alt={t(`screens.${schluessel}.alt`)} breite={breite} hoehe={hoehe} />
           </Abschnitt>
         ))}
         <Abschnitt titel={t('zugangTitel')}>
@@ -125,10 +111,7 @@ export default async function Seite({ params: { locale } }: P) {
             })}
           </p>
           <p style={{ marginTop: '1.5rem', display: 'flex', flexWrap: 'wrap', gap: '0.75rem' }}>
-            <a href={APP_URL} target="_blank" rel="noopener noreferrer" className="btmm-knopf"
-              style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem' }}>
-              {t('knopfApp')} <ExternalLink size={16} color="currentColor" aria-hidden="true" />
-            </a>
+            <AppOeffnenKnopf beschriftung={t('knopfApp')} />
             <Knopf link={href(locale, 'mitmachen')}>{t('knopfInteresse')}</Knopf>
           </p>
         </Abschnitt>

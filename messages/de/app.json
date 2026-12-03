@@ -1,125 +1,62 @@
 {
   "meta": {
     "titel": "Die BtMM-App – Arbeits- und Gemeinschaftsraum",
-    "beschreibung": "Die BtMM-App ist der digitale Arbeits- und Gemeinschaftsraum der geplanten Genossenschaft BtMM. Gemeinschaft, Wissen, 15 Werkzeuge und Betrieb, in 11 Sprachen. Login unter app.b-t-m-m.com; neue Konten brauchen einen Einladungscode."
+    "beschreibung": "Die BtMM-App ist der digitale Arbeits- und Gemeinschaftsraum der geplanten Genossenschaft BtMM. Startseite, 15 Werkzeuge, Entscheidungen, Wiki und Aufgaben. Login unter app.b-t-m-m.com; neue Konten brauchen einen Einladungscode."
   },
   "h1": "Die BtMM-App",
-  "unterzeile": "Der digitale Arbeits- und Gemeinschaftsraum der geplanten Genossenschaft Back to Meaning Maximization.",
-  "einleitung": "Hier planst du die gemeinsame Arbeit, bleibst mit anderen in Verbindung und behältst Termine, Stunden und Aufgaben im Blick. Die App gehört zur geplanten Genossenschaft Back to Meaning Maximization – sie ist der Ort, an dem aus dem Konzept Alltag wird.",
-  "bildAlt": "Handwerkliche Arbeit an einer Holzplatte",
-  "bereiche": {
-    "gemeinschaft": {
-      "titel": "Gemeinschaft, Einstieg und Zellen",
-      "einleitung": "Nach der Anmeldung landest du auf der zentralen Startseite, dem Universum. Dort siehst du deinen Stand, deine Zelle, Termine und den Einstieg in die Bereiche. Über die Suche oben findest du Seiten und Funktionen.",
-      "punkte": {
-        "universum": {
-          "titel": "Startseite mit Suche",
-          "text": "Auf der zentralen Startseite siehst du deinen Stand, deine Zelle, Termine und den Weg in die Bereiche. Die Suche oben findet Seiten und Funktionen."
-        },
-        "einfuehrung": {
-          "titel": "Einführung beim ersten Anmelden",
-          "text": "Beim ersten Besuch führt dich eine kurze, überspringbare Einführung durch die wichtigsten Bereiche. Später kannst du sie in den Profil-Einstellungen erneut ansehen."
-        },
-        "willkommen": {
-          "titel": "Willkommensweg",
-          "text": "Du kommst in deinem Tempo an: Du kannst unverbindlich Interesse eintragen und optional eine Patin oder einen Paten wählen. Der Willkommensweg begründet keinen Anspruch auf Aufnahme."
-        },
-        "uebersicht": {
-          "titel": "Mitglieder und Zellen",
-          "text": "Du siehst, wer dabei ist, öffnest Profile und findest lokale Gruppen und Betriebe."
-        }
+  "unterzeile": "Gemeinschaft, Wissen, Werkzeuge und Betrieb an einem Ort. In 11 Sprachen – im Browser, als Web-App oder im Android-Launcher.",
+  "knopfApp": "Zur App öffnen",
+  "knopfInteresse": "Interesse eintragen",
+  "interesseHinweis": "Neue Konten brauchen zurzeit einen Einladungscode.",
+  "heroBildAlt": "Startseite der BtMM-App mit geöffneter Seitenleiste, Übersicht der Zelle Holzwerkstatt und den Terminen des Tages.",
+  "screens": {
+    "werkzeuge": {
+      "titel": "15 Werkzeuge, die du zuschaltest",
+      "text": "Aufgaben, Einkauf, Notizen und Dienstpläne stehen bereit. Bei Bedarf schaltest du Branchenmodule dazu, zum Beispiel Holzbau oder Küche.",
+      "alt": "Modulübersicht der BtMM-App: zuschaltbare Werkzeuge, hier mit Holzbau und Projekten.",
+      "badges": {
+        "a": "Einkauf",
+        "b": "Notizen",
+        "c": "Holzbau",
+        "d": "Küche"
+      }
+    },
+    "entscheidungen": {
+      "titel": "Von der Frage zum Beschluss",
+      "text": "Ihr klärt eine Frage in drei Stufen und haltet das Ergebnis fest. Vor der Eintragung der Genossenschaft ist das ein Meinungsbild und eine Arbeitsabsprache ohne Rechtswirkung.",
+      "alt": "Entscheidungsweg der App mit offenen Fragen der Zellen Holzwerkstatt und Gartenbau, gekennzeichnet als Meinungsbild ohne Rechtswirkung.",
+      "badges": {
+        "a": "Stimmungsbild",
+        "b": "Beschlussbuch",
+        "c": "Arbeitsabsprache",
+        "d": "Drei Stufen"
       }
     },
     "wissen": {
-      "titel": "Wissen, Austausch und Entscheidungen",
-      "einleitung": "Ihr haltet Wissen fest, sprecht miteinander und findet einen gemeinsamen Weg von der Frage zum Ergebnis.",
-      "hinweis": "Vor der Eintragung der Genossenschaft sind der Entscheidungsweg und das Beschlussbuch ein Meinungsbild und eine Arbeitsabsprache ohne Rechtswirkung. Sie ersetzen keine unterschriebene Niederschrift.",
-      "punkte": {
-        "wiki": {
-          "titel": "Wiki mit Wissenspflege",
-          "text": "Die Gemeinschaft hält Wissen in Artikeln fest, mit Vorlagen, Zuständigkeit, Prüfrhythmus und Verlauf."
-        },
-        "forum": {
-          "titel": "Gemeinsames Forum",
-          "text": "Du eröffnest Themen und diskutierst mit anderen in der Gemeinschaft."
-        },
-        "nachrichten": {
-          "titel": "Nachrichten",
-          "text": "Du schreibst mit einzelnen Personen oder in Gruppen, hängst Dateien an und kannst in Direktnachrichten einen Videoanruf starten."
-        },
-        "anliegen": {
-          "titel": "Anliegen-Eingang",
-          "text": "Du hältst eine Beobachtung oder Idee in wenigen Sätzen fest. Sie bleibt standardmäßig privat. Weitergeben kannst du sie später bewusst."
-        },
-        "entscheidungen": {
-          "titel": "Von der Frage zum Beschluss",
-          "text": "Im Entscheidungsweg wird aus einer Frage ein gemeinsames Ergebnis. Was festgehalten wurde, steht im Beschlussbuch nachvollziehbar mit der Umsetzung. Vor der Eintragung der Genossenschaft gilt das als Meinungsbild und Arbeitsabsprache ohne Rechtswirkung."
-        }
+      "titel": "Wiki mit Pflege",
+      "text": "Ihr haltet Wissen in Artikeln fest – mit Zuständigkeit, Prüfrhythmus und Verlauf, damit es aktuell bleibt.",
+      "alt": "Wiki der BtMM-App mit Artikeln zu Werkstattregeln, Gartenkalender und Sammelbestellung.",
+      "badges": {
+        "a": "Artikel",
+        "b": "Zuständigkeit",
+        "c": "Prüfrhythmus",
+        "d": "Verlauf"
       }
     },
-    "werkzeuge": {
-      "titel": "Projekte, Werkzeuge und Baukasten",
-      "einleitung": "Du schaltest Werkzeuge nach Bedarf ein oder aus. Es gibt 15 Werkzeug-Module – von der gemeinsamen Arbeit bis zu optionalen Branchenmodulen.",
-      "punkte": {
-        "aufgaben": {
-          "titel": "Aufgaben und Projekte",
-          "text": "Du legst Aufgaben an, weist sie zu und behältst den Stand im Blick. Größere Vorhaben stehen mit Team und Fortschritt in einer eigenen Liste."
-        },
-        "alltag": {
-          "titel": "Einkauf, Ausgaben, Notizen und Dienste",
-          "text": "Du führst eine gemeinsame Einkaufsliste, teilst Ausgaben, hältst Notizen und Checklisten fest und verteilst Dienstpläne nachvollziehbar."
-        },
-        "branchen": {
-          "titel": "Branchenmodule",
-          "text": "Bei Bedarf schaltest du spezialisierte Werkzeuge dazu, zum Beispiel für Holzbau oder Küche."
-        }
-      }
-    },
-    "betrieb": {
-      "titel": "Betrieb, Kunden und Termine",
-      "einleitung": "Für die tägliche Arbeit im Betrieb sind Zeiterfassung, Termine, Kunden und die zugehörigen Unterlagen an einem Ort.",
-      "punkte": {
-        "zeitTermine": {
-          "titel": "Zeiterfassung und Termine",
-          "text": "Du hältst Arbeitsstunden fest und planst Termine in einem gemeinsamen Kalender. Kundinnen und Kunden können einen Termin über eine öffentliche Buchungsseite anfragen, ohne selbst in der App angemeldet zu sein."
-        },
-        "kunden": {
-          "titel": "Kunden, Angebote und Rechnungen",
-          "text": "Du führst Kundendaten, verwaltest Angebote und erstellst Rechnungen direkt in der App."
-        },
-        "buchhaltungLager": {
-          "titel": "Buchhaltung und Lager",
-          "text": "Einnahmen, Ausgaben und Bestand hältst du nachvollziehbar fest."
-        },
-        "doku": {
-          "titel": "Dokumentation und Körperarbeit",
-          "text": "Anbietende Betriebe können Dokumentationseinträge führen und, wo es zu ihrem Angebot gehört, Sitzungen und Behandlungspläne der Körperarbeit."
-        },
-        "partner": {
-          "titel": "Partner, Sammelbestellungen und Dokumente",
-          "text": "Ihr führt Partner, organisiert Sammelbestellungen und legt gemeinsame Dateien und Vorlagen ab."
-        }
-      }
-    },
-    "alltag": {
-      "titel": "Alltag, Sprachen, Mobil und Sicherheit",
-      "einleitung": "Die Oberfläche steht in 11 Sprachen bereit: Deutsch, English, Français, Español, 中文, العربية, हिन्दी, Русский, Português, Türkçe und 日本語.",
-      "punkte": {
-        "sprachen": {
-          "titel": "Sprachen, Design und Barrierefreiheit",
-          "text": "Du stellst Sprache, helles oder dunkles Design und Hilfen zur Barrierefreiheit ein – zum Beispiel Kontrast, Schriftgröße und reduzierte Bewegung."
-        },
-        "nutzung": {
-          "titel": "Browser, Web-App und Android",
-          "text": "Du nutzt die App im Browser, installierst sie als Web-App auf dem Startbildschirm oder öffnest sie im Android-Launcher. Die Anmeldung ist mit E-Mail oder Google möglich. Im Launcher kannst du optional die lokale Geräteentsperrung oder Biometrie einschalten; die Prüfung bleibt auf dem Gerät."
-        }
+    "aufgaben": {
+      "titel": "Aufgaben und Termine im Blick",
+      "text": "Du verteilst Aufgaben, siehst den Stand auf einem Board und planst gemeinsame Termine in einem Kalender.",
+      "alt": "Aufgabenboard der BtMM-App mit Spalten von Backlog bis Erledigt und Aufgaben der Zellen Holzwerkstatt und Gartenbau.",
+      "badges": {
+        "a": "Board",
+        "b": "Kalender",
+        "c": "Zuständig",
+        "d": "Stand"
       }
     }
   },
   "zugangTitel": "Zugang und Rahmen",
   "rahmen": "BtMM ist eine geplante Genossenschaft im Aufbau und noch nicht gegründet. Ziel sind rund 13 Gründungsmitglieder; das ist eine Orientierung, keine Bedingung. Gegründet wird so bald wie möglich, sobald mindestens drei Mitglieder da sind.",
   "zugang": "Bestehende Konten melden sich unter app.b-t-m-m.com wie gewohnt an. Für ein neues Konto brauchst du zurzeit einen Einladungscode.",
-  "interesse": "Wenn du die App nutzen möchtest, schreib uns an <mail>office.btmm@gmail.com</mail> oder trag dein Interesse unter <mitmachen>Mitmachen</mitmachen> ein. Wir sagen dir, wie es weitergeht.",
-  "knopfApp": "Zur App öffnen",
-  "knopfInteresse": "Interesse eintragen"
+  "interesse": "Wenn du die App nutzen möchtest, schreib uns an <mail>office.btmm@gmail.com</mail> oder trag dein Interesse unter <mitmachen>Mitmachen</mitmachen> ein. Wir sagen dir, wie es weitergeht."
 }

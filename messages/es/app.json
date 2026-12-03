@@ -1,125 +1,62 @@
 {
   "meta": {
     "titel": "La app BtMM – espacio de trabajo y de comunidad",
-    "beschreibung": "La app BtMM es el espacio digital de trabajo y de comunidad de la cooperativa prevista BtMM. Comunidad, conocimiento, 15 herramientas y actividad, en 11 idiomas. Acceso en app.b-t-m-m.com; una cuenta nueva necesita ahora un código de invitación."
+    "beschreibung": "La app BtMM es el espacio digital de trabajo y de comunidad de la cooperativa prevista BtMM. Inicio, 15 herramientas, decisiones, wiki y tareas. Acceso en app.b-t-m-m.com; una cuenta nueva necesita ahora un código de invitación."
   },
   "h1": "La app BtMM",
-  "unterzeile": "El espacio digital de trabajo y de comunidad de la cooperativa prevista Back to Meaning Maximization.",
-  "einleitung": "Aquí planificas el trabajo compartido, te mantienes en contacto con otras personas y tienes a la vista las citas, las horas y las tareas. La app pertenece a la cooperativa prevista Back to Meaning Maximization: es el lugar donde el concepto se vuelve cotidiano.",
-  "bildAlt": "Trabajo artesanal sobre una tabla de madera",
-  "bereiche": {
-    "gemeinschaft": {
-      "titel": "Comunidad, llegada y células",
-      "einleitung": "Tras iniciar sesión llegas a la página de inicio central, el Universo. Allí ves tu situación, tu célula, las citas y la entrada a las distintas áreas. La búsqueda de arriba encuentra páginas y funciones.",
-      "punkte": {
-        "universum": {
-          "titel": "Página de inicio con búsqueda",
-          "text": "En la página de inicio central ves tu situación, tu célula, las citas y el camino a las áreas. La búsqueda de arriba encuentra páginas y funciones."
-        },
-        "einfuehrung": {
-          "titel": "Introducción en el primer acceso",
-          "text": "En la primera visita, una introducción breve y que puedes saltar te guía por las áreas más importantes. Más adelante puedes volver a verla en los ajustes del perfil."
-        },
-        "willkommen": {
-          "titel": "Camino de bienvenida",
-          "text": "Llegas a tu ritmo: puedes registrar un interés sin compromiso y, si quieres, elegir una madrina o un padrino. El camino de bienvenida no crea ningún derecho a ser admitido."
-        },
-        "uebersicht": {
-          "titel": "Miembros y células",
-          "text": "Ves quién participa, abres perfiles y encuentras grupos y actividades locales."
-        }
+  "unterzeile": "Comunidad, conocimiento, herramientas y actividad en un solo lugar. En 11 idiomas, en el navegador, como app web o en el lanzador de Android.",
+  "knopfApp": "Abrir la app",
+  "knopfInteresse": "Registrar interés",
+  "interesseHinweis": "Una cuenta nueva necesita ahora un código de invitación.",
+  "heroBildAlt": "Pantalla de inicio de la app BtMM con la barra lateral abierta, la vista de la célula Holzwerkstatt y las citas del día.",
+  "screens": {
+    "werkzeuge": {
+      "titel": "15 herramientas que puedes activar",
+      "text": "Tareas, compras, notas y turnos ya están listos. Si lo necesitas, añades módulos de oficio, por ejemplo para madera o cocina.",
+      "alt": "Vista de módulos de la app BtMM: herramientas que se pueden activar, aquí con madera y proyectos.",
+      "badges": {
+        "a": "Compras",
+        "b": "Notas",
+        "c": "Madera",
+        "d": "Cocina"
+      }
+    },
+    "entscheidungen": {
+      "titel": "De la pregunta a la decisión",
+      "text": "Aclaráis una pregunta en tres pasos y registráis el resultado. Antes de la inscripción de la cooperativa, esto es una consulta y un acuerdo de trabajo sin efecto jurídico.",
+      "alt": "Camino de decisión de la app, con preguntas abiertas de las células Holzwerkstatt y Gartenbau, indicado como consulta sin efecto jurídico.",
+      "badges": {
+        "a": "Consulta",
+        "b": "Libro de acuerdos",
+        "c": "Acuerdo de trabajo",
+        "d": "Tres pasos"
       }
     },
     "wissen": {
-      "titel": "Conocimiento, intercambio y decisiones",
-      "einleitung": "Guardáis el conocimiento en un solo lugar, habláis entre vosotros y encontráis un camino común de la pregunta al resultado.",
-      "hinweis": "Antes de la inscripción de la cooperativa, el camino de decisión y el libro de acuerdos son una consulta de opinión y un acuerdo de trabajo sin efecto jurídico. No sustituyen un acta firmada.",
-      "punkte": {
-        "wiki": {
-          "titel": "Wiki con cuidado del conocimiento",
-          "text": "La comunidad recoge el conocimiento en artículos, con plantillas, responsabilidad, un ritmo de revisión y un historial."
-        },
-        "forum": {
-          "titel": "Foro común",
-          "text": "Abres temas y los comentas con otras personas de la comunidad."
-        },
-        "nachrichten": {
-          "titel": "Mensajes",
-          "text": "Escribes con personas o en grupos, adjuntas archivos y puedes iniciar una videollamada en los mensajes directos."
-        },
-        "anliegen": {
-          "titel": "Buzón de inquietudes",
-          "text": "Anotas una observación o una idea en pocas frases. Por defecto permanece privada. Más adelante puedes compartirla de forma consciente."
-        },
-        "entscheidungen": {
-          "titel": "De la pregunta al acuerdo",
-          "text": "En el camino de decisión, una pregunta se convierte en un resultado común. Lo que se ha consignado queda en el libro de acuerdos, junto con la puesta en práctica. Antes de la inscripción de la cooperativa, esto vale como consulta de opinión y acuerdo de trabajo sin efecto jurídico."
-        }
+      "titel": "Una wiki cuidada",
+      "text": "Guardáis el conocimiento en artículos, con una persona responsable, un ritmo de revisión y un historial, para que siga actualizado.",
+      "alt": "Wiki de la app BtMM con artículos sobre las normas del taller, el calendario del huerto y los pedidos conjuntos.",
+      "badges": {
+        "a": "Artículos",
+        "b": "Responsable",
+        "c": "Ritmo de revisión",
+        "d": "Historial"
       }
     },
-    "werkzeuge": {
-      "titel": "Proyectos, herramientas y caja de herramientas",
-      "einleitung": "Activas o desactivas las herramientas según lo necesites. Hay 15 módulos de herramientas, desde el trabajo compartido hasta módulos profesionales opcionales.",
-      "punkte": {
-        "aufgaben": {
-          "titel": "Tareas y proyectos",
-          "text": "Creas tareas, las asignas y sigues el avance. Los proyectos más amplios aparecen en una lista propia, con el equipo y el estado."
-        },
-        "alltag": {
-          "titel": "Compras, gastos, notas y turnos",
-          "text": "Llevas una lista de la compra compartida, repartes gastos, guardas notas y listas de comprobación, y organizas los turnos de forma transparente."
-        },
-        "branchen": {
-          "titel": "Módulos profesionales",
-          "text": "Cuando lo necesites, activas herramientas especializadas, por ejemplo para la construcción en madera o la cocina."
-        }
-      }
-    },
-    "betrieb": {
-      "titel": "Actividad, clientes y citas",
-      "einleitung": "Para el trabajo diario de la actividad, el control de tiempo, las citas, los clientes y los documentos relacionados están en un solo lugar.",
-      "punkte": {
-        "zeitTermine": {
-          "titel": "Control de tiempo y citas",
-          "text": "Registras las horas de trabajo y planificas las citas en un calendario compartido. Las clientas y los clientes pueden solicitar una cita en una página pública de reserva, sin iniciar sesión en la app."
-        },
-        "kunden": {
-          "titel": "Clientes, presupuestos y facturas",
-          "text": "Llevas los datos de clientes, gestionas presupuestos y creas facturas directamente en la app."
-        },
-        "buchhaltungLager": {
-          "titel": "Contabilidad y almacén",
-          "text": "Registras ingresos, gastos y existencias de forma clara y seguible."
-        },
-        "doku": {
-          "titel": "Documentación y trabajo corporal",
-          "text": "Las actividades que ofrecen estos servicios pueden llevar entradas de documentación y, cuando forma parte de su oferta, sesiones y planes de tratamiento de trabajo corporal."
-        },
-        "partner": {
-          "titel": "Socios, pedidos conjuntos y documentos",
-          "text": "Lleváis socias y socios, organizáis pedidos conjuntos y guardáis archivos y plantillas compartidos."
-        }
-      }
-    },
-    "alltag": {
-      "titel": "Día a día, idiomas, móvil y seguridad",
-      "einleitung": "La interfaz está disponible en 11 idiomas: Deutsch, English, Français, Español, 中文, العربية, हिन्दी, Русский, Português, Türkçe y 日本語.",
-      "punkte": {
-        "sprachen": {
-          "titel": "Idiomas, diseño y accesibilidad",
-          "text": "Ajustas el idioma, el diseño claro u oscuro y las ayudas de accesibilidad: por ejemplo el contraste, el tamaño del texto y el movimiento reducido."
-        },
-        "nutzung": {
-          "titel": "Navegador, app web y Android",
-          "text": "Usas la app en el navegador, la instalas como app web en la pantalla de inicio o la abres en el lanzador de Android. Puedes iniciar sesión con correo o con Google. En el lanzador puedes activar, si quieres, el desbloqueo local del dispositivo o la biometría; la comprobación permanece en el dispositivo."
-        }
+    "aufgaben": {
+      "titel": "Tareas y citas de un vistazo",
+      "text": "Repartes las tareas, ves el estado en un tablero y planificas las citas comunes en un calendario.",
+      "alt": "Tablero de tareas de la app BtMM, de la lista de espera a lo terminado, con tareas de las células Holzwerkstatt y Gartenbau.",
+      "badges": {
+        "a": "Tablero",
+        "b": "Calendario",
+        "c": "Asignado",
+        "d": "Estado"
       }
     }
   },
   "zugangTitel": "Acceso y marco",
-  "rahmen": "BtMM es una cooperativa prevista, en proceso de constitución, y aún no está fundada. El objetivo es alrededor de 13 miembros fundadores; es una orientación, no un requisito. Se fundará tan pronto como sea posible, en cuanto haya al menos tres miembros.",
+  "rahmen": "BtMM es una cooperativa prevista, en preparación, y aún no está fundada. El objetivo son unos 13 socios fundadores; es una orientación, no un requisito. Se fundará tan pronto como sea posible, en cuanto haya al menos tres socios.",
   "zugang": "Las cuentas existentes inician sesión como de costumbre en app.b-t-m-m.com. Una cuenta nueva necesita ahora un código de invitación.",
-  "interesse": "Si quieres usar la app, escríbenos a <mail>office.btmm@gmail.com</mail> o registra tu interés en <mitmachen>Participar</mitmachen>. Te diremos cómo sigue.",
-  "knopfApp": "Abrir la app",
-  "knopfInteresse": "Registrar interés"
+  "interesse": "Si quieres usar la app, escríbenos a <mail>office.btmm@gmail.com</mail> o registra tu interés en <mitmachen>Participar</mitmachen>. Te diremos cómo seguir."
 }

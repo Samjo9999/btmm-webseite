@@ -1,4 +1,4 @@
-// /app-Seite: belegter Funktionsumfang, keine verbotenen Versprechen.
+// /app-Seite: kurze Anpreisung, echte Screenshots, keine verbotenen Versprechen.
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import fs from 'node:fs'
@@ -7,6 +7,15 @@ import path from 'node:path'
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..')
 const page = path.join(root, 'app/[locale]/(seiten)/app/page.tsx')
 const deApp = path.join(root, 'messages/de/app.json')
+const bilderDir = path.join(root, 'public/images/app')
+
+const BILDER = [
+  'dashboard-sidebar.webp',
+  'werkzeuge.webp',
+  'entscheidungen.webp',
+  'wissen.webp',
+  'aufgaben.webp',
+]
 
 function appJsonDateien() {
   return fs
@@ -28,38 +37,51 @@ const VERBOTEN = [
   'Selbstregistrierung',
 ]
 
-test('messages/de/app.json enthält die sechs Themenbereiche und Kernfakten', () => {
+test('messages/de/app.json bleibt kurz, ehrlich und ohne erfundene Zahlen', () => {
   const s = fs.readFileSync(deApp, 'utf8')
-  assert.match(s, /Gemeinschaft, Einstieg und Zellen/)
-  assert.match(s, /Wissen, Austausch und Entscheidungen/)
-  assert.match(s, /Projekte, Werkzeuge und Baukasten/)
-  assert.match(s, /Betrieb, Kunden und Termine/)
-  assert.match(s, /Alltag, Sprachen, Mobil und Sicherheit/)
-  assert.match(s, /Zugang und Rahmen/)
-  assert.match(s, /15 Werkzeug-Module/)
+  assert.match(s, /15 Werkzeuge/)
   assert.match(s, /11 Sprachen/)
   assert.match(s, /Meinungsbild/)
   assert.match(s, /Einladungscode/)
   assert.match(s, /app\.b-t-m-m\.com/)
-  assert.match(s, /keinen Anspruch auf Aufnahme/)
   assert.match(s, /Arbeitsabsprache ohne Rechtswirkung/)
+  assert.match(s, /Zur App öffnen/)
+  assert.doesNotMatch(s, /Sample cell data/)
+  assert.doesNotMatch(s, /4 Aktive Mitglieder/)
+  assert.doesNotMatch(s, /Berlin/)
 })
 
-test('app/page.tsx bildet alle sechs Bereiche ab und nutzt Lucide-Icons korrekt', () => {
+test('app/page.tsx hat den App-öffnen-Knopf im Hero vor den Screenshots', () => {
   const s = fs.readFileSync(page, 'utf8')
-  for (const k of ['gemeinschaft', 'wissen', 'werkzeuge', 'betrieb', 'alltag']) {
-    assert.match(s, new RegExp(`schluessel: '${k}'`))
-  }
-  assert.match(s, /zugangTitel/)
+  const start = s.indexOf('export default async function Seite')
+  assert.ok(start !== -1, 'Seitenkomponente nicht gefunden')
+  const jsx = s.slice(start)
+  const knopf = jsx.indexOf("t('knopfApp')")
+  const heroBild = jsx.indexOf('dashboard-sidebar.webp')
+  const screens = jsx.indexOf('{SCREENS.map')
+  assert.ok(knopf !== -1 && heroBild !== -1 && screens !== -1)
+  assert.ok(knopf < heroBild, 'Knopf steht vor dem Haupt-Screenshot')
+  assert.ok(heroBild < screens, 'Haupt-Screenshot steht vor den Funktions-Screens')
   assert.match(s, /https:\/\/app\.b-t-m-m\.com/)
-  assert.match(s, /color="currentColor"/)
-  assert.match(s, /aria-hidden="true"/)
+  assert.match(s, /target="_blank"/)
+  assert.match(s, /rel="noopener noreferrer"/)
+  assert.match(s, /className="btmm-knopf"/)
   assert.doesNotMatch(s, /console\./)
+})
+
+test('alle eingebundenen App-Screenshots existieren und sind nicht leer', () => {
+  const s = fs.readFileSync(page, 'utf8')
+  for (const name of BILDER) {
+    assert.match(s, new RegExp(`/images/app/${name.replace('.', '\\.')}`))
+    const p = path.join(bilderDir, name)
+    assert.ok(fs.existsSync(p), `fehlt: ${name}`)
+    assert.ok(fs.statSync(p).size > 1000, `leer oder zu klein: ${name}`)
+  }
 })
 
 test('page.tsx und messages/*/app.json bewerben keine verbotenen Begriffe und enthalten keine Emojis', () => {
   const dateien = [page, ...appJsonDateien()]
-  assert.ok(dateien.length >= 3, 'mindestens page.tsx sowie de- und en-app.json')
+  assert.equal(appJsonDateien().length, 11, 'genau 11 Sprachen')
   const treffer = []
   for (const f of dateien) {
     const s = fs.readFileSync(f, 'utf8')
