@@ -26,8 +26,8 @@
   },
   "zehnfinger": {
     "titel": "Entraîneur de dactylographie à dix doigts",
-    "status": "En ligne",
-    "beschreibung": "Un entraîneur de dactylographie à dix doigts gratuit, directement dans le navigateur. Pour le clavier QWERTZ, avec un guidage coloré des doigts pour les touches et la lettre à taper actuellement. Sans inscription ; l'exercice reste local dans le navigateur.",
-    "cta": "Ouvrir dans le navigateur"
+    "status": "Téléchargement Windows",
+    "beschreibung": "Un entraîneur de dactylographie à dix doigts gratuit pour Windows (installateur 64 bits, environ 2,2 Mo). Il s'exécute localement, sans inscription, avec le clavier QWERTZ et un guidage coloré des doigts pour les touches et la lettre à taper actuellement.",
+    "cta": "Télécharger pour Windows (EXE)"
   }
 }

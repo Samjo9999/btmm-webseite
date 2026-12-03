@@ -26,8 +26,8 @@
   },
   "zehnfinger": {
     "titel": "Treinador de digitação com 10 dedos",
-    "status": "Online",
-    "beschreibung": "Treinador gratuito de digitação com dez dedos, direto no navegador. Para teclado QWERTZ, com orientação colorida dos dedos para as teclas e o carácter que deve ser digitado agora. Sem registo; o exercício corre localmente no navegador.",
-    "cta": "Abrir no navegador"
+    "status": "Transferência para Windows",
+    "beschreibung": "Treinador gratuito de digitação com dez dedos para Windows (instalador de 64 bits, cerca de 2,2 MB). Corre localmente, sem registo, com teclado QWERTZ e orientação colorida dos dedos para as teclas e o carácter que deve ser digitado agora.",
+    "cta": "Transferir para Windows (EXE)"
   }
 }

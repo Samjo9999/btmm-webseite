@@ -1,4 +1,4 @@
-// /angebote: 10-Finger-Trainer als Online-Angebot, direkter Vercel-Link, alle 11 Sprachen.
+// /angebote: 10-Finger-Trainer als Windows-Download, direkter Installer-Link, alle 11 Sprachen.
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import fs from 'node:fs'
@@ -10,8 +10,11 @@ const komponente = path.join(root, 'components/ZehnfingerTrainerKarte.tsx')
 const accordion = path.join(root, 'components/AngeboteAccordion.tsx')
 const suche = path.join(root, 'components/AngeboteSuche.tsx')
 const deAngebote = path.join(root, 'messages/de/angebote.json')
+const installer = path.join(root, 'public/downloads/10-Finger_0.1.0_x64-setup.exe')
 
-const TRAINER_URL = 'https://zehnfinger-trainer.vercel.app'
+const INSTALLER_HREF = '/downloads/10-Finger_0.1.0_x64-setup.exe'
+const INSTALLER_FILENAME = '10-Finger_0.1.0_x64-setup.exe'
+const VERBOTENE_URL = 'zehnfinger-trainer.vercel.app'
 
 const EMOJI_RE =
   /[\u{2300}-\u{23FF}\u{2600}-\u{27BF}\u{2B00}-\u{2BFF}\u{FE0F}\u{1F000}-\u{1FAFF}\u{E0020}-\u{E007F}]/gu
@@ -25,6 +28,7 @@ const VERBOTEN = [
   'myshopify.com',
   'Jetzt kaufen',
   'Buy now',
+  'zehnfinger-trainer.vercel.app',
 ]
 
 function angeboteJsonDateien() {
@@ -50,18 +54,21 @@ test('genau 11 Locale-Dateien messages/*/angebote.json existieren', () => {
   assert.equal(angeboteJsonDateien().length, 11, 'genau 11 Sprachen')
 })
 
-test('messages/de/angebote.json beschreibt den 10-Finger-Trainer ehrlich und vollständig', () => {
+test('messages/de/angebote.json beschreibt den Windows-Download ehrlich und vollständig', () => {
   const de = JSON.parse(fs.readFileSync(deAngebote, 'utf8'))
   assert.equal(de.zehnfinger.titel, '10-Finger-Trainer')
-  assert.equal(de.zehnfinger.status, 'Online')
+  assert.equal(de.zehnfinger.status, 'Windows-Download')
   assert.match(de.zehnfinger.beschreibung, /Kostenloser 10-Finger-Schreibtrainer/)
-  assert.match(de.zehnfinger.beschreibung, /Browser/)
+  assert.match(de.zehnfinger.beschreibung, /Windows/)
+  assert.match(de.zehnfinger.beschreibung, /64-Bit-Installer/)
+  assert.match(de.zehnfinger.beschreibung, /2,2 MB/)
   assert.match(de.zehnfinger.beschreibung, /QWERTZ/)
   assert.match(de.zehnfinger.beschreibung, /farbiger Fingerführung/)
   assert.match(de.zehnfinger.beschreibung, /aktuell zu tippenden Buchstaben/)
-  assert.match(de.zehnfinger.beschreibung, /Ohne Anmeldung/)
-  assert.match(de.zehnfinger.beschreibung, /lokal im Browser/)
-  assert.equal(de.zehnfinger.cta, 'Direkt im Browser öffnen')
+  assert.match(de.zehnfinger.beschreibung, /ohne Anmeldung/)
+  assert.match(de.zehnfinger.beschreibung, /lokal/)
+  assert.doesNotMatch(de.zehnfinger.beschreibung, /Browser/)
+  assert.equal(de.zehnfinger.cta, 'Für Windows herunterladen (EXE)')
 })
 
 test('alle messages/*/angebote.json haben dieselbe Schlüsselstruktur wie de', () => {
@@ -91,6 +98,10 @@ test('alle Trainer-Texte enthalten Pflichtbegriffe, keine leeren Werte', () => {
     }
     const text = trainerText(obj)
     if (!text.includes('QWERTZ')) abweichungen.push(`${rel}: QWERTZ fehlt`)
+    if (!text.includes('Windows')) abweichungen.push(`${rel}: Windows fehlt`)
+    if (!/\bEXE\b/.test(text) && !text.includes('（EXE）')) {
+      abweichungen.push(`${rel}: EXE fehlt im CTA`)
+    }
   }
   assert.deepEqual(abweichungen, [])
 })
@@ -111,10 +122,11 @@ test('Trainer-Texte, Komponente und Seite ohne verbotene Links, Neu-Labels und E
   assert.deepEqual(treffer, [])
 })
 
-test('Seite bindet die Trainer-Karte ein; Komponente verlinkt exakt auf die Live-Vercel-URL', () => {
+test('Seite bindet die Trainer-Karte ein; Komponente verlinkt auf den Windows-Installer-Download', () => {
   const seite = fs.readFileSync(page, 'utf8')
   assert.match(seite, /ZehnfingerTrainerKarte/)
   assert.doesNotMatch(seite, /console\./)
+  assert.doesNotMatch(seite, /zehnfinger-trainer\.vercel\.app/)
 
   const s = fs.readFileSync(komponente, 'utf8')
   assert.match(s, /zehnfinger\.status/)
@@ -122,36 +134,38 @@ test('Seite bindet die Trainer-Karte ein; Komponente verlinkt exakt auf die Live
   assert.match(s, /zehnfinger\.beschreibung/)
   assert.match(s, /zehnfinger\.cta/)
   assert.match(s, /Keyboard/)
+  assert.match(s, /Download/)
   assert.match(s, /aria-hidden="true"/)
-  assert.match(s, /target="_blank"/)
-  assert.match(s, /rel="noopener noreferrer"/)
-  assert.equal(
-    (s.match(/https:\/\/zehnfinger-trainer\.vercel\.app/g) || []).length > 0,
-    true,
-    'Live-URL muss in der Komponente stehen',
-  )
-  assert.match(s, new RegExp(`href=\\{ZEHNFINGER_TRAINER_URL\\}|href="${TRAINER_URL.replace(/\./g, '\\.')}"`))
-  assert.ok(s.includes(TRAINER_URL), `exakte URL ${TRAINER_URL}`)
+  assert.doesNotMatch(s, /target="_blank"/)
+  assert.doesNotMatch(s, /ExternalLink/)
+  assert.doesNotMatch(s, /zehnfinger-trainer\.vercel\.app/)
+  assert.match(s, /href=\{ZEHNFINGER_INSTALLER_HREF\}/)
+  assert.match(s, /download=\{ZEHNFINGER_INSTALLER_FILENAME\}/)
+  assert.ok(s.includes(INSTALLER_HREF), `exakter Pfad ${INSTALLER_HREF}`)
+  assert.ok(s.includes(INSTALLER_FILENAME), `exakter Dateiname ${INSTALLER_FILENAME}`)
   assert.doesNotMatch(s, /fly\.io/)
   assert.doesNotMatch(s, /fly\.dev/)
   assert.doesNotMatch(s, /console\./)
-  assert.doesNotMatch(s, /vercel\.app\/[a-z0-9-]+/i) // kein Preview-Pfad
 })
 
-test('kein Fly.io- oder Preview-Link im angebote-relevanten Quellcode; nur die Live-URL', () => {
+test('kein Fly.io-, Vercel- oder Preview-Link im angebote-relevanten Quellcode', () => {
   const treffer = []
   const kandidaten = [page, komponente, accordion, suche, ...angeboteJsonDateien()]
   for (const f of kandidaten) {
     const s = fs.readFileSync(f, 'utf8')
     const rel = path.relative(root, f)
     if (/fly\.io|fly\.dev/i.test(s)) treffer.push(`${rel}: Fly.io`)
+    if (s.includes(VERBOTENE_URL)) treffer.push(`${rel}: ${VERBOTENE_URL}`)
     const urls = s.match(/https?:\/\/[^\s"'`]+/g) || []
     for (const u of urls) {
-      if (/zehnfinger/i.test(u) && u !== TRAINER_URL && !u.startsWith(TRAINER_URL + "'") ) {
-        // allow only the exact live URL
-        if (u !== TRAINER_URL) treffer.push(`${rel}: abweichende Trainer-URL ${u}`)
-      }
+      if (/zehnfinger/i.test(u)) treffer.push(`${rel}: verbotene Trainer-URL ${u}`)
     }
   }
   assert.deepEqual(treffer, [])
+})
+
+test('public/downloads/10-Finger_0.1.0_x64-setup.exe existiert und ist groesser als 1.000.000 Bytes', () => {
+  assert.ok(fs.existsSync(installer), `Installer fehlt: ${installer}`)
+  const groesse = fs.statSync(installer).size
+  assert.ok(groesse > 1_000_000, `Installer zu klein: ${groesse} Bytes`)
 })

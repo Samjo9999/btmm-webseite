@@ -26,8 +26,8 @@
   },
   "zehnfinger": {
     "titel": "Entrenador de mecanografía de 10 dedos",
-    "status": "En línea",
-    "beschreibung": "Entrenador gratuito de mecanografía de 10 dedos, directamente en el navegador. Para teclado QWERTZ, con guía de dedos en color para las teclas y la letra que hay que escribir en ese momento. Sin registro; la práctica se queda en el navegador.",
-    "cta": "Abrir en el navegador"
+    "status": "Descarga para Windows",
+    "beschreibung": "Entrenador gratuito de mecanografía de 10 dedos para Windows (instalador de 64 bits, unos 2,2 MB). Funciona de forma local, sin registro, con teclado QWERTZ y guía de dedos en color para las teclas y la letra que hay que escribir en ese momento.",
+    "cta": "Descargar para Windows (EXE)"
   }
 }

@@ -1,7 +1,8 @@
 import { getTranslations } from 'next-intl/server'
-import { ArrowRight, Keyboard } from 'lucide-react'
+import { Download, Keyboard } from 'lucide-react'
 
-export const ZEHNFINGER_TRAINER_URL = 'https://zehnfinger-trainer.vercel.app'
+export const ZEHNFINGER_INSTALLER_HREF = '/downloads/10-Finger_0.1.0_x64-setup.exe'
+export const ZEHNFINGER_INSTALLER_FILENAME = '10-Finger_0.1.0_x64-setup.exe'
 
 const css = `
 .zehnfinger-karte {
@@ -88,13 +89,12 @@ export async function ZehnfingerTrainerKarte() {
       </h2>
       <p className="zehnfinger-karte__text">{t('zehnfinger.beschreibung')}</p>
       <a
-        href={ZEHNFINGER_TRAINER_URL}
-        target="_blank"
-        rel="noopener noreferrer"
+        href={ZEHNFINGER_INSTALLER_HREF}
+        download={ZEHNFINGER_INSTALLER_FILENAME}
         className="zehnfinger-karte__cta"
       >
         {t('zehnfinger.cta')}
-        <ArrowRight size={14} aria-hidden="true" />
+        <Download size={14} aria-hidden="true" />
       </a>
     </section>
   )
