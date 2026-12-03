@@ -51,6 +51,6 @@ export const FAQ: FaqEintrag[] = [
   {
     frage: 'Wie komme ich zur BtMM-App?',
     antwort:
-      'Eine kurze Vorstellung der App steht auf der Seite „App“. Die App selbst läuft unter app.b-t-m-m.com. Bestehende Konten melden sich dort wie gewohnt an. Für ein neues Konto brauchst du zurzeit einen Einladungscode. Wenn du die App nutzen möchtest, schreib an office.btmm@gmail.com oder geh auf Mitmachen.',
+      'Eine kurze Vorstellung der App steht auf der Seite „App“. Die App selbst läuft unter app.b-t-m-m.com. Bestehende Konten melden sich dort wie gewohnt an. Für ein neues Konto brauchst du immer einen Zugangscode. Wenn du die App nutzen möchtest, schreib an office.btmm@gmail.com oder geh auf Mitmachen.',
   },
 ]

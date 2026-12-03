@@ -117,7 +117,7 @@ export const SEITEN = {
     pfad: '/app',
     titel: 'Die BtMM-App – Arbeits- und Gemeinschaftsraum',
     beschreibung:
-      'Die BtMM-App ist der digitale Arbeits- und Gemeinschaftsraum der geplanten Genossenschaft BtMM. Gemeinschaft, Wissen, 15 Werkzeuge und Betrieb, in 11 Sprachen. Login unter app.b-t-m-m.com; neue Konten brauchen einen Einladungscode.',
+      'Die BtMM-App ist der digitale Arbeits- und Gemeinschaftsraum der geplanten Genossenschaft BtMM. Gemeinschaft, Wissen, 15 Werkzeuge und Betrieb, in 11 Sprachen. Login unter app.b-t-m-m.com; neue Konten brauchen immer einen Zugangscode.',
     kurz: 'App',
     bereich: 'kern',
   },

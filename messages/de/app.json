@@ -1,13 +1,13 @@
 {
   "meta": {
     "titel": "Die BtMM-App – Arbeits- und Gemeinschaftsraum",
-    "beschreibung": "Die BtMM-App ist der digitale Arbeits- und Gemeinschaftsraum der geplanten Genossenschaft BtMM. Startseite, 15 Werkzeuge, Entscheidungen, Wiki und Aufgaben. Login unter app.b-t-m-m.com; neue Konten brauchen einen Einladungscode."
+    "beschreibung": "Die BtMM-App ist der digitale Arbeits- und Gemeinschaftsraum der geplanten Genossenschaft BtMM. Startseite, 15 Werkzeuge, Entscheidungen, Wiki und Aufgaben. Login unter app.b-t-m-m.com; neue Konten brauchen immer einen Zugangscode."
   },
   "h1": "Die BtMM-App",
   "unterzeile": "Gemeinschaft, Wissen, Werkzeuge und Betrieb an einem Ort. In 11 Sprachen – im Browser, als Web-App oder im Android-Launcher.",
   "knopfApp": "Zur App öffnen",
   "knopfInteresse": "Interesse eintragen",
-  "interesseHinweis": "Neue Konten brauchen zurzeit einen Einladungscode.",
+  "interesseHinweis": "Neue Konten brauchen immer einen Zugangscode.",
   "heroBildAlt": "Startseite der BtMM-App mit geöffneter Seitenleiste, Übersicht der Zelle Holzwerkstatt und den Terminen des Tages.",
   "screens": {
     "werkzeuge": {
@@ -57,6 +57,6 @@
   },
   "zugangTitel": "Zugang und Rahmen",
   "rahmen": "BtMM ist eine geplante Genossenschaft im Aufbau und noch nicht gegründet. Ziel sind rund 13 Gründungsmitglieder; das ist eine Orientierung, keine Bedingung. Gegründet wird so bald wie möglich, sobald mindestens drei Mitglieder da sind.",
-  "zugang": "Bestehende Konten melden sich unter app.b-t-m-m.com wie gewohnt an. Für ein neues Konto brauchst du zurzeit einen Einladungscode.",
+  "zugang": "Bestehende Konten melden sich unter app.b-t-m-m.com wie gewohnt an. Für ein neues Konto brauchst du immer einen Zugangscode.",
   "interesse": "Wenn du die App nutzen möchtest, schreib uns an <mail>office.btmm@gmail.com</mail> oder trag dein Interesse unter <mitmachen>Mitmachen</mitmachen> ein. Wir sagen dir, wie es weitergeht."
 }

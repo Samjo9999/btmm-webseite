@@ -1,13 +1,13 @@
 {
   "meta": {
     "titel": "BtMM 应用 – 工作与共同体空间",
-    "beschreibung": "BtMM 应用是计划中的 BtMM 合作社的数字工作与共同体空间。首页、15 项工具、决策、知识库和任务。在 app.b-t-m-m.com 登录；新账户目前需要邀请码。"
+    "beschreibung": "BtMM 应用是计划中的 BtMM 合作社的数字工作与共同体空间。首页、15 项工具、决策、知识库和任务。在 app.b-t-m-m.com 登录；新账户始终需要访问码。"
   },
   "h1": "BtMM 应用",
   "unterzeile": "共同体、知识、工具和日常运营，集中在一处。共 11 种语言，可在浏览器、网页应用或 Android 启动器中使用。",
   "knopfApp": "打开应用",
   "knopfInteresse": "登记意向",
-  "interesseHinweis": "新账户目前需要邀请码。",
+  "interesseHinweis": "新账户始终需要访问码。",
   "heroBildAlt": "BtMM 应用首页：侧边栏已打开，显示木工工坊小组概览和当天日程。",
   "screens": {
     "werkzeuge": {
@@ -57,6 +57,6 @@
   },
   "zugangTitel": "使用与框架",
   "rahmen": "BtMM 是计划中的合作社，正在筹备，尚未成立。目标是大约 13 名创始成员，这只是方向，不是条件。一旦至少有三名成员，就会尽快成立。",
-  "zugang": "已有账户照常在 app.b-t-m-m.com 登录。新账户目前需要邀请码。",
+  "zugang": "已有账户照常在 app.b-t-m-m.com 登录。新账户始终需要访问码。",
   "interesse": "如果你想使用应用，请写信到 <mail>office.btmm@gmail.com</mail>，或在 <mitmachen>参与</mitmachen> 中登记意向。我们会告诉你下一步。"
 }

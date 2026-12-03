@@ -1,13 +1,13 @@
 {
   "meta": {
     "titel": "L’appli BtMM – espace de travail et de communauté",
-    "beschreibung": "L’appli BtMM est l’espace numérique de travail et de communauté de la coopérative prévue BtMM. Accueil, 15 outils, décisions, wiki et tâches. Connexion sur app.b-t-m-m.com ; un nouveau compte a actuellement besoin d’un code d’invitation."
+    "beschreibung": "L’appli BtMM est l’espace numérique de travail et de communauté de la coopérative prévue BtMM. Accueil, 15 outils, décisions, wiki et tâches. Connexion sur app.b-t-m-m.com ; un nouveau compte a toujours besoin d’un code d’accès."
   },
   "h1": "L’appli BtMM",
   "unterzeile": "Communauté, savoir, outils et activité au même endroit. En 11 langues – dans le navigateur, comme appli web ou dans le lanceur Android.",
   "knopfApp": "Ouvrir l’appli",
   "knopfInteresse": "Enregistrer mon intérêt",
-  "interesseHinweis": "Un nouveau compte a actuellement besoin d’un code d’invitation.",
+  "interesseHinweis": "Un nouveau compte a toujours besoin d’un code d’accès.",
   "heroBildAlt": "Page d’accueil de l’appli BtMM avec la barre latérale ouverte, l’aperçu de la cellule Holzwerkstatt et les rendez-vous du jour.",
   "screens": {
     "werkzeuge": {
@@ -57,6 +57,6 @@
   },
   "zugangTitel": "Accès et cadre",
   "rahmen": "BtMM est une coopérative prévue, en cours de préparation, et n’est pas encore fondée. L’objectif est d’environ 13 membres fondateurs ; c’est un repère, pas une condition. Elle sera fondée dès que possible, dès que trois membres au moins sont là.",
-  "zugang": "Les comptes existants se connectent comme d’habitude sur app.b-t-m-m.com. Un nouveau compte a actuellement besoin d’un code d’invitation.",
+  "zugang": "Les comptes existants se connectent comme d’habitude sur app.b-t-m-m.com. Un nouveau compte a toujours besoin d’un code d’accès.",
   "interesse": "Si tu souhaites utiliser l’appli, écris-nous à <mail>office.btmm@gmail.com</mail> ou inscris ton intérêt sous <mitmachen>Participer</mitmachen>. Nous te dirons la suite."
 }

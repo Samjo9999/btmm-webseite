@@ -1,13 +1,13 @@
 {
   "meta": {
     "titel": "The BtMM App – workspace and community space",
-    "beschreibung": "The BtMM App is the digital workspace and community space of the planned BtMM cooperative. Home screen, 15 tools, decisions, wiki and tasks. Sign in at app.b-t-m-m.com; new accounts currently need an invite code."
+    "beschreibung": "The BtMM App is the digital workspace and community space of the planned BtMM cooperative. Home screen, 15 tools, decisions, wiki and tasks. Sign in at app.b-t-m-m.com; new accounts always need an access code."
   },
   "h1": "The BtMM App",
   "unterzeile": "Community, knowledge, tools and operations in one place. In 11 languages – in the browser, as a web app, or in the Android launcher.",
   "knopfApp": "Open the app",
   "knopfInteresse": "Register your interest",
-  "interesseHinweis": "New accounts currently need an invite code.",
+  "interesseHinweis": "New accounts always need an access code.",
   "heroBildAlt": "Home screen of the BtMM App with the sidebar open, the Holzwerkstatt cell overview and the day's appointments.",
   "screens": {
     "werkzeuge": {
@@ -57,6 +57,6 @@
   },
   "zugangTitel": "Access and framework",
   "rahmen": "BtMM is a planned cooperative in the making and is not yet founded. The aim is around 13 founding members; that is a guide, not a requirement. It will be founded as soon as possible once at least three members are in place.",
-  "zugang": "Existing accounts sign in at app.b-t-m-m.com as usual. A new account currently needs an invite code.",
+  "zugang": "Existing accounts sign in at app.b-t-m-m.com as usual. A new account always needs an access code.",
   "interesse": "If you would like to use the app, write to us at <mail>office.btmm@gmail.com</mail> or register your interest under <mitmachen>Get involved</mitmachen>. We will tell you what happens next."
 }

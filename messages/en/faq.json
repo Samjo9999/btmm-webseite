@@ -30,7 +30,7 @@
     },
     "app_login": {
       "frage": "How do I access the BtMM app?",
-      "antwort": "You can read a short introduction on the App page. The app itself runs at app.b-t-m-m.com. Existing accounts sign in there as usual. A new account currently needs an invite code. If you would like to use the app, write to office.btmm@gmail.com or go to Join us."
+      "antwort": "You can read a short introduction on the App page. The app itself runs at app.b-t-m-m.com. Existing accounts sign in there as usual. A new account always needs an access code. If you would like to use the app, write to office.btmm@gmail.com or go to Join us."
     },
     "zelle_gruenden": {
       "frage": "Can I found my own cell?",
