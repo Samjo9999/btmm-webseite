@@ -1,35 +1,37 @@
 {
   "meta": {
     "title": "细胞 – Back to Meaning Maximization",
-    "description": "探索世界各地的BtMM细胞。本地社区，一个共同系统。"
+    "description": "BtMM正在筹备成立合作社，并规划本地社区。首个地点：Freiburg im Breisgau。"
   },
   "hero": {
     "titel": "细胞",
-    "untertitel": "本地社区，一个共同系统"
+    "untertitel": "正在筹备成立的计划中的本地社区——一套共同的系统，以分散方式组织。",
+    "bild_alt": "灯光网络——一套分散式系统"
   },
   "overview": {
-    "zellen_aktiv": "活跃或正在建立的细胞",
-    "mitglieder": "活跃成员",
-    "fachbereiche": "专业领域"
+    "status_wert": "正在筹备成立",
+    "status_label": "合作社状态",
+    "standort_wert": "Freiburg im Breisgau",
+    "standort_label": "正在建设的第一个地点",
+    "keim_wert": "从3人起",
+    "keim_label": "任何地方都可以长出新的萌芽"
   },
-  "stats": {
-    "titel": "BtMM细胞数据"
+  "freiburg": {
+    "titel": "Freiburg im Breisgau（创始地点）",
+    "ort": "Freiburg im Breisgau，德国",
+    "status": "筹备中",
+    "text": "我们正在寻找大约13名创始成员。一旦至少有三名成员，将尽快成立合作社（§ 4 GenG）。",
+    "fachbereiche_label": "领域",
+    "fachbereiche": "向所有领域开放"
   },
   "zellenliste": {
-    "neue_zelle_titel": "新细胞",
-    "neue_zelle_text": "想在你的地区建立一个BtMM细胞吗？",
-    "neue_zelle_button": "联系我们"
+    "neue_zelle_titel": "在你所在的地方建立新细胞",
+    "neue_zelle_text": "你不住在Freiburg？请联系我们。只要一个地方有三个人聚在一起，就可以在那里长出自己的萌芽，之后成为同一家合作社的细胞。",
+    "neue_zelle_button": "参与"
   },
   "info": {
     "titel": "细胞如何运作？",
-    "text1": "每个细胞都是BtMM成员的本地社区，他们一起工作，共享资源并交换服务。分散式组织——但通过共同的价值观和系统相连。",
-    "text2": "细胞可以有不同的焦点——躯体工作、手工艺、咨询、教育。重要的是：人们一起为更公正的经济而工作。"
-  },
-  "details": {
-    "mitglieder": "成员",
-    "schwerpunkte": "焦点领域",
-    "status_aktiv": "活跃",
-    "status_planung": "规划中",
-    "details_button": "详情"
+    "text1": "细胞应当是BtMM成员的本地社区：大家一起工作，共享资源并交换服务。以分散方式组织，但通过共同的价值观和系统相连。",
+    "text2": "细胞向所有职业和领域开放。关键在于：人们为更公正的经济而共同努力。"
   }
 }

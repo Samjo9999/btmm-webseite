@@ -1,42 +1,36 @@
 import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
-import { MapPin, Users, Plus, CircleCheck, RefreshCw } from 'lucide-react'
+import { MapPin, Plus, Clock } from 'lucide-react'
+import { getTranslations, setRequestLocale } from 'next-intl/server'
 import { SectionReveal } from '@/components/AnimatedCounter'
 import { HeroImageLightbox } from '@/components/HeroImageLightbox'
+import { href } from '@/lib/seiten'
 
 export const dynamic = 'force-dynamic'
 
-export const metadata: Metadata = {
-  title: 'Zellen – Back to Meaning Maximization',
-  description: 'Entdecke die BtMM-Zellen rund um die Welt. Lokale Gemeinschaften, ein gemeinsames System.',
+type P = { params: { locale: string } }
+
+const HERO_BILD = 'https://images.unsplash.com/photo-1552664730-d307ca884978?w=1920&q=80'
+
+export async function generateMetadata({ params: { locale } }: P): Promise<Metadata> {
+  const t = await getTranslations({ locale, namespace: 'zellen' })
+  return {
+    title: t('meta.title'),
+    description: t('meta.description'),
+  }
 }
 
-// Sample cell data — in production, this would come from a database
-const cells = [
-  {
-    id: 1,
-    name: 'Freiburg (Gründungszelle)',
-    location: 'Freiburg im Breisgau, Deutschland',
-    coordinates: { lat: 48.0021, lon: 7.8421 },
-    members: 4,
-    focus: ['Körperarbeit', 'Handwerk', 'Beratung'],
-    status: 'aktiv',
-    color: 'var(--btb-rot)',
-  },
-  {
-    id: 2,
-    name: 'Berlin (Gründungsvorbereitung)',
-    location: 'Berlin, Deutschland',
-    coordinates: { lat: 52.5200, lon: 13.4050 },
-    members: 0,
-    focus: ['Bildung', 'Technologie'],
-    status: 'planung',
-    color: 'var(--btb-blau)',
-  },
-]
+export default async function ZellenPage({ params: { locale } }: P) {
+  setRequestLocale(locale)
+  const t = await getTranslations({ locale, namespace: 'zellen' })
 
-export default async function ZellenPage() {
+  const kpis = [
+    { value: t('overview.status_wert'), label: t('overview.status_label'), color: 'var(--btb-rot)' },
+    { value: t('overview.standort_wert'), label: t('overview.standort_label'), color: 'var(--btb-blau)' },
+    { value: t('overview.keim_wert'), label: t('overview.keim_label'), color: 'var(--btb-oliv)' },
+  ] as const
+
   return (
     <>
       <section style={{
@@ -46,15 +40,15 @@ export default async function ZellenPage() {
         padding: '5rem 1.5rem 4rem', textAlign: 'center',
       }}>
         <Image
-          src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=1920&q=80"
-          alt="Netzwerk von Lichtern – dezentrales System"
+          src={HERO_BILD}
+          alt={t('hero.bild_alt')}
           fill
           style={{ objectFit: 'cover' }}
           priority
         />
         <HeroImageLightbox
-          src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=1920&q=80"
-          alt="Netzwerk von Lichtern – dezentrales System"
+          src={HERO_BILD}
+          alt={t('hero.bild_alt')}
         />
         <div className="hero-text" style={{ maxWidth: 680, position: 'relative', zIndex: 2 }}>
           <SectionReveal>
@@ -64,10 +58,10 @@ export default async function ZellenPage() {
               color: 'var(--btb-creme)',
               marginBottom: '1rem',
             }}>
-              Zellen
+              {t('hero.titel')}
             </h1>
             <p style={{ color: 'var(--btb-creme)', opacity: 0.85, lineHeight: 1.8, fontSize: '1.05rem' }}>
-              Lokale Gemeinschaften, die ein gemeinsames System bilden. Dezentral organisiert, global verbunden.
+              {t('hero.untertitel')}
             </p>
           </SectionReveal>
         </div>
@@ -75,7 +69,6 @@ export default async function ZellenPage() {
 
       <section className="section" style={{ background: 'var(--btb-weiss)' }}>
         <div className="container-btb">
-          {/* Overview */}
           <SectionReveal>
             <div style={{
               display: 'grid',
@@ -83,147 +76,104 @@ export default async function ZellenPage() {
               gap: '1.5rem',
               marginBottom: '3rem',
             }}>
-              <div className="card-btb" style={{ textAlign: 'center' }}>
-                <div style={{
-                  fontSize: '2.5rem',
-                  fontFamily: 'var(--font-garamond)',
-                  fontWeight: 700,
-                  color: 'var(--btb-rot)',
-                  marginBottom: '0.5rem',
-                }}>
-                  {cells.length}
+              {kpis.map((kpi) => (
+                <div key={kpi.label} className="card-btb" style={{ textAlign: 'center' }}>
+                  <div style={{
+                    fontSize: 'clamp(1.15rem, 2.4vw, 1.55rem)',
+                    fontFamily: 'var(--font-garamond)',
+                    fontWeight: 700,
+                    color: kpi.color,
+                    marginBottom: '0.5rem',
+                    lineHeight: 1.25,
+                  }}>
+                    {kpi.value}
+                  </div>
+                  <p style={{ color: 'var(--btb-dunkel)', opacity: 0.7 }}>{kpi.label}</p>
                 </div>
-                <p style={{ color: 'var(--btb-dunkel)', opacity: 0.7 }}>Zellen aktiv oder in Gründung</p>
-              </div>
-
-              <div className="card-btb" style={{ textAlign: 'center' }}>
-                <div style={{
-                  fontSize: '2.5rem',
-                  fontFamily: 'var(--font-garamond)',
-                  fontWeight: 700,
-                  color: 'var(--btb-blau)',
-                  marginBottom: '0.5rem',
-                }}>
-                  {cells.reduce((sum, c) => sum + c.members, 0)}
-                </div>
-                <p style={{ color: 'var(--btb-dunkel)', opacity: 0.7 }}>Aktive Mitglieder</p>
-              </div>
-
-              <div className="card-btb" style={{ textAlign: 'center' }}>
-                <div style={{
-                  fontSize: '2.5rem',
-                  fontFamily: 'var(--font-garamond)',
-                  fontWeight: 700,
-                  color: 'var(--btb-oliv)',
-                  marginBottom: '0.5rem',
-                }}>
-                  {new Set(cells.flatMap(c => c.focus)).size}
-                </div>
-                <p style={{ color: 'var(--btb-dunkel)', opacity: 0.7 }}>Fachbereiche</p>
-              </div>
+              ))}
             </div>
           </SectionReveal>
 
-          {/* Cells Grid */}
           <div style={{
             display: 'grid',
             gridTemplateColumns: 'repeat(auto-fill, minmax(320px, 1fr))',
             gap: '1.5rem',
             marginBottom: '3rem',
           }}>
-            {cells.map((cell, idx) => (
-              <SectionReveal key={cell.id} delay={idx * 0.1}>
-                <div className="card-btb" style={{ height: '100%', display: 'flex', flexDirection: 'column' }}>
-                  {/* Header */}
-                  <div style={{
-                    display: 'flex',
-                    alignItems: 'flex-start',
-                    justifyContent: 'space-between',
-                    marginBottom: '1rem',
-                  }}>
-                    <div>
-                      <h3 style={{
-                        fontFamily: 'var(--font-garamond)',
-                        fontSize: '1.3rem',
-                        color: cell.color,
-                        marginBottom: '0.25rem',
-                      }}>
-                        {cell.name}
-                      </h3>
-                      <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', fontSize: '0.85rem', opacity: 0.7 }}>
-                        <MapPin size={14} />
-                        {cell.location}
-                      </div>
-                    </div>
-                    <div style={{
-                      display: 'inline-flex',
-                      alignItems: 'center',
-                      gap: '0.4rem',
-                      fontSize: '0.75rem',
-                      fontWeight: 700,
-                      textTransform: 'uppercase',
-                      padding: '0.3rem 0.6rem',
-                      borderRadius: 4,
-                      background: cell.status === 'aktiv' ? 'rgba(143,169,66,0.1)' : 'rgba(42,124,171,0.1)',
-                      color: cell.status === 'aktiv' ? 'var(--btb-oliv)' : 'var(--btb-blau)',
+            <SectionReveal>
+              <div className="card-btb" style={{ height: '100%', display: 'flex', flexDirection: 'column' }}>
+                <div style={{
+                  display: 'flex',
+                  alignItems: 'flex-start',
+                  justifyContent: 'space-between',
+                  marginBottom: '1rem',
+                  gap: '0.75rem',
+                }}>
+                  <div>
+                    <h3 style={{
+                      fontFamily: 'var(--font-garamond)',
+                      fontSize: '1.3rem',
+                      color: 'var(--btb-rot)',
+                      marginBottom: '0.25rem',
                     }}>
-                      {cell.status === 'aktiv'
-                        ? <><CircleCheck size={20} strokeWidth={2} aria-hidden="true" /> Aktiv</>
-                        : <><RefreshCw size={20} strokeWidth={2} aria-hidden="true" /> Planung</>}
+                      {t('freiburg.titel')}
+                    </h3>
+                    <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', fontSize: '0.85rem', opacity: 0.7 }}>
+                      <MapPin size={14} />
+                      {t('freiburg.ort')}
                     </div>
                   </div>
-
-                  {/* Stats */}
                   <div style={{
-                    display: 'flex',
-                    gap: '1rem',
-                    marginBottom: '1.5rem',
-                    paddingBottom: '1.5rem',
-                    borderBottom: '1px solid rgba(0,0,0,0.05)',
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    gap: '0.4rem',
+                    fontSize: '0.75rem',
+                    fontWeight: 700,
+                    textTransform: 'uppercase',
+                    padding: '0.3rem 0.6rem',
+                    borderRadius: 4,
+                    background: 'rgba(42,124,171,0.1)',
+                    color: 'var(--btb-blau)',
+                    flexShrink: 0,
                   }}>
-                    <div>
-                      <div style={{
-                        fontSize: '1.5rem',
-                        fontFamily: 'var(--font-garamond)',
-                        fontWeight: 700,
-                        color: cell.color,
-                      }}>
-                        {cell.members}
-                      </div>
-                      <p style={{ fontSize: '0.8rem', color: 'var(--btb-dunkel)', opacity: 0.6 }}>Mitglieder</p>
-                    </div>
-                  </div>
-
-                  {/* Focus Areas */}
-                  <div style={{ marginBottom: '1.5rem', flexGrow: 1 }}>
-                    <p style={{ fontSize: '0.85rem', fontWeight: 600, marginBottom: '0.5rem', color: 'var(--btb-dunkel)' }}>
-                      Schwerpunkte
-                    </p>
-                    <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem' }}>
-                      {cell.focus.map((f) => (
-                        <span
-                          key={f}
-                          style={{
-                            display: 'inline-block',
-                            background: `rgba(${cell.color === 'var(--btb-rot)' ? '182,24,24' : cell.color === 'var(--btb-blau)' ? '42,124,171' : '143,169,66'},0.08)`,
-                            color: cell.color,
-                            padding: '0.35rem 0.7rem',
-                            borderRadius: 6,
-                            fontSize: '0.8rem',
-                            fontWeight: 500,
-                          }}
-                        >
-                          {f}
-                        </span>
-                      ))}
-                    </div>
+                    <Clock size={20} strokeWidth={2} aria-hidden="true" />
+                    {t('freiburg.status')}
                   </div>
                 </div>
-              </SectionReveal>
-            ))}
 
-            {/* Create Cell CTA */}
-            <SectionReveal delay={cells.length * 0.1}>
+                <p style={{
+                  color: 'var(--btb-dunkel)',
+                  opacity: 0.85,
+                  lineHeight: 1.6,
+                  marginBottom: '1.5rem',
+                  paddingBottom: '1.5rem',
+                  borderBottom: '1px solid rgba(0,0,0,0.05)',
+                }}>
+                  {t('freiburg.text')}
+                </p>
+
+                <div style={{ marginBottom: '0.5rem', flexGrow: 1 }}>
+                  <p style={{ fontSize: '0.85rem', fontWeight: 600, marginBottom: '0.5rem', color: 'var(--btb-dunkel)' }}>
+                    {t('freiburg.fachbereiche_label')}
+                  </p>
+                  <span
+                    style={{
+                      display: 'inline-block',
+                      background: 'rgba(182,24,24,0.08)',
+                      color: 'var(--btb-rot)',
+                      padding: '0.35rem 0.7rem',
+                      borderRadius: 6,
+                      fontSize: '0.8rem',
+                      fontWeight: 500,
+                    }}
+                  >
+                    {t('freiburg.fachbereiche')}
+                  </span>
+                </div>
+              </div>
+            </SectionReveal>
+
+            <SectionReveal delay={0.1}>
               <div className="card-btb" style={{
                 height: '100%',
                 display: 'flex',
@@ -248,7 +198,7 @@ export default async function ZellenPage() {
                   color: 'var(--btb-rot)',
                   marginBottom: '0.5rem',
                 }}>
-                  Neue Zelle
+                  {t('zellenliste.neue_zelle_titel')}
                 </h3>
                 <p style={{
                   color: 'var(--btb-dunkel)',
@@ -257,20 +207,19 @@ export default async function ZellenPage() {
                   marginBottom: '1.5rem',
                   lineHeight: 1.5,
                 }}>
-                  Du möchtest eine BtMM-Zelle in deiner Nähe gründen?
+                  {t('zellenliste.neue_zelle_text')}
                 </p>
-                <Link href="/mitmachen" className="btn-primary" style={{
+                <Link href={href(locale, 'mitmachen')} className="btn-primary" style={{
                   display: 'inline-flex',
                   alignItems: 'center',
                   gap: '0.5rem',
                 }}>
-                  Kontakt aufnehmen
+                  {t('zellenliste.neue_zelle_button')}
                 </Link>
               </div>
             </SectionReveal>
           </div>
 
-          {/* Info Section */}
           <SectionReveal>
             <div style={{
               background: 'var(--btb-creme)',
@@ -284,7 +233,7 @@ export default async function ZellenPage() {
                 fontSize: '1.3rem',
                 marginBottom: '1rem',
               }}>
-                Wie funktionieren Zellen?
+                {t('info.titel')}
               </h3>
               <p style={{
                 color: 'var(--btb-dunkel)',
@@ -292,14 +241,14 @@ export default async function ZellenPage() {
                 lineHeight: 1.7,
                 marginBottom: '1rem',
               }}>
-                Jede Zelle ist eine lokale Gemeinschaft von BtMM-Mitgliedern, die zusammenarbeiten, Ressourcen teilen und Leistungen tauschen. Dezentral organisiert — aber mit gemeinsamen Werten und Systemen verbunden.
+                {t('info.text1')}
               </p>
               <p style={{
                 color: 'var(--btb-dunkel)',
                 opacity: 0.8,
                 lineHeight: 1.7,
               }}>
-                Zellen können verschiedene Schwerpunkte haben — Körperarbeit, Handwerk, Beratung, Bildung. Was zählt: Die Menschen arbeiten im Sinne einer gerechteren Wirtschaft zusammen.
+                {t('info.text2')}
               </p>
             </div>
           </SectionReveal>

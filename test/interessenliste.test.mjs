@@ -204,7 +204,7 @@ test('Texte: Unverbindlichkeit in jeder Sprache beim Lead, ohne Euro-Summen oeff
 
 test('Texte: Formularseiten nutzen den Namensraum interesse; i18n laedt ihn aus einer Datei', () => {
   assert.match(lies('i18n.ts'), /messages\/interesse\.json/)
-  assert.match(lies('i18n.ts'), /angebote, app, interesse \}/)
+  assert.match(lies('i18n.ts'), /angebote, app, interesse, zellen \}/)
   assert.deepEqual(Object.keys(msgs).sort(), [...LOCALES].sort())
 })
 

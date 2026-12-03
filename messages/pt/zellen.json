@@ -1,35 +1,37 @@
 {
   "meta": {
     "title": "Células – Back to Meaning Maximization",
-    "description": "Descubra as células BtMM ao redor do mundo. Comunidades locais, um sistema compartilhado."
+    "description": "A BtMM planeia comunidades locais e está em preparação para fundar a cooperativa. Primeiro local: Freiburg im Breisgau."
   },
   "hero": {
     "titel": "Células",
-    "untertitel": "Comunidades locais, um sistema compartilhado"
+    "untertitel": "Comunidades locais planeadas, em preparação para a fundação – um sistema comum, organizado de forma descentralizada.",
+    "bild_alt": "Rede de luzes – um sistema descentralizado"
   },
   "overview": {
-    "zellen_aktiv": "Células ativas ou em processo de fundação",
-    "mitglieder": "Membros ativos",
-    "fachbereiche": "Áreas de especialização"
+    "status_wert": "Em preparação para a fundação",
+    "status_label": "Estatuto da cooperativa",
+    "standort_wert": "Freiburg im Breisgau",
+    "standort_label": "Primeiro local em constituição",
+    "keim_wert": "A partir de 3 pessoas",
+    "keim_label": "um novo germe pode nascer em qualquer lugar"
   },
-  "stats": {
-    "titel": "Células BtMM em números"
+  "freiburg": {
+    "titel": "Freiburg im Breisgau (local de fundação)",
+    "ort": "Freiburg im Breisgau, Alemanha",
+    "status": "Em preparação",
+    "text": "Procuramos cerca de 13 membros fundadores. A cooperativa será fundada o mais depressa possível, assim que houver pelo menos três membros (§ 4 GenG).",
+    "fachbereiche_label": "Áreas",
+    "fachbereiche": "Aberta a todas as áreas"
   },
   "zellenliste": {
-    "neue_zelle_titel": "Nova célula",
-    "neue_zelle_text": "Quer fundar uma célula BtMM na sua área?",
-    "neue_zelle_button": "Entre em contato"
+    "neue_zelle_titel": "Uma nova célula no teu lugar",
+    "neue_zelle_text": "Não vives em Freiburg? Contacta-nos. Assim que três pessoas se juntarem num mesmo lugar, pode nascer ali um germe próprio e, mais tarde, uma célula da mesma cooperativa.",
+    "neue_zelle_button": "Participar"
   },
   "info": {
-    "titel": "Como as células funcionam?",
-    "text1": "Cada célula é uma comunidade local de membros BtMM que trabalham juntos, compartilham recursos e trocam serviços. Organizadas de forma descentralizada — mas conectadas através de valores e sistemas compartilhados.",
-    "text2": "As células podem ter diferentes focos — trabalho somático, artesanato, consultoria, educação. O que importa: pessoas trabalhando juntas por uma economia mais justa."
-  },
-  "details": {
-    "mitglieder": "Membros",
-    "schwerpunkte": "Áreas de foco",
-    "status_aktiv": "Ativo",
-    "status_planung": "Planejamento",
-    "details_button": "Detalhes"
+    "titel": "Como funcionam as células?",
+    "text1": "Uma célula deve ser uma comunidade local de membros da BtMM que trabalham em conjunto, partilham recursos e trocam serviços. Organizada de forma descentralizada — mas ligada por valores e sistemas comuns.",
+    "text2": "As células estão abertas a todas as profissões e áreas. O que conta: as pessoas trabalham em conjunto por uma economia mais justa."
   }
 }
