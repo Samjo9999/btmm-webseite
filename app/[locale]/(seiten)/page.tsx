@@ -20,7 +20,8 @@ import { SEITENBILDER } from '@/lib/seitenbilder'
 export const dynamic = 'force-dynamic'
 
 export async function generateMetadata({ params }: { params: { locale: string } }): Promise<Metadata> {
-  return seitenMeta('start', params.locale)
+  const t = await getTranslations({ locale: params.locale, namespace: 'home' })
+  return seitenMeta('start', params.locale, { titel: t('meta.titel'), beschreibung: t('meta.beschreibung') })
 }
 
 export default async function HomePage({ params: { locale } }: { params: { locale: string } }) {
@@ -97,7 +98,7 @@ export default async function HomePage({ params: { locale } }: { params: { local
             lineHeight: 1.25,
             textShadow: '0 2px 12px rgba(0,0,0,0.7)',
           }}>
-            Teilen, was allein teuer ist.
+            {t('hero.slogan')}
           </p>
 
           <p style={{

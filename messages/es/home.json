@@ -1,5 +1,10 @@
 {
+  "meta": {
+    "titel": "Una economía en la que el sentido cuenta más que el beneficio. Arranque en Freiburg, meta en el mundo entero.",
+    "beschreibung": "BtMM – Back to Meaning Maximization. Una economía en la que el sentido cuenta más que el beneficio. Arranque en Freiburg, meta en el mundo entero. Empezar a partir de 3 personas, sin inversión."
+  },
   "hero": {
+    "slogan": "Una economía en la que el sentido cuenta más que el beneficio. Arranque en Freiburg, meta en el mundo entero.",
     "tagline": "Economía que sostiene.",
     "untertitel": "Back to Meaning Maximization une la fortaleza económica con la dignidad humana, para un mundo en el que trabajo y vida estén en equilibrio.",
     "cta_konzept": "Conocer el concepto",

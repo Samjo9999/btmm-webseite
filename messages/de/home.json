@@ -1,5 +1,10 @@
 {
+  "meta": {
+    "titel": "Eine Wirtschaft, in der Sinn mehr zählt als Gewinn. Start in Freiburg, Ziel weltweit.",
+    "beschreibung": "BtMM – Back to Meaning Maximization. Eine Wirtschaft, in der Sinn mehr zählt als Gewinn. Start in Freiburg, Ziel weltweit. Klein anfangen ab 3 Leuten, kein Investment."
+  },
   "hero": {
+    "slogan": "Eine Wirtschaft, in der Sinn mehr zählt als Gewinn. Start in Freiburg, Ziel weltweit.",
     "tagline": "Wirtschaft, die trägt.",
     "untertitel": "Back to Meaning Maximization verbindet wirtschaftliche Stärke mit menschlicher Würde – für eine Welt, in der Arbeit und Leben im Gleichgewicht stehen.",
     "cta_konzept": "Konzept kennenlernen",

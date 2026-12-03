@@ -6,7 +6,7 @@ export const FAQ: FaqEintrag[] = [
   {
     frage: 'Was ist BtMM?',
     antwort:
-      'BtMM heißt „Back to Meaning Maximization“. Wir sind Menschen, die teilen, was allein teuer ist: Einkauf, Auto, Raum und Werkzeug. Später wollen wir gemeinsame Betriebe und Häuser, die nie verkauft werden. Wir fangen klein an, mit drei Leuten in Freiburg.',
+      'BtMM heißt „Back to Meaning Maximization“. Eine Wirtschaft, in der Sinn mehr zählt als Gewinn. Start in Freiburg, Ziel weltweit. Wir teilen Einkauf, Auto, Raum und Werkzeug. Später wollen wir gemeinsame Betriebe und Häuser, die nie verkauft werden. Wir fangen klein an, mit drei Leuten in Freiburg.',
   },
   {
     frage: 'Muss ich Geld investieren?',
