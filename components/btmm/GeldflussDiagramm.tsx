@@ -67,7 +67,8 @@ function Knoten({ schritt, titel, children, className = '', style }: { schritt?:
 /** Ergänzung zum bestehenden Inhalt. Keine echten Einnahmen oder Auszahlungszusagen. */
 export function GeldflussDiagramm() {
   return <section className="btmm-geldfluss btmm-abschnitt" id="geldfluss" aria-labelledby="geldfluss-titel">
-    <style>{css}</style>
+    {/* Roh einsetzen: als Textkind würde React ">" zu "&gt;" maskieren, dann scheitert die Hydration. */}
+    <style dangerouslySetInnerHTML={{ __html: css }} />
     <h2 id="geldfluss-titel">Wo jeder Euro hingehen soll</h2>
     <p className="gf-intro">Erst die Kosten abziehen. Dann Rücklagen bilden und die Arbeit bezahlen. Nur der Rest wird aufgeteilt. So ist der Geldfluss im aktuellen BtMM-Entwurf gedacht.</p>
     <span className="gf-legende">Planungsstand · November 2026 · kein laufendes Finanzsystem</span>
