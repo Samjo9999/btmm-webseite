@@ -1,35 +1,37 @@
 {
   "meta": {
     "title": "Zellen – Back to Meaning Maximization",
-    "description": "Entdecke die BtMM-Zellen rund um die Welt. Lokale Gemeinschaften, ein gemeinsames System."
+    "description": "BtMM plant lokale Gemeinschaften in Gründungsvorbereitung. Erster Standort: Freiburg im Breisgau."
   },
   "hero": {
     "titel": "Zellen",
-    "untertitel": "Lokale Gemeinschaften, ein gemeinsames System"
+    "untertitel": "Geplante lokale Gemeinschaften in Gründungsvorbereitung – ein gemeinsames System, dezentral organisiert.",
+    "bild_alt": "Netzwerk von Lichtern – dezentrales System"
   },
   "overview": {
-    "zellen_aktiv": "Zellen aktiv oder in Gründung",
-    "mitglieder": "Aktive Mitglieder",
-    "fachbereiche": "Fachbereiche"
+    "status_wert": "In Gründungsvorbereitung",
+    "status_label": "Status der Genossenschaft",
+    "standort_wert": "Freiburg im Breisgau",
+    "standort_label": "Erster Standort im Aufbau",
+    "keim_wert": "Ab 3 Menschen",
+    "keim_label": "kann an jedem Ort ein neuer Keim entstehen"
   },
-  "stats": {
-    "titel": "BtMM-Zellen in Zahlen"
+  "freiburg": {
+    "titel": "Freiburg im Breisgau (Gründungsstandort)",
+    "ort": "Freiburg im Breisgau, Deutschland",
+    "status": "In Vorbereitung",
+    "text": "Wir suchen rund 13 Gründungsmitglieder. Gegründet wird so bald wie möglich, sobald mindestens drei Mitglieder da sind (§ 4 GenG).",
+    "fachbereiche_label": "Fachbereiche",
+    "fachbereiche": "Offen für alle Fachbereiche"
   },
   "zellenliste": {
-    "neue_zelle_titel": "Neue Zelle",
-    "neue_zelle_text": "Du möchtest eine BtMM-Zelle in deiner Nähe gründen?",
-    "neue_zelle_button": "Kontakt aufnehmen"
+    "neue_zelle_titel": "Neue Zelle an deinem Ort",
+    "neue_zelle_text": "Du wohnst nicht in Freiburg? Melde dich. Sobald an einem Ort drei Menschen zusammenkommen, kann dort ein eigener Keim und später eine eigene Zelle derselben Genossenschaft entstehen.",
+    "neue_zelle_button": "Mitmachen"
   },
   "info": {
     "titel": "Wie funktionieren Zellen?",
-    "text1": "Jede Zelle ist eine lokale Gemeinschaft von BtMM-Mitgliedern, die zusammenarbeiten, Ressourcen teilen und Leistungen tauschen. Dezentral organisiert — aber mit gemeinsamen Werten und Systemen verbunden.",
-    "text2": "Zellen können verschiedene Schwerpunkte haben — Körperarbeit, Handwerk, Beratung, Bildung. Was zählt: Die Menschen arbeiten im Sinne einer gerechteren Wirtschaft zusammen."
-  },
-  "details": {
-    "mitglieder": "Mitglieder",
-    "schwerpunkte": "Schwerpunkte",
-    "status_aktiv": "Aktiv",
-    "status_planung": "Planung",
-    "details_button": "Details"
+    "text1": "Eine Zelle soll eine lokale Gemeinschaft von BtMM-Mitgliedern sein, die zusammenarbeiten, Ressourcen teilen und Leistungen tauschen. Dezentral organisiert — aber mit gemeinsamen Werten und Systemen verbunden.",
+    "text2": "Zellen sind offen für alle Berufe und Fachbereiche. Was zählt: Die Menschen arbeiten im Sinne einer gerechteren Wirtschaft zusammen."
   }
 }

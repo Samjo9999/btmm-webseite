@@ -1,35 +1,37 @@
 {
   "meta": {
     "title": "Cells – Back to Meaning Maximization",
-    "description": "Discover BtMM cells around the world. Local communities, one shared system."
+    "description": "BtMM is planning local communities and is in founding preparation. First location: Freiburg im Breisgau."
   },
   "hero": {
     "titel": "Cells",
-    "untertitel": "Local communities, one shared system"
+    "untertitel": "Planned local communities in founding preparation – one shared system, organized decentrally.",
+    "bild_alt": "Network of lights – a decentralised system"
   },
   "overview": {
-    "zellen_aktiv": "Cells active or being founded",
-    "mitglieder": "Active members",
-    "fachbereiche": "Areas of expertise"
+    "status_wert": "In founding preparation",
+    "status_label": "Status of the cooperative",
+    "standort_wert": "Freiburg im Breisgau",
+    "standort_label": "First location being built",
+    "keim_wert": "From 3 people",
+    "keim_label": "a new seed can start in any place"
   },
-  "stats": {
-    "titel": "BtMM cells in numbers"
+  "freiburg": {
+    "titel": "Freiburg im Breisgau (founding location)",
+    "ort": "Freiburg im Breisgau, Germany",
+    "status": "In preparation",
+    "text": "We are looking for around 13 founding members. The cooperative will be founded as soon as possible once at least three members are in place (§ 4 GenG).",
+    "fachbereiche_label": "Areas of work",
+    "fachbereiche": "Open to all areas of work"
   },
   "zellenliste": {
-    "neue_zelle_titel": "New cell",
-    "neue_zelle_text": "Want to found a BtMM cell in your area?",
-    "neue_zelle_button": "Get in touch"
+    "neue_zelle_titel": "A new cell in your area",
+    "neue_zelle_text": "Don't live in Freiburg? Get in touch. As soon as three people come together in one place, a seed of their own and later a cell of the same cooperative can emerge there.",
+    "neue_zelle_button": "Get involved"
   },
   "info": {
     "titel": "How do cells work?",
-    "text1": "Each cell is a local community of BtMM members who work together, share resources, and exchange services. Decentrally organized — but connected through shared values and systems.",
-    "text2": "Cells can have different focuses — somatic work, crafts, consulting, education. What matters: people working together for a more just economy."
-  },
-  "details": {
-    "mitglieder": "Members",
-    "schwerpunkte": "Focus areas",
-    "status_aktiv": "Active",
-    "status_planung": "Planning",
-    "details_button": "Details"
+    "text1": "A cell is meant to be a local community of BtMM members who work together, share resources and exchange services. Organized decentrally — but connected through shared values and systems.",
+    "text2": "Cells are open to all professions and areas of work. What matters: people working together for a fairer economy."
   }
 }

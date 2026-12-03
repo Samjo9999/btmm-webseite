@@ -1,35 +1,37 @@
 {
   "meta": {
     "title": "セル – Back to Meaning Maximization",
-    "description": "世界中のBtMMセルを発見してください。地域コミュニティ、1つの共有システム。"
+    "description": "BtMMは地域の共同体を計画し、協同組合の設立準備を進めています。最初の拠点は Freiburg im Breisgau です。"
   },
   "hero": {
     "titel": "セル",
-    "untertitel": "地域コミュニティ、1つの共有システム"
+    "untertitel": "設立準備中の、計画された地域共同体。共通の仕組みを持ち、分散的に組織します。",
+    "bild_alt": "光のネットワーク – 分散型の仕組み"
   },
   "overview": {
-    "zellen_aktiv": "活動中または設立中のセル",
-    "mitglieder": "活動中のメンバー",
-    "fachbereiche": "専門分野"
+    "status_wert": "設立準備中",
+    "status_label": "協同組合の状況",
+    "standort_wert": "Freiburg im Breisgau",
+    "standort_label": "最初の拠点（準備中）",
+    "keim_wert": "3人から",
+    "keim_label": "どこでも新しい芽を始められる"
   },
-  "stats": {
-    "titel": "BtMMセルの数字"
+  "freiburg": {
+    "titel": "Freiburg im Breisgau（設立拠点）",
+    "ort": "Freiburg im Breisgau、ドイツ",
+    "status": "準備中",
+    "text": "およそ13人の設立会員を探しています。会員が少なくとも3人そろい次第、できるだけ早く設立します（§ 4 GenG）。",
+    "fachbereiche_label": "分野",
+    "fachbereiche": "すべての分野に開かれています"
   },
   "zellenliste": {
-    "neue_zelle_titel": "新しいセル",
-    "neue_zelle_text": "あなたの地域でBtMMセルを設立したいですか？",
-    "neue_zelle_button": "お問い合わせ"
+    "neue_zelle_titel": "あなたの街に新しいセルを",
+    "neue_zelle_text": "Freiburg以外にお住まいですか。連絡してください。同じ場所に3人が集まれば、そこに独自の芽が生まれ、やがて同じ協同組合のセルにつながります。",
+    "neue_zelle_button": "参加する"
   },
   "info": {
-    "titel": "セルはどのように機能しますか？",
-    "text1": "各セルはBtMMメンバーの地域コミュニティで、一緒に働き、リソースを共有し、サービスを交換しています。分散化された組織——しかし共有価値と共有システムによって接続されています。",
-    "text2": "セルは異なるフォーカスを持つことができます——身体的な作業、工芸、コンサルティング、教育。重要なのは：人々がより公正な経済のために一緒に働くことです。"
-  },
-  "details": {
-    "mitglieder": "メンバー",
-    "schwerpunkte": "焦点領域",
-    "status_aktiv": "活動中",
-    "status_planung": "計画中",
-    "details_button": "詳細"
+    "titel": "セルはどのように働くのか",
+    "text1": "セルは、ともに働き、資源を分かち合い、サービスを交換するBtMM会員の地域共同体として構想されています。分散的に組織されますが、共通の価値観と仕組みでつながります。",
+    "text2": "セルはすべての職業と分野に開かれています。大切なのは、より公正な経済のために人々が協力することです。"
   }
 }
