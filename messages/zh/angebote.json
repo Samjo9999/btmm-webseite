@@ -11,5 +11,17 @@
     "titel": "更多服务",
     "text": "更多服务正在筹备中。保持关注，加入我们的运动。",
     "cta": "参与"
+  },
+  "shop": {
+    "titel": "BtMM商店",
+    "status": "筹备中",
+    "beschreibung": "BtMM商店目前正在筹备，尚未面向公众销售。",
+    "sortimentToggle": "查看计划中的商品",
+    "startTitel": "起步阶段：有机T恤（按需印刷）",
+    "startText": "Stanley/Stella有机棉T恤，面向成人和儿童，印有BtMM图案（包括自然与动物、精神与象征图案、“We Are All One Family”以及燃烧的莲花），也有无图案的纯色有机棉衫。",
+    "ausbauTitel": "规划扩展：日常环保用品",
+    "ausbauText": "以直运方式提供的可持续日常用品，例如大包装的Sonett等洗涤和清洁剂、天然化妆品和除臭剂、天然牙刷，以及环保胶带和笔。",
+    "cta": "参与",
+    "ctaHinweis": "想了解商店开业消息？可通过“参与”保持关注。"
   }
 }

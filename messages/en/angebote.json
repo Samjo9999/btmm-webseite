@@ -11,5 +11,17 @@
     "titel": "More Offerings",
     "text": "More offerings are being planned. Stay informed and become part of the movement.",
     "cta": "Join us"
+  },
+  "shop": {
+    "titel": "BtMM Shop",
+    "status": "Being set up",
+    "beschreibung": "The BtMM Shop is currently being set up. There is no public selling yet.",
+    "sortimentToggle": "View planned range",
+    "startTitel": "At launch: organic T-shirts (print-on-demand)",
+    "startText": "Organic cotton T-shirts by Stanley/Stella for adults and children, with BtMM motifs – including nature and animals, spiritual and symbolic motifs, “We Are All One Family” and the burning lotus – as well as plain organic shirts without a motif.",
+    "ausbauTitel": "Planned expansion: everyday eco range",
+    "ausbauText": "Sustainable everyday products shipped directly, for example washing and cleaning products such as Sonett in large packs, natural cosmetics and deodorants, natural toothbrushes, and eco adhesive tape and pens.",
+    "cta": "Join us",
+    "ctaHinweis": "Interested in the shop launch? Stay up to date via Join us."
   }
 }
