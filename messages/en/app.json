@@ -1,22 +1,123 @@
 {
   "meta": {
     "titel": "The BtMM App – workspace and community space",
-    "beschreibung": "The BtMM App is the digital workspace and community space of the planned BtMM cooperative. Appointments, messages, hours and votes. Sign in at app.b-t-m-m.com; new accounts currently need an invite code."
+    "beschreibung": "The BtMM App is the digital workspace and community space of the planned BtMM cooperative. Community, knowledge, 15 tools and operations, in 11 languages. Sign in at app.b-t-m-m.com; new accounts currently need an invite code."
   },
   "h1": "The BtMM App",
   "unterzeile": "The digital workspace and community space of the planned Back to Meaning Maximization cooperative.",
   "einleitung": "This is where you plan shared work, stay in touch with others, and keep appointments, hours and tasks in view. The app belongs to the planned Back to Meaning Maximization cooperative – it is where the concept becomes everyday practice.",
   "bildAlt": "Craftwork on a wooden board",
-  "funktionenTitel": "What you can do in the app",
-  "funktionen": {
-    "termine": { "titel": "Appointments", "text": "You plan meetings and appointments and see them in a shared calendar." },
-    "nachrichten": { "titel": "Messages", "text": "You write with others in the community without leaving the app." },
-    "zeiterfassung": { "titel": "Time tracking", "text": "You record working hours, in one place and easy to follow." },
-    "kundenRechnungen": { "titel": "Customers and invoices", "text": "You keep customer records and write invoices directly in the app." },
-    "aufgaben": { "titel": "Tasks", "text": "You create tasks and keep track of the work." },
-    "zellenAbstimmungen": { "titel": "Cells and votes", "text": "You find your local group and vote on shared matters." }
+  "bereiche": {
+    "gemeinschaft": {
+      "titel": "Community, getting started and cells",
+      "einleitung": "After you sign in, you land on the central home page, the Universe. There you see your standing, your cell, appointments and the way into the different areas. The search at the top finds pages and functions.",
+      "punkte": {
+        "universum": {
+          "titel": "Home page with search",
+          "text": "On the central home page you see your standing, your cell, appointments and the way into the areas. The search at the top finds pages and functions."
+        },
+        "einfuehrung": {
+          "titel": "Introduction at first sign-in",
+          "text": "On your first visit, a short, skippable introduction walks you through the most important areas. You can view it again later in your profile settings."
+        },
+        "willkommen": {
+          "titel": "Welcome path",
+          "text": "You arrive at your own pace: you can register non-binding interest and optionally choose a mentor. The welcome path does not create a right to be admitted."
+        },
+        "uebersicht": {
+          "titel": "Members and cells",
+          "text": "You see who is involved, open profiles, and find local groups and businesses."
+        }
+      }
+    },
+    "wissen": {
+      "titel": "Knowledge, exchange and decisions",
+      "einleitung": "You keep knowledge in one place, talk with each other, and find a shared path from a question to a result.",
+      "hinweis": "Before the cooperative is registered, the decision path and the resolution book are a non-binding picture of opinion and a working agreement without legal effect. They do not replace a signed record.",
+      "punkte": {
+        "wiki": {
+          "titel": "Wiki with knowledge care",
+          "text": "The community keeps knowledge in articles, with templates, responsibility, a review rhythm and a history."
+        },
+        "forum": {
+          "titel": "Shared forum",
+          "text": "You open topics and discuss them with others in the community."
+        },
+        "nachrichten": {
+          "titel": "Messages",
+          "text": "You write with individuals or in groups, attach files, and can start a video call in direct messages."
+        },
+        "anliegen": {
+          "titel": "Concerns inbox",
+          "text": "You note an observation or idea in a few sentences. It stays private by default. You can share it later, deliberately."
+        },
+        "entscheidungen": {
+          "titel": "From question to decision",
+          "text": "On the decision path, a question becomes a shared result. What was recorded is kept in the resolution book together with the follow-up. Before the cooperative is registered, this is a non-binding picture of opinion and a working agreement without legal effect."
+        }
+      }
+    },
+    "werkzeuge": {
+      "titel": "Projects, tools and toolkit",
+      "einleitung": "You switch tools on or off as needed. There are 15 tool modules – from shared work to optional trade modules.",
+      "punkte": {
+        "aufgaben": {
+          "titel": "Tasks and projects",
+          "text": "You create tasks, assign them and keep track of progress. Larger undertakings appear in their own list, with the team and the current status."
+        },
+        "alltag": {
+          "titel": "Shopping, expenses, notes and rotas",
+          "text": "You keep a shared shopping list, split expenses, record notes and checklists, and distribute rotas in a way everyone can follow."
+        },
+        "branchen": {
+          "titel": "Trade modules",
+          "text": "When you need them, you can switch on specialised tools, for example for timber construction or the kitchen."
+        }
+      }
+    },
+    "betrieb": {
+      "titel": "Operations, customers and appointments",
+      "einleitung": "For day-to-day work in a business, time tracking, appointments, customers and the related records are in one place.",
+      "punkte": {
+        "zeitTermine": {
+          "titel": "Time tracking and appointments",
+          "text": "You record working hours and plan appointments in a shared calendar. Customers can request an appointment on a public booking page without signing in to the app themselves."
+        },
+        "kunden": {
+          "titel": "Customers, quotes and invoices",
+          "text": "You keep customer records, manage quotes and create invoices directly in the app."
+        },
+        "buchhaltungLager": {
+          "titel": "Accounts and stock",
+          "text": "You keep income, expenses and stock in a way that is easy to follow."
+        },
+        "doku": {
+          "titel": "Documentation and bodywork",
+          "text": "Businesses that offer these services can keep documentation entries and, where it is part of their offer, bodywork sessions and treatment plans."
+        },
+        "partner": {
+          "titel": "Partners, joint orders and documents",
+          "text": "You keep partners, organise joint orders, and store shared files and templates."
+        }
+      }
+    },
+    "alltag": {
+      "titel": "Everyday use, languages, mobile and security",
+      "einleitung": "The interface is available in 11 languages: Deutsch, English, Français, Español, 中文, العربية, हिन्दी, Русский, Português, Türkçe and 日本語.",
+      "punkte": {
+        "sprachen": {
+          "titel": "Languages, design and accessibility",
+          "text": "You set the language, light or dark design, and accessibility aids – for example contrast, text size and reduced motion."
+        },
+        "nutzung": {
+          "titel": "Browser, web app and Android",
+          "text": "You use the app in the browser, install it as a web app on your home screen, or open it in the Android launcher. You can sign in with email or Google. In the launcher you can optionally turn on the local device unlock or biometrics; the check stays on the device."
+        }
+      }
+    }
   },
-  "zugangTitel": "How to get into the app",
+  "zugangTitel": "Access and framework",
+  "rahmen": "BtMM is a planned cooperative in the making and has not yet been founded. The aim is around 13 founding members; that is a guide, not a requirement. It will be founded as soon as possible once at least three members are there.",
   "zugang": "Existing accounts sign in at app.b-t-m-m.com as usual. A new account currently needs an invite code.",
   "interesse": "If you would like to use the app, write to us at <mail>office.btmm@gmail.com</mail> or register your interest on <mitmachen>Join us</mitmachen>. We will tell you what comes next.",
   "knopfApp": "Open the app",
