@@ -23,5 +23,11 @@
     "ausbauText": "Productos cotidianos sostenibles con envío directo, por ejemplo detergentes y productos de limpieza como Sonett en envases grandes, cosmética natural y desodorantes, cepillos de dientes naturales, así como cinta adhesiva y bolígrafos ecológicos.",
     "cta": "Participar",
     "ctaHinweis": "¿Te interesa el lanzamiento de la tienda? Mantente informado a través de Participar."
+  },
+  "zehnfinger": {
+    "titel": "Entrenador de mecanografía de 10 dedos",
+    "status": "En línea",
+    "beschreibung": "Entrenador gratuito de mecanografía de 10 dedos, directamente en el navegador. Para teclado QWERTZ, con guía de dedos en color para las teclas y la letra que hay que escribir en ese momento. Sin registro; la práctica se queda en el navegador.",
+    "cta": "Abrir en el navegador"
   }
 }

@@ -23,5 +23,11 @@
     "ausbauText": "Sustainable everyday products shipped directly, for example washing and cleaning products such as Sonett in large packs, natural cosmetics and deodorants, natural toothbrushes, and eco adhesive tape and pens.",
     "cta": "Join us",
     "ctaHinweis": "Interested in the shop launch? Stay up to date via Join us."
+  },
+  "zehnfinger": {
+    "titel": "10-Finger Typing Trainer",
+    "status": "Online",
+    "beschreibung": "A free 10-finger typing trainer that runs directly in the browser. For the QWERTZ keyboard, with coloured finger guidance for the keys and the character currently to be typed. No sign-up; practice stays local in your browser.",
+    "cta": "Open in the browser"
   }
 }
