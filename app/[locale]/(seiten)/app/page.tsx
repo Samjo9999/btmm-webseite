@@ -82,6 +82,15 @@ const BEREICHE: {
   },
 ]
 
+function AppOeffnenKnopf({ beschriftung }: { beschriftung: string }) {
+  return (
+    <a href={APP_URL} target="_blank" rel="noopener noreferrer" className="btmm-knopf"
+      style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem' }}>
+      {beschriftung} <ExternalLink size={16} color="currentColor" aria-hidden="true" />
+    </a>
+  )
+}
+
 export async function generateMetadata({ params: { locale } }: P): Promise<Metadata> {
   const t = await getTranslations({ locale, namespace: 'app' })
   return seitenMeta('app', locale, { titel: t('meta.titel'), beschreibung: t('meta.beschreibung') })
@@ -99,6 +108,9 @@ export default async function Seite({ params: { locale } }: P) {
       <div className="btmm-inhalt">
         <Abschnitt>
           <p>{t('einleitung')}</p>
+          <p style={{ marginTop: '1.5rem' }}>
+            <AppOeffnenKnopf beschriftung={t('knopfApp')} />
+          </p>
         </Abschnitt>
         {BEREICHE.map(({ schluessel, punkte }) => (
           <Abschnitt key={schluessel} titel={t(`bereiche.${schluessel}.titel`)}>
@@ -125,10 +137,7 @@ export default async function Seite({ params: { locale } }: P) {
             })}
           </p>
           <p style={{ marginTop: '1.5rem', display: 'flex', flexWrap: 'wrap', gap: '0.75rem' }}>
-            <a href={APP_URL} target="_blank" rel="noopener noreferrer" className="btmm-knopf"
-              style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem' }}>
-              {t('knopfApp')} <ExternalLink size={16} color="currentColor" aria-hidden="true" />
-            </a>
+            <AppOeffnenKnopf beschriftung={t('knopfApp')} />
             <Knopf link={href(locale, 'mitmachen')}>{t('knopfInteresse')}</Knopf>
           </p>
         </Abschnitt>

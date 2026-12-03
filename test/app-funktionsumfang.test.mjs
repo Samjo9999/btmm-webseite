@@ -94,3 +94,19 @@ test('alle messages/*/app.json haben dieselbe Schlüsselstruktur wie de', () => 
   }
   assert.deepEqual(abweichungen, [])
 })
+
+test('der App-öffnen-Link steht im Eingangsbereich vor den Funktionsbereichen', () => {
+  const s = fs.readFileSync(page, 'utf8')
+  const start = s.indexOf('export default async function Seite')
+  assert.ok(start !== -1, 'Seitenkomponente nicht gefunden')
+  const jsx = s.slice(start)
+  const einleitung = jsx.indexOf("t('einleitung')")
+  const bereiche = jsx.indexOf('{BEREICHE.map')
+  assert.ok(einleitung !== -1 && bereiche !== -1 && einleitung < bereiche, 'Einleitung steht vor den Funktionsbereichen')
+  const hero = jsx.slice(einleitung, bereiche)
+  assert.match(hero, /t\('knopfApp'\)/)
+  assert.match(hero, /href=\{APP_URL\}|AppOeffnenKnopf/)
+  assert.match(s, /https:\/\/app\.b-t-m-m\.com/)
+  assert.match(s, /target="_blank"/)
+  assert.match(s, /rel="noopener noreferrer"/)
+})
