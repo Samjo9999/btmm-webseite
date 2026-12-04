@@ -40,7 +40,7 @@ export default function UeberSamjoSeite({ params: { locale } }: P) {
           <p>Das ist wahrscheinlich die spannendste Frage, die du dir gerade stellst.</p>
           <p>Ich lebe mit einem seltenen Gendefekt, einer Stoffwechselerkrankung namens Morbus Tay-Sachs. Diese Erkrankung bringt bei mir psychotische Phasen und eine bipolare Störung mit sich.</p>
           <p>In so einer psychotischen Phase war mein Geist sehr weit. Ich habe viele Verbindungen gezogen und ein Buch gelesen, das mich inspiriert hat, Back to Meaning Maximization anzustreben. Damals hieß es für mich noch „Living Utopia“, weil es keine Utopie ist, sondern ein lebendes Konzept und ein lebender Organismus.</p>
-          <p>Der zweite Gedanke hinter BtMM: das Lebensgefühl, das Zusammenleben und das Arbeitsgefühl der Happy Farm in die Welt zu tragen. Denn ich denke, so, wie wir dort funktionieren, sollten alle funktionieren dürfen. Die Idee hinter BtMM ist, wie ihr wisst, ein alternatives Wirtschaftssystem.</p>
+          <p>Der zweite Gedanke hinter BtMM: das Lebensgefühl, das Zusammenleben und das Arbeitsgefühl der Happy Farm in die Welt zu tragen. Denn ich denke: So, wie wir dort leben, sollten alle leben dürfen. Leben statt funktionieren. Die Idee hinter BtMM ist, wie ihr wisst, ein alternatives Wirtschaftssystem.</p>
         </Abschnitt>
         <Abschnitt titel="Die Happy Farm">
           <p>Ich bin auf einer kleinen Farm im Vorgebirge des Schwarzwalds aufgewachsen, an der Grenze zur Rheinebene. Sie heißt Happy Farm, falls ihr euch die Webseite anschauen wollt: <a href="https://happyfarm.eu" target="_blank" rel="noopener">happyfarm.eu</a>. Dort habe ich vieles gelernt, zum Beispiel:</p>

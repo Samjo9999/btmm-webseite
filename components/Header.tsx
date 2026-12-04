@@ -28,6 +28,7 @@ export function Header({ locale }: { locale: Locale }) {
     { href: '/zellen', label: t('nav.zellen') },
     { href: '/presse', label: t('nav.presse') },
     { href: '/faq', label: t('nav.faq') },
+    { href: '/ueber-samjo', label: t('nav.ueberSamjo') },
   ]
 
   const getLocalizedHref = (targetLocale: string) => {
@@ -83,9 +84,10 @@ export function Header({ locale }: { locale: Locale }) {
               key={item.href}
               href={item.href}
               style={{
-                padding: '0.4rem 0.75rem',
+                padding: '0.4rem 0.6rem',
                 borderRadius: 6,
                 fontSize: '0.9rem',
+                whiteSpace: 'nowrap',
                 fontWeight: 500,
                 color: 'var(--btb-dunkel)',
                 textDecoration: 'none',
