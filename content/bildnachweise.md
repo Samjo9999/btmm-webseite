@@ -1,6 +1,6 @@
 # Bildnachweise
 
-Stand 03.12.2026. Die Fotos stehen unter der Unsplash-Lizenz (https://unsplash.com/license): kostenlos nutzbar, auch gewerblich, ohne Namensnennungspflicht. Wir nennen die Fotografinnen und Fotografen trotzdem. Es handelt sich um echte Fotos. Die Grafik der Eingangstür wurde mit KI erstellt. Video und Musik der Hymne wurden ebenfalls mit KI erstellt.
+Stand 04.12.2026. Ein Teil der Fotos steht unter der Unsplash-Lizenz (https://unsplash.com/license): kostenlos nutzbar, auch gewerblich, ohne Namensnennungspflicht. Wir nennen die Fotografinnen und Fotografen trotzdem. Diese Einträge sind echte Fotos (unter anderem Social-Bilder und das Kosten-Bild). Die Grafik der Eingangstür, die Fotos im Kennenlern-Weg und die Inhaltsbilder der Körperarbeit-Seiten sind KI-Bilder. Video und Musik der Hymne wurden ebenfalls mit KI erstellt.
 
 Diese Datei wird aus `data/bildnachweise.json` erzeugt (`node scripts/bildnachweise-md.mjs`). Nicht von Hand ändern.
 
@@ -8,45 +8,49 @@ Diese Datei wird aus `data/bildnachweise.json` erzeugt (`node scripts/bildnachwe
 
 | Datei | Fotograf | Quelle-URL | Lizenz | Abrufdatum |
 | --- | --- | --- | --- | --- |
-| `public/tuer/bilder/weg/arbeiten.jpg`<br>`public/tuer/bilder/weg/arbeiten.webp` | Craft Kitties | https://unsplash.com/photos/person-marking-wooden-board-with-pencil-GfYA6q5ESLI | Unsplash-Lizenz | 27.11.2026 |
-| `public/tuer/bilder/weg/grundlagen.jpg`<br>`public/tuer/bilder/weg/grundlagen.webp`<br>`public/social/tag04.jpg` | Or Hakim | https://unsplash.com/photos/a-group-of-people-eating-food-88mx2LvjTbA | Unsplash-Lizenz | 27.11.2026 |
-| `public/tuer/bilder/weg/sparen.jpg`<br>`public/tuer/bilder/weg/sparen.webp`<br>`public/social/tag09.jpg` | Edmond Ihoeghian | https://unsplash.com/photos/person-in-white-long-sleeve-shirt-holding-green-cucumber-KYVFM4T5WdE | Unsplash-Lizenz | 27.11.2026 |
-| `public/tuer/bilder/weg/wohnen.jpg`<br>`public/tuer/bilder/weg/wohnen.webp` | Steve Adams | https://unsplash.com/photos/yellow-flowers-on-the-garden-bY_q4VodUc0 | Unsplash-Lizenz | 27.11.2026 |
-| `public/tuer/bilder/weg/skeptisch.jpg`<br>`public/tuer/bilder/weg/skeptisch.webp` | Harshit Suryawanshi | https://unsplash.com/photos/a-magnifying-glass-sitting-on-top-of-an-open-book--LgSTma8GJs | Unsplash-Lizenz | 27.11.2026 |
-| `public/tuer/bilder/weg/dokumente.jpg`<br>`public/tuer/bilder/weg/dokumente.webp` | Babak Eshaghian | https://unsplash.com/photos/pens-on-paper-on-wooden-table-PdlPX0WcWHA | Unsplash-Lizenz | 27.11.2026 |
-| `public/tuer/bilder/weg/sinn.jpg`<br>`public/tuer/bilder/weg/sinn.webp` | Claudia Salini | https://unsplash.com/photos/yellow-string-lights-during-night-time-e5Ej96TifZk | Unsplash-Lizenz | 27.11.2026 |
-| `public/tuer/bilder/weg/gruenden.jpg`<br>`public/tuer/bilder/weg/gruenden.webp` | Blake Wisz | https://unsplash.com/photos/a-person-holding-a-plant-in-a-garden-Eg2LI9_3UMQ | Unsplash-Lizenz | 27.11.2026 |
-| `public/tuer/bilder/weg/freiburg.jpg`<br>`public/tuer/bilder/weg/freiburg.webp` | Shalev Cohen | https://unsplash.com/photos/a-group-of-people-sitting-outside-ycf-clT7Nho | Unsplash-Lizenz | 27.11.2026 |
-| `public/tuer/bilder/weg/vorbei.jpg`<br>`public/tuer/bilder/weg/vorbei.webp`<br>`public/social/tag06.jpg` | Martin Podsiad | https://unsplash.com/photos/a-couple-of-people-that-are-standing-on-some-steps-CqNMyQ_pvQo | Unsplash-Lizenz | 27.11.2026 |
-| `public/tuer/bilder/weg/anpacken.jpg`<br>`public/tuer/bilder/weg/anpacken.webp`<br>`public/social/tag08.jpg` | Nate Johnston | https://unsplash.com/photos/a-group-of-men-working-on-a-project-TltGIe9PK4Y | Unsplash-Lizenz | 27.11.2026 |
-| `public/tuer/bilder/weg/folgen.jpg`<br>`public/tuer/bilder/weg/folgen.webp`<br>`public/social/tag02.jpg` | Ashim D’Silva | https://unsplash.com/photos/people-walking-on-forest-during-daytime-oRuqQX_kFDA | Unsplash-Lizenz | 27.11.2026 |
 | `public/images/kosten-feld.jpg`<br>`public/social/tag05.jpg` | Jill Dimond | https://unsplash.com/photos/the-sun-is-shining-over-a-field-of-tall-grass-DzD5N4sghlc | Unsplash-Lizenz | 27.11.2026 |
+| `public/social/tag02.jpg` | Ashim D’Silva | https://unsplash.com/photos/people-walking-on-forest-during-daytime-oRuqQX_kFDA | Unsplash-Lizenz | 27.11.2026 |
+| `public/social/tag04.jpg` | Or Hakim | https://unsplash.com/photos/a-group-of-people-eating-food-88mx2LvjTbA | Unsplash-Lizenz | 27.11.2026 |
+| `public/social/tag06.jpg` | Martin Podsiad | https://unsplash.com/photos/a-couple-of-people-that-are-standing-on-some-steps-CqNMyQ_pvQo | Unsplash-Lizenz | 27.11.2026 |
+| `public/social/tag08.jpg` | Nate Johnston | https://unsplash.com/photos/a-group-of-men-working-on-a-project-TltGIe9PK4Y | Unsplash-Lizenz | 27.11.2026 |
+| `public/social/tag09.jpg` | Edmond Ihoeghian | https://unsplash.com/photos/person-in-white-long-sleeve-shirt-holding-green-cucumber-KYVFM4T5WdE | Unsplash-Lizenz | 27.11.2026 |
 
 Verwendung und Bearbeitung:
 
-- weg-arbeiten: Tür, Kennenlern-Weg: Motiv „Arbeiten“. Veröffentlicht auf Unsplash am 08.08.2022. Zuschnitt auf 16:9, auf 1280×720 verkleinert, komprimiert.
-- weg-grundlagen: Tür, Kennenlern-Weg: Motiv „Grundlagen“. Veröffentlicht auf Unsplash am 15.06.2022. Zuschnitt auf 16:9, auf 1280×720 verkleinert, komprimiert.
-- weg-sparen: Tür, Kennenlern-Weg: Motiv „Sparen“. Veröffentlicht auf Unsplash am 08.12.2020. Zuschnitt auf 16:9, auf 1280×720 verkleinert, komprimiert.
-- weg-wohnen: Tür, Kennenlern-Weg: Motiv „Wohnen“. Veröffentlicht auf Unsplash am 09.09.2021. Zuschnitt auf 16:9, auf 1280×720 verkleinert, komprimiert.
-- weg-skeptisch: Tür, Kennenlern-Weg: Motiv „Skeptisch“. Veröffentlicht auf Unsplash am 14.10.2023. Zuschnitt auf 16:9, auf 1280×720 verkleinert, komprimiert.
-- weg-dokumente: Tür, Kennenlern-Weg: Motiv „Dokumente“. Veröffentlicht auf Unsplash am 25.08.2026. Zuschnitt auf 16:9, auf 1280×720 verkleinert, komprimiert.
-- weg-sinn: Tür, Kennenlern-Weg: Motiv „Sinn“. Veröffentlicht auf Unsplash am 18.07.2021. Zuschnitt auf 16:9, auf 1280×720 verkleinert, komprimiert.
-- weg-gruenden: Tür, Kennenlern-Weg: Motiv „Gründen“. Veröffentlicht auf Unsplash am 21.08.2022. Zuschnitt auf 16:9, auf 1280×720 verkleinert, komprimiert.
-- weg-freiburg: Tür, Kennenlern-Weg: Motiv „Freiburg“ (Altstadt Freiburg im Breisgau). Veröffentlicht auf Unsplash am 01.09.2022. Zuschnitt auf 16:9, auf 1280×720 verkleinert, komprimiert.
-- weg-vorbei: Tür, Kennenlern-Weg: Motiv „Vorbeikommen“. Veröffentlicht auf Unsplash am 14.10.2024. Zuschnitt auf 16:9, auf 1280×720 verkleinert, komprimiert.
-- weg-anpacken: Tür, Kennenlern-Weg: Motiv „Anpacken“. Veröffentlicht auf Unsplash am 28.09.2021. Zuschnitt auf 16:9, auf 1280×720 verkleinert, komprimiert.
-- weg-folgen: Tür, Kennenlern-Weg: Motiv „Folgen“. Veröffentlicht auf Unsplash am 28.04.2016. Zuschnitt auf 16:9, auf 1280×720 verkleinert, komprimiert.
 - kosten-feld: Seite „Kosten“, Kopfbild. Veröffentlicht auf Unsplash am 30.08.2024. Zuschnitt auf 16:9, auf 1920×1080 verkleinert, komprimiert.
+- social-tag02: Social-Bild tag02, nicht auf der Website eingebunden. Veröffentlicht auf Unsplash am 28.04.2016. Zuschnitt auf 16:9, auf 1280×720 verkleinert, komprimiert.
+- social-tag04: Social-Bild tag04, nicht auf der Website eingebunden. Veröffentlicht auf Unsplash am 15.06.2022. Zuschnitt auf 16:9, auf 1280×720 verkleinert, komprimiert.
+- social-tag06: Social-Bild tag06, nicht auf der Website eingebunden. Veröffentlicht auf Unsplash am 14.10.2024. Zuschnitt auf 16:9, auf 1280×720 verkleinert, komprimiert.
+- social-tag08: Social-Bild tag08, nicht auf der Website eingebunden. Veröffentlicht auf Unsplash am 28.09.2021. Zuschnitt auf 16:9, auf 1280×720 verkleinert, komprimiert.
+- social-tag09: Social-Bild tag09, nicht auf der Website eingebunden. Veröffentlicht auf Unsplash am 08.12.2020. Zuschnitt auf 16:9, auf 1280×720 verkleinert, komprimiert.
 
 ## Mit KI erstellt
 
 Die Grafik der Eingangstür (Holztür) wurde mit KI erstellt. Sie bleibt in der Fassung, die vor dem Austausch der Weg- und Kostenbilder im Einsatz war. Das Logo ist Teil der Grafik.
+
+Die Fotos im Kennenlern-Weg und die Inhaltsbilder der Körperarbeit-Seiten sind KI-Bilder.
 
 Die Hymne-Videos (Bild und Ton) und die Hymne-Datei (Musik) wurden mit KI erstellt. Die Social-Videos sind nicht auf der Website eingebunden; die Musik läuft auf der Seite Mitmachen.
 
 | Datei | Hinweis |
 | --- | --- |
 | `public/tuer/bilder/holz/desktop-links.jpg`<br>`public/tuer/bilder/holz/desktop-links.webp`<br>`public/tuer/bilder/holz/desktop-rechts.jpg`<br>`public/tuer/bilder/holz/desktop-rechts.webp`<br>`public/tuer/bilder/holz/mobil-links.jpg`<br>`public/tuer/bilder/holz/mobil-links.webp`<br>`public/tuer/bilder/holz/mobil-rechts.jpg`<br>`public/tuer/bilder/holz/mobil-rechts.webp` | Grafik der Eingangstür, erstellt mit KI. Die Dateien entsprechen dem Stand vor dem Austausch der Weg- und Kostenbilder (27.11.2026). |
+| `public/tuer/bilder/weg/anpacken.jpg`<br>`public/tuer/bilder/weg/anpacken.webp` | KI-Bild |
+| `public/tuer/bilder/weg/arbeiten.jpg`<br>`public/tuer/bilder/weg/arbeiten.webp` | KI-Bild |
+| `public/tuer/bilder/weg/dokumente.jpg`<br>`public/tuer/bilder/weg/dokumente.webp` | KI-Bild |
+| `public/tuer/bilder/weg/folgen.jpg`<br>`public/tuer/bilder/weg/folgen.webp` | KI-Bild |
+| `public/tuer/bilder/weg/freiburg.jpg`<br>`public/tuer/bilder/weg/freiburg.webp` | KI-Bild |
+| `public/tuer/bilder/weg/gruenden.jpg`<br>`public/tuer/bilder/weg/gruenden.webp` | KI-Bild |
+| `public/tuer/bilder/weg/grundlagen.jpg`<br>`public/tuer/bilder/weg/grundlagen.webp` | KI-Bild |
+| `public/tuer/bilder/weg/sinn.jpg`<br>`public/tuer/bilder/weg/sinn.webp` | KI-Bild |
+| `public/tuer/bilder/weg/skeptisch.jpg`<br>`public/tuer/bilder/weg/skeptisch.webp` | KI-Bild |
+| `public/tuer/bilder/weg/sparen.jpg`<br>`public/tuer/bilder/weg/sparen.webp` | KI-Bild |
+| `public/tuer/bilder/weg/vorbei.jpg`<br>`public/tuer/bilder/weg/vorbei.webp` | KI-Bild |
+| `public/tuer/bilder/weg/wohnen.jpg`<br>`public/tuer/bilder/weg/wohnen.webp` | KI-Bild |
+| `public/images/koerperarbeit/fuer-wen.jpg`<br>`public/images/koerperarbeit/fuer-wen.webp` | KI-Bild |
+| `public/images/koerperarbeit/methode.jpg`<br>`public/images/koerperarbeit/methode.webp` | KI-Bild |
+| `public/images/koerperarbeit/ueber.jpg`<br>`public/images/koerperarbeit/ueber.webp` | KI-Bild |
+| `public/images/koerperarbeit/ablauf.jpg`<br>`public/images/koerperarbeit/ablauf.webp` | KI-Bild |
 | `public/social/video/hymne1.mp4` | Video und Musik mit KI erstellt. |
 | `public/social/video/hymne2.mp4` | Video und Musik mit KI erstellt. |
 | `public/social/video/hymne2b.mp4` | Video und Musik mit KI erstellt. |
@@ -99,11 +103,8 @@ Diese Fotos werden direkt von images.unsplash.com geladen (Unsplash-Lizenz). Der
 | https://images.unsplash.com/photo-1506905925346-21bda4d32df4 | 1 Seite(n) |
 | https://images.unsplash.com/photo-1511497584788-876760111969 | 1 Seite(n) |
 | https://images.unsplash.com/photo-1518241353330-0f7941c2d9b5 | 2 Seite(n) |
-| https://images.unsplash.com/photo-1519823551278-64ac92734fb1 | 1 Seite(n) |
 | https://images.unsplash.com/photo-1529156069898-49953e39b3ac | 3 Seite(n) |
-| https://images.unsplash.com/photo-1540555700478-4be289fbec6d | 1 Seite(n) |
 | https://images.unsplash.com/photo-1542601906990-b4d3fb778b09 | 1 Seite(n) |
-| https://images.unsplash.com/photo-1544161515-4ab6ce6db874 | 1 Seite(n) |
 | https://images.unsplash.com/photo-1544367567-0f2fcb009e0b | 1 Seite(n) |
 | https://images.unsplash.com/photo-1552664730-d307ca884978 | 1 Seite(n) |
 | https://images.unsplash.com/photo-1600618528240-fb9fc964b853 | 1 Seite(n) |

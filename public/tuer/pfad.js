@@ -38,11 +38,11 @@
     kunde: 'arbeiten', einstieg: 'grundlagen', lebensphase: 'wohnen',
     ruhestand: 'sinn', unterstuetzen: 'anpacken'
   };
-  /* Fotografin/Fotograf je Bilddatei (Unsplash, freie Lizenz). Vollständiger Nachweis: content/bildnachweise.md */
+  /* Herkunft je Bilddatei (KI-Bild). Vollständiger Nachweis: content/bildnachweise.md */
   var FOTO = {
-    arbeiten: 'Craft Kitties', grundlagen: 'Or Hakim', sparen: 'Edmond Ihoeghian', wohnen: 'Steve Adams',
-    skeptisch: 'Harshit Suryawanshi', dokumente: 'Babak Eshaghian', sinn: 'Claudia Salini', gruenden: 'Blake Wisz',
-    freiburg: 'Shalev Cohen', vorbei: 'Martin Podsiad', anpacken: 'Nate Johnston', folgen: 'Ashim D’Silva'
+    arbeiten: 'KI-Bild', grundlagen: 'KI-Bild', sparen: 'KI-Bild', wohnen: 'KI-Bild',
+    skeptisch: 'KI-Bild', dokumente: 'KI-Bild', sinn: 'KI-Bild', gruenden: 'KI-Bild',
+    freiburg: 'KI-Bild', vorbei: 'KI-Bild', anpacken: 'KI-Bild', folgen: 'KI-Bild'
   };
   var BILDER = {};
   Object.keys(SCHRITTE).forEach(function (k) {

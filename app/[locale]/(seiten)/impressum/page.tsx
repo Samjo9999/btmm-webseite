@@ -13,47 +13,47 @@ const KLEINUNTERNEHMER_SATZ =
 const BILD_HINWEIS: Record<string, { titel: string; text: string }> = {
   de: {
     titel: 'Bildnachweise',
-    text: 'Fotos: Unsplash, freie Lizenz. Fotografinnen und Fotografen siehe Bildnachweise unten. Die Grafik der Eingangstür wurde mit KI erstellt. Mit KI erstellt sind außerdem Bilder, Videos und Musik: Video und Musik der Hymne.',
+    text: 'Fotos: Unsplash, freie Lizenz. Fotografinnen und Fotografen siehe Bildnachweise unten. Die Grafik der Eingangstür wurde mit KI erstellt. Die Fotos im Kennenlern-Weg und die Inhaltsbilder der Körperarbeit-Seiten sind KI-Bilder. Mit KI erstellt sind außerdem Bilder, Videos und Musik: Video und Musik der Hymne.',
   },
   en: {
     titel: 'Image credits',
-    text: 'Photos: Unsplash, free licence. Photographers are listed in the credits below. The graphic of the entrance door was created with AI. Also created with AI are images, videos and music: the video and music of the anthem.',
+    text: 'Photos: Unsplash, free licence. Photographers are listed in the credits below. The graphic of the entrance door was created with AI. The photos on the get-to-know path and the bodywork content images are AI images. Also created with AI are images, videos and music: the video and music of the anthem.',
   },
   fr: {
     titel: 'Crédits photo',
-    text: 'Photos : Unsplash, licence libre. Les photographes sont indiqués dans les crédits ci-dessous. Le graphisme de la porte d’entrée a été créé par IA. Sont également créés par IA des images, des vidéos et de la musique : la vidéo et la musique de l’hymne.',
+    text: 'Photos : Unsplash, licence libre. Les photographes sont indiqués dans les crédits ci-dessous. Le graphisme de la porte d’entrée a été créé par IA. Les photos du parcours de découverte et les images de contenu des pages de travail corporel sont des images créées par IA. Sont également créés par IA des images, des vidéos et de la musique : la vidéo et la musique de l’hymne.',
   },
   es: {
     titel: 'Créditos de las imágenes',
-    text: 'Fotos: Unsplash, licencia libre. Los fotógrafos figuran en los créditos de abajo. El gráfico de la puerta de entrada se creó con IA. También se crearon con IA imágenes, vídeos y música: el vídeo y la música del himno.',
+    text: 'Fotos: Unsplash, licencia libre. Los fotógrafos figuran en los créditos de abajo. El gráfico de la puerta de entrada se creó con IA. Las fotos del recorrido de presentación y las imágenes de contenido de las páginas de trabajo corporal son imágenes de IA. También se crearon con IA imágenes, vídeos y música: el vídeo y la música del himno.',
   },
   pt: {
     titel: 'Créditos das imagens',
-    text: 'Fotos: Unsplash, licença livre. Os fotógrafos constam dos créditos abaixo. O gráfico da porta de entrada foi criado com IA. Também foram criados com IA imagens, vídeos e música: o vídeo e a música do hino.',
+    text: 'Fotos: Unsplash, licença livre. Os fotógrafos constam dos créditos abaixo. O gráfico da porta de entrada foi criado com IA. As fotos do percurso de apresentação e as imagens de conteúdo das páginas de trabalho corporal são imagens de IA. Também foram criados com IA imagens, vídeos e música: o vídeo e a música do hino.',
   },
   ru: {
     titel: 'Авторы изображений',
-    text: 'Фото: Unsplash, свободная лицензия. Авторы фотографий указаны в списке ниже. Графика входной двери создана с помощью ИИ. С помощью ИИ также созданы изображения, видео и музыка: видео и музыка гимна.',
+    text: 'Фото: Unsplash, свободная лицензия. Авторы фотографий указаны в списке ниже. Графика входной двери создана с помощью ИИ. Фотографии на ознакомительном пути и содержательные изображения на страницах работы с телом — изображения ИИ. С помощью ИИ также созданы изображения, видео и музыка: видео и музыка гимна.',
   },
   ar: {
     titel: 'حقوق الصور',
-    text: 'الصور: Unsplash بترخيص حر. أسماء المصوّرين مذكورة في القائمة أدناه. رُسمت بوابة المدخل بالذكاء الاصطناعي. كذلك أُنشئت بالذكاء الاصطناعي صور وفيديوهات وموسيقى: فيديو وموسيقى النشيد.',
+    text: 'الصور: Unsplash بترخيص حر. أسماء المصوّرين مذكورة في القائمة أدناه. رُسمت بوابة المدخل بالذكاء الاصطناعي. صور مسار التعرّف وصور المحتوى في صفحات العمل الجسدي هي صور بالذكاء الاصطناعي. كذلك أُنشئت بالذكاء الاصطناعي صور وفيديوهات وموسيقى: فيديو وموسيقى النشيد.',
   },
   hi: {
     titel: 'चित्र-श्रेय',
-    text: 'फ़ोटो: Unsplash, मुक्त लाइसेंस। फ़ोटोग्राफ़रों के नाम नीचे दी गई सूची में हैं। प्रवेश-द्वार का ग्राफ़िक एआई से बनाया गया है। एआई से बनाए गए हैं चित्र, वीडियो और संगीत भी: गान का वीडियो और संगीत।',
+    text: 'फ़ोटो: Unsplash, मुक्त लाइसेंस। फ़ोटोग्राफ़रों के नाम नीचे दी गई सूची में हैं। प्रवेश-द्वार का ग्राफ़िक एआई से बनाया गया है। परिचय-पथ की तस्वीरें और शरीर-कार्य पृष्ठों की विषय-छवियाँ एआई-चित्र हैं। एआई से बनाए गए हैं चित्र, वीडियो और संगीत भी: गान का वीडियो और संगीत।',
   },
   bn: {
     titel: 'ছবির কৃতজ্ঞতা',
-    text: 'ছবি: Unsplash, মুক্ত লাইসেন্স। আলোকচিত্রীদের নাম নিচের তালিকায় আছে। প্রবেশদ্বারের গ্রাফিক এআই দিয়ে তৈরি। এআই দিয়ে তৈরি আরও ছবি, ভিডিও ও সঙ্গীত: সঙ্গীতের ভিডিও ও সুর।',
+    text: 'ছবি: Unsplash, মুক্ত লাইসেন্স। আলোকচিত্রীদের নাম নিচের তালিকায় আছে। প্রবেশদ্বারের গ্রাফিক এআই দিয়ে তৈরি। পরিচয়-পথের ছবি এবং শরীরকাজ পাতার বিষয়ছবি এআই-ছবি। এআই দিয়ে তৈরি আরও ছবি, ভিডিও ও সঙ্গীত: সঙ্গীতের ভিডিও ও সুর।',
   },
   ja: {
     titel: '画像クレジット',
-    text: '写真：Unsplash（フリーライセンス）。撮影者は下の一覧に記載しています。入口の扉のグラフィックはAIで作成されています。画像・動画・音楽もAIで作成されています。賛歌の動画と音楽です。',
+    text: '写真：Unsplash（フリーライセンス）。撮影者は下の一覧に記載しています。入口の扉のグラフィックはAIで作成されています。案内路の写真とボディワーク各ページの本文画像はAI画像です。画像・動画・音楽もAIで作成されています。賛歌の動画と音楽です。',
   },
   zh: {
     titel: '图片来源',
-    text: '照片：Unsplash，免费授权。摄影师信息见下方列表。入口门的图形由人工智能制作。由人工智能制作的还有图像、视频和音乐：会歌的视频和音乐。',
+    text: '照片：Unsplash，免费授权。摄影师信息见下方列表。入口门的图形由人工智能制作。认识路径上的照片以及身体工作各页的内容图片是人工智能图像。由人工智能制作的还有图像、视频和音乐：会歌的视频和音乐。',
   },
 }
 

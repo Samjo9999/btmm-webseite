@@ -57,7 +57,7 @@ test('Tür: sichtbarer lokalisierter Bild-Credit, ohne linken Rahmen', () => {
   const css = readFileSync(join(root, 'public/tuer/tuer.css'), 'utf8')
   const jsTexte = readFileSync(join(root, 'public/tuer/texte.js'), 'utf8')
   assert.match(html, /class="bild-credit"[^>]*><a [^>]*data-t="bildCredit"/)
-  assert.match(html, /Tür: KI-Grafik; Fotos: Unsplash, freie Lizenz/)
+  assert.match(html, /Tür: KI-Grafik; Fotos: KI-Bilder/)
   assert.match(html, /impressum#bildnachweise/)
   assert.doesNotMatch(html, /Grok|KI-generiert/)
   assert.doesNotMatch(css, /\.tuer-band \.bild-credit\{[^}]*border-left:\s*[^0]/)

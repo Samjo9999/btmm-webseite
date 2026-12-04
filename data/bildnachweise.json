@@ -1,5 +1,5 @@
 {
-  "stand": "03.12.2026",
+  "stand": "04.12.2026",
   "lizenzUrl": "https://unsplash.com/license",
   "eigene": [
     {
@@ -77,179 +77,6 @@
   ],
   "fotos": [
     {
-      "id": "weg-arbeiten",
-      "dateien": [
-        "public/tuer/bilder/weg/arbeiten.jpg",
-        "public/tuer/bilder/weg/arbeiten.webp"
-      ],
-      "verwendung": "Tür, Kennenlern-Weg: Motiv „Arbeiten“",
-      "fotograf": "Craft Kitties",
-      "quelle": "https://unsplash.com/photos/person-marking-wooden-board-with-pencil-GfYA6q5ESLI",
-      "lizenz": "Unsplash-Lizenz",
-      "veroeffentlicht": "08.08.2022",
-      "abruf": "27.11.2026",
-      "bearbeitung": "Zuschnitt auf 16:9, auf 1280×720 verkleinert, komprimiert"
-    },
-    {
-      "id": "weg-grundlagen",
-      "dateien": [
-        "public/tuer/bilder/weg/grundlagen.jpg",
-        "public/tuer/bilder/weg/grundlagen.webp",
-        "public/social/tag04.jpg"
-      ],
-      "verwendung": "Tür, Kennenlern-Weg: Motiv „Grundlagen“",
-      "fotograf": "Or Hakim",
-      "quelle": "https://unsplash.com/photos/a-group-of-people-eating-food-88mx2LvjTbA",
-      "lizenz": "Unsplash-Lizenz",
-      "veroeffentlicht": "15.06.2022",
-      "abruf": "27.11.2026",
-      "bearbeitung": "Zuschnitt auf 16:9, auf 1280×720 verkleinert, komprimiert"
-    },
-    {
-      "id": "weg-sparen",
-      "dateien": [
-        "public/tuer/bilder/weg/sparen.jpg",
-        "public/tuer/bilder/weg/sparen.webp",
-        "public/social/tag09.jpg"
-      ],
-      "verwendung": "Tür, Kennenlern-Weg: Motiv „Sparen“",
-      "fotograf": "Edmond Ihoeghian",
-      "quelle": "https://unsplash.com/photos/person-in-white-long-sleeve-shirt-holding-green-cucumber-KYVFM4T5WdE",
-      "lizenz": "Unsplash-Lizenz",
-      "veroeffentlicht": "08.12.2020",
-      "abruf": "27.11.2026",
-      "bearbeitung": "Zuschnitt auf 16:9, auf 1280×720 verkleinert, komprimiert"
-    },
-    {
-      "id": "weg-wohnen",
-      "dateien": [
-        "public/tuer/bilder/weg/wohnen.jpg",
-        "public/tuer/bilder/weg/wohnen.webp"
-      ],
-      "verwendung": "Tür, Kennenlern-Weg: Motiv „Wohnen“",
-      "fotograf": "Steve Adams",
-      "quelle": "https://unsplash.com/photos/yellow-flowers-on-the-garden-bY_q4VodUc0",
-      "lizenz": "Unsplash-Lizenz",
-      "veroeffentlicht": "09.09.2021",
-      "abruf": "27.11.2026",
-      "bearbeitung": "Zuschnitt auf 16:9, auf 1280×720 verkleinert, komprimiert"
-    },
-    {
-      "id": "weg-skeptisch",
-      "dateien": [
-        "public/tuer/bilder/weg/skeptisch.jpg",
-        "public/tuer/bilder/weg/skeptisch.webp"
-      ],
-      "verwendung": "Tür, Kennenlern-Weg: Motiv „Skeptisch“",
-      "fotograf": "Harshit Suryawanshi",
-      "quelle": "https://unsplash.com/photos/a-magnifying-glass-sitting-on-top-of-an-open-book--LgSTma8GJs",
-      "lizenz": "Unsplash-Lizenz",
-      "veroeffentlicht": "14.10.2023",
-      "abruf": "27.11.2026",
-      "bearbeitung": "Zuschnitt auf 16:9, auf 1280×720 verkleinert, komprimiert"
-    },
-    {
-      "id": "weg-dokumente",
-      "dateien": [
-        "public/tuer/bilder/weg/dokumente.jpg",
-        "public/tuer/bilder/weg/dokumente.webp"
-      ],
-      "verwendung": "Tür, Kennenlern-Weg: Motiv „Dokumente“",
-      "fotograf": "Babak Eshaghian",
-      "quelle": "https://unsplash.com/photos/pens-on-paper-on-wooden-table-PdlPX0WcWHA",
-      "lizenz": "Unsplash-Lizenz",
-      "veroeffentlicht": "25.08.2026",
-      "abruf": "27.11.2026",
-      "bearbeitung": "Zuschnitt auf 16:9, auf 1280×720 verkleinert, komprimiert"
-    },
-    {
-      "id": "weg-sinn",
-      "dateien": [
-        "public/tuer/bilder/weg/sinn.jpg",
-        "public/tuer/bilder/weg/sinn.webp"
-      ],
-      "verwendung": "Tür, Kennenlern-Weg: Motiv „Sinn“",
-      "fotograf": "Claudia Salini",
-      "quelle": "https://unsplash.com/photos/yellow-string-lights-during-night-time-e5Ej96TifZk",
-      "lizenz": "Unsplash-Lizenz",
-      "veroeffentlicht": "18.07.2021",
-      "abruf": "27.11.2026",
-      "bearbeitung": "Zuschnitt auf 16:9, auf 1280×720 verkleinert, komprimiert"
-    },
-    {
-      "id": "weg-gruenden",
-      "dateien": [
-        "public/tuer/bilder/weg/gruenden.jpg",
-        "public/tuer/bilder/weg/gruenden.webp"
-      ],
-      "verwendung": "Tür, Kennenlern-Weg: Motiv „Gründen“",
-      "fotograf": "Blake Wisz",
-      "quelle": "https://unsplash.com/photos/a-person-holding-a-plant-in-a-garden-Eg2LI9_3UMQ",
-      "lizenz": "Unsplash-Lizenz",
-      "veroeffentlicht": "21.08.2022",
-      "abruf": "27.11.2026",
-      "bearbeitung": "Zuschnitt auf 16:9, auf 1280×720 verkleinert, komprimiert"
-    },
-    {
-      "id": "weg-freiburg",
-      "dateien": [
-        "public/tuer/bilder/weg/freiburg.jpg",
-        "public/tuer/bilder/weg/freiburg.webp"
-      ],
-      "verwendung": "Tür, Kennenlern-Weg: Motiv „Freiburg“ (Altstadt Freiburg im Breisgau)",
-      "fotograf": "Shalev Cohen",
-      "quelle": "https://unsplash.com/photos/a-group-of-people-sitting-outside-ycf-clT7Nho",
-      "lizenz": "Unsplash-Lizenz",
-      "veroeffentlicht": "01.09.2022",
-      "abruf": "27.11.2026",
-      "bearbeitung": "Zuschnitt auf 16:9, auf 1280×720 verkleinert, komprimiert"
-    },
-    {
-      "id": "weg-vorbei",
-      "dateien": [
-        "public/tuer/bilder/weg/vorbei.jpg",
-        "public/tuer/bilder/weg/vorbei.webp",
-        "public/social/tag06.jpg"
-      ],
-      "verwendung": "Tür, Kennenlern-Weg: Motiv „Vorbeikommen“",
-      "fotograf": "Martin Podsiad",
-      "quelle": "https://unsplash.com/photos/a-couple-of-people-that-are-standing-on-some-steps-CqNMyQ_pvQo",
-      "lizenz": "Unsplash-Lizenz",
-      "veroeffentlicht": "14.10.2024",
-      "abruf": "27.11.2026",
-      "bearbeitung": "Zuschnitt auf 16:9, auf 1280×720 verkleinert, komprimiert"
-    },
-    {
-      "id": "weg-anpacken",
-      "dateien": [
-        "public/tuer/bilder/weg/anpacken.jpg",
-        "public/tuer/bilder/weg/anpacken.webp",
-        "public/social/tag08.jpg"
-      ],
-      "verwendung": "Tür, Kennenlern-Weg: Motiv „Anpacken“",
-      "fotograf": "Nate Johnston",
-      "quelle": "https://unsplash.com/photos/a-group-of-men-working-on-a-project-TltGIe9PK4Y",
-      "lizenz": "Unsplash-Lizenz",
-      "veroeffentlicht": "28.09.2021",
-      "abruf": "27.11.2026",
-      "bearbeitung": "Zuschnitt auf 16:9, auf 1280×720 verkleinert, komprimiert"
-    },
-    {
-      "id": "weg-folgen",
-      "dateien": [
-        "public/tuer/bilder/weg/folgen.jpg",
-        "public/tuer/bilder/weg/folgen.webp",
-        "public/social/tag02.jpg"
-      ],
-      "verwendung": "Tür, Kennenlern-Weg: Motiv „Folgen“",
-      "fotograf": "Ashim D’Silva",
-      "quelle": "https://unsplash.com/photos/people-walking-on-forest-during-daytime-oRuqQX_kFDA",
-      "lizenz": "Unsplash-Lizenz",
-      "veroeffentlicht": "28.04.2016",
-      "abruf": "27.11.2026",
-      "bearbeitung": "Zuschnitt auf 16:9, auf 1280×720 verkleinert, komprimiert"
-    },
-    {
       "id": "kosten-feld",
       "dateien": [
         "public/images/kosten-feld.jpg",
@@ -262,6 +89,71 @@
       "veroeffentlicht": "30.08.2024",
       "abruf": "27.11.2026",
       "bearbeitung": "Zuschnitt auf 16:9, auf 1920×1080 verkleinert, komprimiert"
+    },
+    {
+      "id": "social-tag02",
+      "dateien": [
+        "public/social/tag02.jpg"
+      ],
+      "verwendung": "Social-Bild tag02, nicht auf der Website eingebunden",
+      "fotograf": "Ashim D’Silva",
+      "quelle": "https://unsplash.com/photos/people-walking-on-forest-during-daytime-oRuqQX_kFDA",
+      "lizenz": "Unsplash-Lizenz",
+      "veroeffentlicht": "28.04.2016",
+      "abruf": "27.11.2026",
+      "bearbeitung": "Zuschnitt auf 16:9, auf 1280×720 verkleinert, komprimiert"
+    },
+    {
+      "id": "social-tag04",
+      "dateien": [
+        "public/social/tag04.jpg"
+      ],
+      "verwendung": "Social-Bild tag04, nicht auf der Website eingebunden",
+      "fotograf": "Or Hakim",
+      "quelle": "https://unsplash.com/photos/a-group-of-people-eating-food-88mx2LvjTbA",
+      "lizenz": "Unsplash-Lizenz",
+      "veroeffentlicht": "15.06.2022",
+      "abruf": "27.11.2026",
+      "bearbeitung": "Zuschnitt auf 16:9, auf 1280×720 verkleinert, komprimiert"
+    },
+    {
+      "id": "social-tag06",
+      "dateien": [
+        "public/social/tag06.jpg"
+      ],
+      "verwendung": "Social-Bild tag06, nicht auf der Website eingebunden",
+      "fotograf": "Martin Podsiad",
+      "quelle": "https://unsplash.com/photos/a-couple-of-people-that-are-standing-on-some-steps-CqNMyQ_pvQo",
+      "lizenz": "Unsplash-Lizenz",
+      "veroeffentlicht": "14.10.2024",
+      "abruf": "27.11.2026",
+      "bearbeitung": "Zuschnitt auf 16:9, auf 1280×720 verkleinert, komprimiert"
+    },
+    {
+      "id": "social-tag08",
+      "dateien": [
+        "public/social/tag08.jpg"
+      ],
+      "verwendung": "Social-Bild tag08, nicht auf der Website eingebunden",
+      "fotograf": "Nate Johnston",
+      "quelle": "https://unsplash.com/photos/a-group-of-men-working-on-a-project-TltGIe9PK4Y",
+      "lizenz": "Unsplash-Lizenz",
+      "veroeffentlicht": "28.09.2021",
+      "abruf": "27.11.2026",
+      "bearbeitung": "Zuschnitt auf 16:9, auf 1280×720 verkleinert, komprimiert"
+    },
+    {
+      "id": "social-tag09",
+      "dateien": [
+        "public/social/tag09.jpg"
+      ],
+      "verwendung": "Social-Bild tag09, nicht auf der Website eingebunden",
+      "fotograf": "Edmond Ihoeghian",
+      "quelle": "https://unsplash.com/photos/person-in-white-long-sleeve-shirt-holding-green-cucumber-KYVFM4T5WdE",
+      "lizenz": "Unsplash-Lizenz",
+      "veroeffentlicht": "08.12.2020",
+      "abruf": "27.11.2026",
+      "bearbeitung": "Zuschnitt auf 16:9, auf 1280×720 verkleinert, komprimiert"
     }
   ],
   "extern": [
@@ -367,12 +259,6 @@
       ]
     },
     {
-      "url": "https://images.unsplash.com/photo-1519823551278-64ac92734fb1",
-      "seiten": [
-        "app/[locale]/(seiten)/koerperarbeit/methode/page.tsx"
-      ]
-    },
-    {
       "url": "https://images.unsplash.com/photo-1529156069898-49953e39b3ac",
       "seiten": [
         "app/[locale]/(seiten)/erfahrungen/page.tsx",
@@ -381,21 +267,9 @@
       ]
     },
     {
-      "url": "https://images.unsplash.com/photo-1540555700478-4be289fbec6d",
-      "seiten": [
-        "app/[locale]/(seiten)/koerperarbeit/ablauf/page.tsx"
-      ]
-    },
-    {
       "url": "https://images.unsplash.com/photo-1542601906990-b4d3fb778b09",
       "seiten": [
         "app/[locale]/(seiten)/mitmachen/page.tsx"
-      ]
-    },
-    {
-      "url": "https://images.unsplash.com/photo-1544161515-4ab6ce6db874",
-      "seiten": [
-        "app/[locale]/(seiten)/koerperarbeit/ueber/page.tsx"
       ]
     },
     {
@@ -432,6 +306,150 @@
       ],
       "verwendung": "Tür, Eingangsbild (Holztür); das Logo ist Teil der Grafik",
       "hinweis": "Grafik der Eingangstür, erstellt mit KI. Die Dateien entsprechen dem Stand vor dem Austausch der Weg- und Kostenbilder (27.11.2026)."
+    },
+    {
+      "id": "weg-anpacken",
+      "dateien": [
+        "public/tuer/bilder/weg/anpacken.jpg",
+        "public/tuer/bilder/weg/anpacken.webp"
+      ],
+      "verwendung": "Tür, Kennenlern-Weg: Motiv „Anpacken“",
+      "hinweis": "KI-Bild"
+    },
+    {
+      "id": "weg-arbeiten",
+      "dateien": [
+        "public/tuer/bilder/weg/arbeiten.jpg",
+        "public/tuer/bilder/weg/arbeiten.webp"
+      ],
+      "verwendung": "Tür, Kennenlern-Weg: Motiv „Arbeiten“",
+      "hinweis": "KI-Bild"
+    },
+    {
+      "id": "weg-dokumente",
+      "dateien": [
+        "public/tuer/bilder/weg/dokumente.jpg",
+        "public/tuer/bilder/weg/dokumente.webp"
+      ],
+      "verwendung": "Tür, Kennenlern-Weg: Motiv „Dokumente“",
+      "hinweis": "KI-Bild"
+    },
+    {
+      "id": "weg-folgen",
+      "dateien": [
+        "public/tuer/bilder/weg/folgen.jpg",
+        "public/tuer/bilder/weg/folgen.webp"
+      ],
+      "verwendung": "Tür, Kennenlern-Weg: Motiv „Folgen“",
+      "hinweis": "KI-Bild"
+    },
+    {
+      "id": "weg-freiburg",
+      "dateien": [
+        "public/tuer/bilder/weg/freiburg.jpg",
+        "public/tuer/bilder/weg/freiburg.webp"
+      ],
+      "verwendung": "Tür, Kennenlern-Weg: Motiv „Freiburg“ (Dreisam und Freiburger Münster)",
+      "hinweis": "KI-Bild"
+    },
+    {
+      "id": "weg-gruenden",
+      "dateien": [
+        "public/tuer/bilder/weg/gruenden.jpg",
+        "public/tuer/bilder/weg/gruenden.webp"
+      ],
+      "verwendung": "Tür, Kennenlern-Weg: Motiv „Gründen“",
+      "hinweis": "KI-Bild"
+    },
+    {
+      "id": "weg-grundlagen",
+      "dateien": [
+        "public/tuer/bilder/weg/grundlagen.jpg",
+        "public/tuer/bilder/weg/grundlagen.webp"
+      ],
+      "verwendung": "Tür, Kennenlern-Weg: Motiv „Grundlagen“",
+      "hinweis": "KI-Bild"
+    },
+    {
+      "id": "weg-sinn",
+      "dateien": [
+        "public/tuer/bilder/weg/sinn.jpg",
+        "public/tuer/bilder/weg/sinn.webp"
+      ],
+      "verwendung": "Tür, Kennenlern-Weg: Motiv „Sinn“",
+      "hinweis": "KI-Bild"
+    },
+    {
+      "id": "weg-skeptisch",
+      "dateien": [
+        "public/tuer/bilder/weg/skeptisch.jpg",
+        "public/tuer/bilder/weg/skeptisch.webp"
+      ],
+      "verwendung": "Tür, Kennenlern-Weg: Motiv „Skeptisch“",
+      "hinweis": "KI-Bild"
+    },
+    {
+      "id": "weg-sparen",
+      "dateien": [
+        "public/tuer/bilder/weg/sparen.jpg",
+        "public/tuer/bilder/weg/sparen.webp"
+      ],
+      "verwendung": "Tür, Kennenlern-Weg: Motiv „Sparen“",
+      "hinweis": "KI-Bild"
+    },
+    {
+      "id": "weg-vorbei",
+      "dateien": [
+        "public/tuer/bilder/weg/vorbei.jpg",
+        "public/tuer/bilder/weg/vorbei.webp"
+      ],
+      "verwendung": "Tür, Kennenlern-Weg: Motiv „Vorbeikommen“",
+      "hinweis": "KI-Bild"
+    },
+    {
+      "id": "weg-wohnen",
+      "dateien": [
+        "public/tuer/bilder/weg/wohnen.jpg",
+        "public/tuer/bilder/weg/wohnen.webp"
+      ],
+      "verwendung": "Tür, Kennenlern-Weg: Motiv „Wohnen“",
+      "hinweis": "KI-Bild"
+    },
+    {
+      "id": "koerperarbeit-fuer-wen",
+      "dateien": [
+        "public/images/koerperarbeit/fuer-wen.jpg",
+        "public/images/koerperarbeit/fuer-wen.webp"
+      ],
+      "verwendung": "Körperarbeit, Seite „Für wen“: Inhaltsbild",
+      "hinweis": "KI-Bild"
+    },
+    {
+      "id": "koerperarbeit-methode",
+      "dateien": [
+        "public/images/koerperarbeit/methode.jpg",
+        "public/images/koerperarbeit/methode.webp"
+      ],
+      "verwendung": "Körperarbeit, Seite „Methode“: Inhaltsbild",
+      "hinweis": "KI-Bild"
+    },
+    {
+      "id": "koerperarbeit-ueber",
+      "dateien": [
+        "public/images/koerperarbeit/ueber.jpg",
+        "public/images/koerperarbeit/ueber.webp"
+      ],
+      "verwendung": "Körperarbeit, Seite „Über den Begleiter“: zweites Inhaltsbild",
+      "hinweis": "KI-Bild"
+    },
+    {
+      "id": "koerperarbeit-ablauf",
+      "dateien": [
+        "public/images/koerperarbeit/ablauf.jpg",
+        "public/images/koerperarbeit/ablauf.webp"
+      ],
+      "verwendung": "Körperarbeit, Seite „Ablauf“: Inhaltsbild",
+      "hinweis": "KI-Bild"
     },
     {
       "id": "hymne1",

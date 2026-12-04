@@ -87,10 +87,10 @@ export default async function MethodePage() {
                 width: '100%',
               }}>
                 <Image
-                  src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?w=800&q=80"
-                  alt="Sanfte Berührung bei der Körperarbeit — achtsame Hände auf dem Rücken"
-                  width={800}
-                  height={533}
+                  src="/images/koerperarbeit/methode.webp"
+                  alt="Hände ruhen auf dem Rücken einer älteren Klientin, die bekleidet bleibt"
+                  width={1200}
+                  height={800}
                   style={{ width: '100%', height: 'auto', display: 'block' }}
                 />
               </div>

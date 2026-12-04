@@ -1,4 +1,4 @@
-// Bildnachweise: jedes Bild hat einen Eintrag. Unsplash-Fotos: Fotograf, Quelle-URL, Lizenz, Abrufdatum, ohne KI-Marker. Die Holztür ist als KI-Grafik ausgewiesen.
+// Bildnachweise: jedes Bild hat einen Eintrag. Unsplash-Fotos (Social und Kosten-Bild): Fotograf, Quelle-URL, Lizenz, Abrufdatum, ohne KI-Marker. Weg-Motive, Körperarbeit-Inhaltsbilder und die Holztür sind als KI ausgewiesen.
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs'
@@ -48,12 +48,27 @@ test('jedes Foto: Fotograf, Unsplash-Fotoseite als Quelle, Lizenz, Abrufdatum', 
   assert.equal(new Set(quellen).size, quellen.length, 'dasselbe Foto doppelt belegt')
 })
 
-test('alle 12 Weg-Motive und das Kosten-Bild sind als Unsplash-Fotos, die Holztür als KI-Grafik nachgewiesen', () => {
-  for (const m of ['arbeiten', 'grundlagen', 'sparen', 'wohnen', 'skeptisch', 'dokumente', 'sinn', 'gruenden', 'freiburg', 'vorbei', 'anpacken', 'folgen']) {
+test('alle 12 Weg-Motive und die 4 Körperarbeit-Inhaltsbilder sind als KI-Bilder nachgewiesen, das Kosten-Bild und die Social-Bilder als Unsplash-Fotos, die Holztür als KI-Grafik', () => {
+  const weg = ['arbeiten', 'grundlagen', 'sparen', 'wohnen', 'skeptisch', 'dokumente', 'sinn', 'gruenden', 'freiburg', 'vorbei', 'anpacken', 'folgen']
+  for (const m of weg) {
     assert.ok(erfasst.has(`public/tuer/bilder/weg/${m}.jpg`) && erfasst.has(`public/tuer/bilder/weg/${m}.webp`), m)
+    const k = d.ki.find((x) => x.id === 'weg-' + m)
+    assert.ok(k, 'KI-Eintrag fehlt: weg-' + m)
+    assert.match(k.hinweis, /KI-Bild/)
+    assert.ok(!d.fotos.some((f) => (f.dateien || []).some((x) => x.includes(`/weg/${m}.`))), 'Weg noch unter Unsplash: ' + m)
+  }
+  for (const m of ['fuer-wen', 'methode', 'ueber', 'ablauf']) {
+    assert.ok(erfasst.has(`public/images/koerperarbeit/${m}.jpg`) && erfasst.has(`public/images/koerperarbeit/${m}.webp`), m)
+    const k = d.ki.find((x) => x.id === 'koerperarbeit-' + m)
+    assert.ok(k, 'KI-Eintrag fehlt: koerperarbeit-' + m)
+    assert.match(k.hinweis, /KI-Bild/)
   }
   for (const n of ['desktop-links', 'desktop-rechts', 'mobil-links', 'mobil-rechts']) assert.ok(erfasst.has(`public/tuer/bilder/holz/${n}.jpg`) && erfasst.has(`public/tuer/bilder/holz/${n}.webp`), n)
   assert.ok(erfasst.has('public/images/kosten-feld.jpg'))
+  assert.ok(d.fotos.some((f) => f.id === 'kosten-feld'))
+  for (const tag of ['tag02', 'tag04', 'tag05', 'tag06', 'tag08', 'tag09']) {
+    assert.ok(d.fotos.some((f) => (f.dateien || []).includes(`public/social/${tag}.jpg`)), tag)
+  }
   assert.ok(d.ki.some((k) => k.id === 'tuer-holz'))
   assert.ok(!d.fotos.some((f) => f.id === 'tuer-holz' || (f.dateien || []).some((x) => x.includes('/holz/'))))
   assert.match(d.ki.find((k) => k.id === 'tuer-holz').hinweis, /mit KI/)
@@ -77,8 +92,12 @@ test('Unsplash-Fotos ohne KI-Credit; Holztür als KI-Grafik ausgewiesen, ohne Gr
     assert.ok(!/Grok|KI-generiert/i.test(bin), 'KI-Credit in Unsplash-Datei ' + f)
   }
   assert.doesNotMatch(pfad, /Grok|KI-generiert|AI-generated/)
-  assert.match(html, /Tür: KI-Grafik; Fotos: Unsplash, freie Lizenz/)
-  assert.match(texte, /Tür: KI-Grafik; Fotos: Unsplash, freie Lizenz \(Nachweise im Impressum\)/)
+  assert.match(html, /Tür: KI-Grafik; Fotos: KI-Bilder/)
+  assert.match(texte, /Tür: KI-Grafik; Fotos: KI-Bilder \(Nachweise im Impressum\)/)
+  assert.doesNotMatch(texte, /bildCredit: "[^"]*Unsplash/)
+  const pfadFoto = pfad.slice(pfad.indexOf('var FOTO'), pfad.indexOf('}', pfad.indexOf('var FOTO')) + 1)
+  assert.match(pfadFoto, /KI-Bild/)
+  assert.doesNotMatch(pfadFoto, /Unsplash/)
   assert.doesNotMatch(html + texte, /Grok|KI-generiert|AI-generated/)
   assert.match(impressum, /Die Grafik der Eingangstür wurde mit KI erstellt/)
   assert.doesNotMatch(impressum, /Grok|KI-generiert oder KI-bearbeitet/)
@@ -107,10 +126,9 @@ test('content/bildnachweise.md ist aus data/bildnachweise.json erzeugt und aktue
   assert.equal(readFileSync(join(root, 'content/bildnachweise.md'), 'utf8'), bildnachweiseMd(d))
 })
 
-test('Bilddateien der Unsplash-Fotos bleiben klein (Weg höchstens 450 KB, Kosten höchstens 500 KB)', () => {
+test('Bilddateien der Unsplash-Fotos bleiben klein (höchstens 500 KB)', () => {
   for (const f of d.fotos.flatMap((x) => x.dateien)) {
     const kb = statSync(join(root, f)).size / 1024
-    const max = f.includes('/weg/') ? 450 : 500
-    assert.ok(kb <= max, `${f} ist ${Math.round(kb)} KB`)
+    assert.ok(kb <= 500, `${f} ist ${Math.round(kb)} KB`)
   }
 })
