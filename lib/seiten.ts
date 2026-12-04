@@ -129,6 +129,14 @@ export const SEITEN = {
     kurz: 'Glossar',
     bereich: 'wissen',
   },
+  rechner: {
+    pfad: '/rechner',
+    titel: 'Rechner – BtMM-Excel-Tabellen zum Herunterladen und Ausprobieren',
+    beschreibung:
+      'Alle BtMM-Rechner als Excel-Datei zum Herunterladen: was jeder Rechner berechnet und wie du ihn benutzt. Modellrechnungen mit offenen Annahmen, keine Zusage. BtMM ist noch nicht gegründet.',
+    kurz: 'Rechner',
+    bereich: 'wissen',
+  },
 } as const satisfies Record<string, Seite>
 
 export type SeitenSchluessel = keyof typeof SEITEN

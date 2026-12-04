@@ -127,6 +127,7 @@ export function Footer() {
                 { href: '/zellen', label: 'Zellen' },
                 { href: '/faq', label: 'FAQ' },
                 { href: '/dokumente', label: 'Dokumente' },
+                { href: '/rechner', label: 'Rechner' },
               ].map((item) => (
                 <Link
                   key={item.href}

@@ -1,0 +1,89 @@
+{
+  "ui": {
+    "meta_titel": "Calculateurs – tableurs Excel à télécharger",
+    "meta_beschreibung": "Tous les calculateurs BtMM au format Excel : ce que calcule chaque outil et comment l’utiliser. Calculs de modèle, pas de prévisions.",
+    "kopf_titel": "Calculateurs",
+    "kopf_unter": "Tableurs Excel à télécharger, chacun avec une explication : ce qu’il calcule et comment l’utiliser.",
+    "intro": "Voici les calculateurs qui accompagnent les documents BtMM. Chaque fiche indique ce que l’outil calcule et comment le manier.",
+    "sprache_hinweis": "Les tableurs eux-mêmes n’existent qu’en allemand. Les explications de cette page sont traduites.",
+    "allg_titel": "Comment utiliser tous les tableurs",
+    "allg_1": "Tous les fichiers sont au format .xlsx, sans macros. Ils s’ouvrent dans Excel, LibreOffice, Numbers et Google Sheets.",
+    "allg_2": "Les cellules jaunes (souvent en texte bleu) sont à remplir. Tout le reste se calcule seul, ne le modifiez pas.",
+    "allg_3": "Enregistrez vos modifications sous votre propre nom ; le fichier ici reste inchangé. N’indiquez ni noms, ni adresses, ni données de santé d’autres personnes.",
+    "allg_4": "Tous les chiffres sont des calculs de modèle fondés sur des hypothèses ouvertes. Ce ne sont ni des prévisions ni un conseil juridique, fiscal ou financier. BtMM n’est pas encore fondée.",
+    "liste_titel": "Les calculateurs",
+    "sprung_titel": "Sur cette page",
+    "was_titel": "Que calcule cet outil ?",
+    "wie_titel": "Comment l’utiliser ?",
+    "datei": "Fichier",
+    "format": "Format",
+    "groesse": "Taille",
+    "blaetter": "{n} feuilles",
+    "download": "Télécharger",
+    "download_aria": "Télécharger {titel}",
+    "oeffnen": "Ouvrir avec Excel ou LibreOffice Calc (enregistrer le fichier, puis l'ouvrir). Saisir uniquement dans les cellules jaunes ; tout le reste se calcule automatiquement.",
+    "dokument": "Vers le document {nr}"
+  },
+  "items": {
+    "einfach": {
+      "titel": "BtMM en chiffres simples (document 00)",
+      "was": "Estime grossièrement ce que vous économisez par mois si vous partagez voiture, courses, outils, espace de travail et logement avec d’autres, dans une communauté ou à deux ou trois amis. Résultat : votre économie mensuelle, moins la cotisation, la contribution aux services et la contribution au niveau de vie, puis ce qu’il vous reste chaque mois et le nombre d’heures de travail que cela représente.",
+      "wie": "Feuille « Gemeinschaft » (communauté) : choisissez le nombre de personnes dans la cellule B4. Feuille « Dein Spar-Rechner » (votre calculateur d’économies) : saisissez vos propres chiffres dans les cellules jaunes (frais fixes de la voiture et kilomètres, alimentation, surface et loyer, espace de travail, outils, séances de travail corporel, salaire net horaire) ; pour les cases oui/non, choisissez dans une liste. La colonne « Wie gerechnet » (comment calculé) explique chaque ligne ; les hypothèses figurent dans la feuille « Werte » (valeurs) et peuvent être modifiées."
+    },
+    "rechner09": {
+      "titel": "Calculateur BtMM, modèle à trois piliers (calculateur 09)",
+      "was": "Le calculateur principal : il calcule le modèle à trois piliers de 2 membres jusqu’à une fédération de pays de 1 million de membres, en trois scénarios (pessimiste, réaliste, optimiste). Pilier 1 : économies, cotisation et bilan d’utilité des membres. Pilier 2 : salaire horaire égal des entreprises communautaires, tiré de la valeur ajoutée. Pilier 3 : besoin en capital et loyer au prix coûtant pour la propriété commune.",
+      "wie": "Lisez d’abord la feuille « Lies mich » (à lire). Les chiffres bleus des feuilles « Annahmen » (hypothèses), « Stufen » (étapes) et « Felder » (domaines) sont des hypothèses que vous pouvez modifier ; tout le reste se calcule seul. Les chiffres clés et deux graphiques se trouvent dans la feuille « Übersicht » (vue d’ensemble). Dans la feuille « Jahreskreis » (cycle annuel), vous choisissez le scénario dans la cellule B4 (1, 2 ou 3). Chaque valeur saisie est une hypothèse tant qu’elle n’est pas étayée."
+    },
+    "keim": {
+      "titel": "Journal du germe (document 14)",
+      "was": "Compare les chiffres réels mensuels d’un groupe germe avec le calcul du modèle. Résultat par mois : bilan par personne, salaire horaire possible, richesse en temps en heures, respect ou non du budget de montée en charge, et écart du groupe par rapport au modèle. Il fournit aussi des phrases toutes prêtes pour l’épisode vidéo mensuel.",
+      "wie": "Feuille « Monate » (mois) : une ligne par mois (jusqu’à 24) ; remplissez les cellules jaunes : montants économisés par tout le groupe, caisse de solidarité, recettes et dépenses de la petite entreprise, heures payées, heures de montée en charge par personne. Utilisez de vrais justificatifs, pas des estimations. Les feuilles « Auswertung » (évaluation) et « Video » se calculent seules. La feuille « Beispiel » (exemple) montre un modèle avec des chiffres inventés."
+    },
+    "einnahmen": {
+      "titel": "Revenus rapides, modèle de calcul (document 16)",
+      "was": "Mesure 18 petites activités et des entreprises plus grandes à l’aide d’un seuil : quel rendement brut une heure de travail doit-elle rapporter pour qu’une entreprise puisse payer le salaire minimum (14,60 €) ou le salaire de base cible (20 €) ? Il indique aussi à partir de quelle taille de communauté une activité est possible, jusqu’où elle peut croître et à partir de quand elle devient rentable. Une autre feuille traite les revenus d’appoint et les abattements.",
+      "wie": "Feuille « Annahmen » (hypothèses) : ajustez les cellules jaunes (salaire minimum, salaire de base cible, frais fixes, personnes dans la première entreprise) ; le seuil se recalcule. Feuille « Tätigkeiten » (activités) : remplacez dans les cellules jaunes le prix, les heures, le matériel et les frais par unité. La plupart des valeurs horaires sont des estimations ou des hypothèses : elles montrent un classement et un ordre de grandeur, pas votre chiffre."
+    },
+    "fahrplan": {
+      "titel": "La grande feuille de route, modèle de calcul (document 17)",
+      "was": "Montre à partir de quelle taille de communauté et en quelle année l’univers peut se payer des maisons, des installations d’énergie, une école, des cellules partenaires à l’étranger et sa propre caisse d’assurance santé. Le contrôle des intérêts compare le loyer au prix coûtant et le loyer du marché pour différents taux ; d’autres feuilles calculent une installation d’énergie, le démarrage d’une école et les jalons.",
+      "wie": "Modifiez les cellules jaunes : prix d’achat par m², taille de la maison, part de fonds propres, taux d’intérêt, coûts d’installation, classes et élèves, hypothèses de jalons. Tous les résultats se recalculent. L’année et le nombre de membres sont des hypothèses, pas des prévisions. Le calculateur suppose 1 % d’intérêt ; le contrôle des intérêts montre le prêt direct nécessaire aux taux bancaires."
+    },
+    "demokratie": {
+      "titel": "Clé démocratique, modèle de calcul (document 18)",
+      "was": "Montre le pouvoir de vote réel d’une cellule selon différentes règles de vote, mesuré comme la probabilité que sa voix soit décisive (indice de Banzhaf). D’autres feuilles indiquent combien de voix il faut pour une majorité et combien la bloquent, comment les sièges du conseil de surveillance sont répartis et quels organes sont nécessaires à quelle taille.",
+      "wie": "Feuille « Stimmkraft » (pouvoir de vote) : saisissez en B6 à B11 le nombre de membres par cellule (jusqu’à six cellules ; vide ou 0 = pas de cellule), par exemple 18, 12, 8, 5, 3. Le tableau montre la part de pouvoir selon chaque règle. Feuille « Mehrheiten » (majorités) : saisissez les voix exprimées (B3), les seuils de majorité et le nombre de votants (B14). Les feuilles « Gremien », « Zuständigkeiten » et « Simulation » servent de référence. À part « une personne, une voix », toutes les règles sont des propositions."
+    },
+    "soziale": {
+      "titel": "Chiffres sociaux, modèle de calcul (document 19)",
+      "was": "Calcule les chiffres sociaux de la communauté du germe jusqu’au million de membres : cotisations selon la taille et le revenu, trajectoire salariale au-dessus de 20 €, fonds de solidarité, prévoyance vieillesse et écart de retraite, entrée tardive, garde d’enfants, ainsi que tests de résistance et maintien du salaire en cas d’absence. S’y ajoutent des modèles de vieillissement (démographie) dans plusieurs cas et la question de ce qui devient possible pour le système.",
+      "wie": "Feuille « Annahmen » (hypothèses) : les saisies sont en bleu sur fond jaune (par exemple facteur employeur, heures payées, cotisation de solidarité, salaire de base cible) ; tout le reste est formule. Dans les autres feuilles aussi, les saisies sont en bleu. Modifiez une hypothèse et les feuilles se recalculent. Le statut du chiffre (B établi, E estimation, S hypothèse) figure à chaque ligne. Toutes les valeurs sont des calculs de modèle, pas des promesses."
+    },
+    "berufe": {
+      "titel": "Métiers sans diplôme, liste consultable (document 20)",
+      "was": "Pas un calculateur au sens strict, mais une liste de 83 métiers et activités. Pour chaque entrée, elle indique le niveau (A libre à E diplôme ou examen d’État requis), ce qui est nécessaire, la base juridique et une indication sur la voie sans diplôme classique. La feuille « Übersicht » (vue d’ensemble) compte les entrées par niveau au moyen d’une formule.",
+      "wie": "Dans la feuille « Liste », filtrez par domaine professionnel et par niveau à l’aide de la ligne d’en-tête. Il n’y a rien à saisir. La liste ne remplace pas un conseil juridique ; en cas de doute, l’autorité compétente décide."
+    },
+    "bildung": {
+      "titel": "Financer la formation, modèle de calcul (document 21)",
+      "was": "Calcule quatre choses : (1) ce que coûtent les certificats et diplômes et quelle voie (A, B ou C) convient, (2) combien de temps dure un remboursement selon le revenu, (3) jusqu’où tient un fonds de qualification lorsque les remboursements reviennent, (4) si un brevet de maîtrise est rentable pour la communauté. S’y ajoutent les durées d’engagement, l’indemnisation en cas de départ et un modèle d’inventaire des compétences.",
+      "wie": "Modifiez les cellules jaunes, par exemple dans « Annahmen » (part formation, montant du soutien, taux de remboursement, seuil d’exonération), « Rückzahlung » (remboursement), « Nutzen » (utilité) et « Entschädigung » (indemnisation) ; tous les résultats se recalculent. Dans la feuille « Inventar » (inventaire), vous indiquez, avec des initiales plutôt que des noms, quels justificatifs existent et lesquels manquent, uniquement avec consentement. Le fonds est une proposition."
+    },
+    "ausfall": {
+      "titel": "Contrôle des absences de la cellule (document 23)",
+      "was": "Répond à trois questions : (1) Chaque tâche essentielle, chaque animal et chaque prise en charge a-t-il un remplaçant qui sait vraiment le faire ? Un feu tricolore (vert, jaune, rouge) l’indique. (2) De combien d’heures de soutien par semaine la cellule a-t-elle besoin en cas d’absences, et la réserve volontaire peut-elle les assurer ? (3) De quoi les animaux ont-ils besoin, et le remplaçant le sait-il ?",
+      "wie": "Remplissez les cellules jaunes : feuille « Ausfall-Check » (remplaçants désignés, exercé oui/non, carte d’urgence oui/non), « Tiere » (animaux : nombre, minutes par jour, carte d’urgence) et « Kapazität » (capacité : membres, part de volontaires, heures). Indiquez des rôles plutôt que des noms et aucune donnée de santé. Remplacez les valeurs d’exemple (cellule de 20 membres, petite ferme) par les vôtres. Vert signifie réglé et exercé, pas sûr."
+    },
+    "wegstufen": {
+      "titel": "Contrôle des paliers pour entreprises (document 24)",
+      "was": "Pour une entreprise qui envisage un accord de parcours : quelle est aujourd’hui l’échelle des salaires, combien coûte le palier II (limiter) selon trois voies (II-A, II-B, II-C), combien le palier III (engager) ? Une autre feuille montre la rémunération maximale du capital et comment le bénéfice au-delà est partagé en tiers.",
+      "wie": "Ne modifiez que les cellules bleues sur fond jaune. Feuille « Löhne » (salaires) : une ligne par groupe de salaire (personnes, heures par personne et par an, rémunération horaire avec tous ses éléments, facteur de coûts employeur). Feuille « Wegstufen » (paliers) : hypothèses telles que plancher salarial, écart maximal et salaire de base prévu. Feuille « Gewinn » (bénéfice) : excédent annuel, fonds propres, rémunération maximale. Un exemple fictif est prérempli (boulangerie bio, 60 salariés) ; les chiffres négatifs sont des économies."
+    },
+    "kreislauf": {
+      "titel": "Calculateur d’économie circulaire (document 27)",
+      "was": "Calcule repair café, troc et seconde main : le prix couvrant les coûts par article pour une étagère d’échange, une boutique et un grand magasin, chaque forme de seconde main avec 0 à 100 % de part rémunérée, la demande, les rendez-vous et les heures bénévoles du repair café, ainsi que l’économie par membre pour les vêtements, le mobilier et les réparations. La feuille « Ab_wann » (à partir de quand) indique à partir de quel nombre de membres (2 à 1 000) quoi est viable, en trois scénarios.",
+      "wie": "Vous ne saisissez des chiffres que dans la feuille « Annahmen » (hypothèses ; en bleu, trois scénarios chacune) ; toutes les autres feuilles sont des formules. Les réponses figurent dans la feuille « Ab_wann », les économies dans la feuille « Ersparnis » ; la ligne de contrôle doit afficher 0. Les valeurs entre les paliers ne sont pas calculées. Presque toutes les valeurs sont des hypothèses."
+    }
+  }
+}

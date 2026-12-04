@@ -1,0 +1,89 @@
+{
+  "ui": {
+    "meta_titel": "Calculadoras – folhas de Excel para descarregar",
+    "meta_beschreibung": "Todas as calculadoras da BtMM em ficheiro Excel: o que cada uma calcula e como a usar. Cálculos de modelo, não previsões.",
+    "kopf_titel": "Calculadoras",
+    "kopf_unter": "Folhas de Excel para descarregar, cada uma com uma explicação do que calcula e de como se usa.",
+    "intro": "Aqui estão as calculadoras dos documentos da BtMM. Cada ficha diz-lhe o que a ferramenta calcula e como a utilizar.",
+    "sprache_hinweis": "As folhas de cálculo só existem em alemão. As explicações desta página estão traduzidas.",
+    "allg_titel": "Como trabalhar com todas as folhas",
+    "allg_1": "Todos os ficheiros são .xlsx sem macros. Abrem no Excel, no LibreOffice, no Numbers e no Google Sheets.",
+    "allg_2": "As células amarelas (muitas vezes com texto azul) são entradas. Tudo o resto calcula-se sozinho, não o altere.",
+    "allg_3": "Guarde as suas alterações com um nome próprio; o ficheiro aqui permanece inalterado. Não introduza nomes, moradas nem dados de saúde de outras pessoas.",
+    "allg_4": "Todos os valores são cálculos de modelo com pressupostos abertos. Não são previsões nem aconselhamento jurídico, fiscal ou de investimento. A BtMM ainda não foi fundada.",
+    "liste_titel": "As calculadoras",
+    "sprung_titel": "Nesta página",
+    "was_titel": "O que calcula esta ferramenta?",
+    "wie_titel": "Como se utiliza?",
+    "datei": "Ficheiro",
+    "format": "Formato",
+    "groesse": "Tamanho",
+    "blaetter": "{n} folhas",
+    "download": "Descarregar",
+    "download_aria": "Descarregar {titel}",
+    "oeffnen": "Abrir com Excel ou LibreOffice Calc (guardar o ficheiro e depois abri-lo). Escrever apenas nas células amarelas; tudo o resto calcula-se sozinho.",
+    "dokument": "Ir para o documento {nr}"
+  },
+  "items": {
+    "einfach": {
+      "titel": "BtMM calculado de forma simples (documento 00)",
+      "was": "Estima de forma aproximada quanto poupa por mês se partilhar carro, compras, ferramentas, espaço de trabalho e habitação com outras pessoas, numa comunidade ou só com dois ou três amigos. Resultado: a sua poupança mensal, menos a contribuição, a taxa de serviços e a contribuição para o nível de vida, depois o que lhe sobra todos os meses e a quantas horas de trabalho isso corresponde.",
+      "wie": "Folha «Gemeinschaft» (comunidade): escolha o número de pessoas na célula B4. Folha «Dein Spar-Rechner» (a sua calculadora de poupança): introduza os seus próprios valores nas células amarelas (custos fixos do carro e quilómetros, alimentação, área e renda, espaço de trabalho, ferramentas, sessões de trabalho corporal, salário líquido por hora); nas caixas sim/não escolhe de uma lista. A coluna «Wie gerechnet» (como foi calculado) explica cada linha; os pressupostos estão na folha «Werte» (valores) e podem ser alterados."
+    },
+    "rechner09": {
+      "titel": "Calculadora BtMM, modelo de três pilares (calculadora 09)",
+      "was": "A calculadora principal: calcula o modelo de três pilares desde 2 membros até uma federação de países com 1 milhão de membros, em três cenários (pessimista, realista, otimista). Pilar 1: poupança, contribuição e balanço de benefício dos membros. Pilar 2: o mesmo salário por hora das empresas comunitárias, a partir do valor acrescentado. Pilar 3: necessidade de capital e renda a preço de custo da propriedade comunitária.",
+      "wie": "Leia primeiro a folha «Lies mich» (leia-me). Os números azuis das folhas «Annahmen» (pressupostos), «Stufen» (etapas) e «Felder» (áreas) são pressupostos que pode alterar; tudo o resto calcula-se sozinho. Os números principais e dois gráficos estão na folha «Übersicht» (resumo). Na folha «Jahreskreis» (ciclo anual) escolhe o cenário na célula B4 (1, 2 ou 3). Cada valor de entrada é um pressuposto enquanto não estiver comprovado."
+    },
+    "keim": {
+      "titel": "Diário do germe (documento 14)",
+      "was": "Compara os valores reais mensais de um grupo germe com o cálculo do modelo. Resultado por mês: balanço por pessoa, salário por hora possível, riqueza de tempo em horas, se o orçamento de arranque é respeitado e quanto o grupo está acima ou abaixo do modelo. Fornece ainda frases prontas para o episódio de vídeo mensal.",
+      "wie": "Folha «Monate» (meses): uma linha por mês (até 24); preencha as células amarelas: montantes poupados por todo o grupo, fundo solidário, receitas e despesas do pequeno negócio, horas pagas, horas de arranque por pessoa. Use comprovativos reais, não estimativas. As folhas «Auswertung» (avaliação) e «Video» calculam-se sozinhas. A folha «Beispiel» (exemplo) mostra um modelo com valores inventados."
+    },
+    "einnahmen": {
+      "titel": "Rendimentos rápidos, modelo de cálculo (documento 16)",
+      "was": "Mede 18 pequenas atividades e empresas maiores com uma régua: que rendimento bruto tem de dar uma hora de trabalho para uma empresa poder pagar o salário mínimo (14,60 €) ou o salário base de referência (20 €)? Mostra também a partir de que dimensão da comunidade uma atividade é possível, até onde cresce e a partir de quando compensa. Outra folha calcula rendimentos complementares e franquias.",
+      "wie": "Folha «Annahmen» (pressupostos): ajuste as células amarelas (salário mínimo, salário base de referência, custos fixos, pessoas na primeira empresa); a régua recalcula-se. Folha «Tätigkeiten» (atividades): substitua nas células amarelas o preço, as horas, o material e a taxa por unidade. A maioria dos valores por hora são estimativas ou pressupostos: mostram a ordem e a grandeza, não o seu valor."
+    },
+    "fahrplan": {
+      "titel": "O grande roteiro, modelo de cálculo (documento 17)",
+      "was": "Mostra a partir de que dimensão da comunidade e em que ano o universo pode pagar casas, instalações de energia, uma escola, células parceiras no estrangeiro e um seguro de saúde próprio. A verificação de juros compara a renda a preço de custo com a renda de mercado a diferentes taxas; outras folhas calculam uma instalação de energia, o arranque de uma escola e os marcos.",
+      "wie": "Altere as células amarelas: preço de compra por m², tamanho da casa, quota de capital próprio, taxas de juro, custos da instalação, turmas e alunos, pressupostos dos marcos. Todos os resultados recalculam-se. O ano e o número de membros são pressupostos, não previsões. A calculadora assume 1 % de juro; a verificação de juros mostra quanto empréstimo direto é necessário às taxas bancárias."
+    },
+    "demokratie": {
+      "titel": "Chave democrática, modelo de cálculo (documento 18)",
+      "was": "Mostra quanto poder de voto uma célula tem realmente com diferentes regras de votação, medido como a probabilidade de o seu voto ser decisivo (índice de Banzhaf). Outras folhas mostram quantos votos uma maioria precisa e quantos a bloqueiam, como se distribuem os lugares do conselho fiscal e que órgãos são necessários a cada dimensão.",
+      "wie": "Folha «Stimmkraft» (poder de voto): introduza em B6 a B11 o número de membros por célula (até seis células; vazio ou 0 significa sem célula), por exemplo 18, 12, 8, 5, 3. A tabela mostra a quota de poder em cada regra. Folha «Mehrheiten» (maiorias): introduza os votos expressos (B3), os níveis de maioria e o número de votantes (B14). As folhas «Gremien», «Zuständigkeiten» e «Simulation» servem de consulta. Exceto «uma pessoa, um voto», todas as regras são propostas."
+    },
+    "soziale": {
+      "titel": "Números sociais, modelo de cálculo (documento 19)",
+      "was": "Calcula os números sociais da comunidade desde o germe até um milhão de membros: contribuições por dimensão e rendimento, evolução salarial acima de 20 €, fundo solidário, previdência para a velhice e lacuna de pensão, entrada tardia, acolhimento de crianças, além de testes de esforço e manutenção do salário em caso de ausência. Inclui modelos de envelhecimento (demografia) em vários casos e a questão do que se torna possível para o sistema.",
+      "wie": "Folha «Annahmen» (pressupostos): as entradas são azuis sobre fundo amarelo (por exemplo fator do empregador, horas pagas, contribuição solidária, salário base de referência); tudo o resto é fórmula. Nas outras folhas as entradas também são azuis. Altere um pressuposto e as folhas recalculam-se. O estado do valor (B comprovado, E estimativa, S pressuposto) consta de cada linha. Todos os valores são cálculos de modelo, não promessas."
+    },
+    "berufe": {
+      "titel": "Profissões sem diploma, lista pesquisável (documento 20)",
+      "was": "Não é uma calculadora em sentido estrito, mas uma lista de 83 profissões e atividades. Para cada entrada mostra o nível (A livre até E diploma ou exame estatal obrigatório), o que é necessário, a base legal e uma indicação sobre o caminho sem diploma convencional. A folha «Übersicht» (resumo) conta as entradas por nível através de fórmula.",
+      "wie": "Na folha «Liste» filtra por área profissional e nível através da linha de cabeçalho. Não há nada a introduzir. A lista não substitui aconselhamento jurídico; em caso de dúvida decide a autoridade competente."
+    },
+    "bildung": {
+      "titel": "Financiar a formação, modelo de cálculo (documento 21)",
+      "was": "Calcula quatro coisas: (1) quanto custam certificados e diplomas e que via (A, B ou C) se adequa, (2) quanto tempo dura um reembolso consoante o rendimento, (3) até onde chega um fundo de qualificação quando os reembolsos voltam, (4) se um título de mestre compensa para a comunidade. Inclui ainda períodos de vinculação, indemnização por saída e um modelo para o inventário de competências.",
+      "wie": "Altere as células amarelas, por exemplo em «Annahmen» (parte da formação, montante do apoio, taxa de reembolso, limite de isenção), «Rückzahlung» (reembolso), «Nutzen» (benefício) e «Entschädigung» (indemnização); todos os resultados recalculam-se. Na folha «Inventar» (inventário) regista, com iniciais em vez de nomes, que comprovativos existem e quais faltam, apenas com consentimento. O fundo é uma proposta."
+    },
+    "ausfall": {
+      "titel": "Verificação de ausências da célula (documento 23)",
+      "was": "Responde a três perguntas: (1) Cada tarefa essencial, cada animal e cada cuidado tem um suplente que saiba mesmo fazê-lo? Um semáforo (verde, amarelo, vermelho) mostra-o. (2) De quantas horas de apoio por semana precisa a célula em caso de ausências, e a reserva voluntária consegue cobri-las? (3) De que precisam os animais e o suplente sabe?",
+      "wie": "Preencha as células amarelas: folha «Ausfall-Check» (suplentes nomeados, praticado sim/não, cartão de emergência sim/não), «Tiere» (animais: número, minutos por dia, cartão de emergência) e «Kapazität» (capacidade: membros, parte em reserva, horas). Introduza funções em vez de nomes e nenhum dado de saúde. Substitua os valores de exemplo (célula com 20 membros, pequena quinta) pelos seus. Verde significa regulado e praticado, não seguro."
+    },
+    "wegstufen": {
+      "titel": "Verificação de etapas para empresas (documento 24)",
+      "was": "Para uma empresa que pondera um acordo de percurso: qual é hoje a amplitude salarial, quanto custa a etapa II (limitar) por três vias (II-A, II-B, II-C) e quanto custa a etapa III (vincular)? Outra folha mostra a remuneração máxima do capital e como o lucro acima dela se reparte em terços.",
+      "wie": "Altere apenas as células azuis sobre fundo amarelo. Folha «Löhne» (salários): uma linha por grupo salarial (pessoas, horas por pessoa e ano, remuneração por hora com todos os componentes, fator de custos do empregador). Folha «Wegstufen» (etapas): pressupostos como piso salarial, amplitude máxima e salário base previsto. Folha «Gewinn» (lucro): excedente anual, capital próprio, remuneração máxima. Vem preenchido um exemplo inventado (padaria biológica, 60 trabalhadores); valores negativos são poupança."
+    },
+    "kreislauf": {
+      "titel": "Calculadora de economia circular (documento 27)",
+      "was": "Calcula café de reparação, troca e segunda mão: o preço que cobre os custos por artigo para uma estante de troca, uma loja e um grande armazém, cada forma de segunda mão com 0 a 100 % de parte paga, a procura, as marcações e as horas de voluntariado do café de reparação, e a poupança por membro em roupa, utensílios e reparações. A folha «Ab_wann» (a partir de quando) indica a partir de que número de membros (2 a 1.000) o que é viável, em três cenários.",
+      "wie": "Só introduz valores na folha «Annahmen» (pressupostos; azul, três cenários cada); todas as outras folhas são fórmulas. As respostas estão na folha «Ab_wann» e a poupança na folha «Ersparnis»; a linha de controlo tem de mostrar 0. Os valores entre etapas não são calculados. Quase todos os valores são pressupostos."
+    }
+  }
+}
