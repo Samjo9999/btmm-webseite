@@ -71,13 +71,11 @@ export default async function AngebotePage() {
       <section className="section" style={{ background: 'var(--btb-creme)', position: 'relative', overflow: 'hidden' }}>
         <div className="container-btb" style={{ maxWidth: 800, position: 'relative', zIndex: 1 }}>
           <SectionReveal>
-            <BtmmShopKarte />
-          </SectionReveal>
-          <SectionReveal>
-            <ZehnfingerTrainerKarte />
-          </SectionReveal>
-          <SectionReveal>
-            <AngeboteAccordion />
+            {/* Reihenfolge: zuerst Back to Balance (Liste), darunter Shop und Trainer. */}
+            <AngeboteAccordion>
+              <BtmmShopKarte />
+              <ZehnfingerTrainerKarte />
+            </AngeboteAccordion>
           </SectionReveal>
         </div>
       </section>

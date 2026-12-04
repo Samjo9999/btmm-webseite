@@ -128,9 +128,10 @@ function formatPrice(base: number, vatEnabled: boolean, vatRate: number, isRange
 
 interface AngeboteAccordionProps {
   domain?: string; // 'b-t-m-m.com' (default)
+  children?: React.ReactNode; // weitere Angebotskarten, erscheinen unter der Liste
 }
 
-export function AngeboteAccordion({ domain = 'b-t-m-m.com' }: AngeboteAccordionProps = {}) {
+export function AngeboteAccordion({ domain = 'b-t-m-m.com', children }: AngeboteAccordionProps = {}) {
   const [openId, setOpenId] = useState<string | null>('back-to-balance')
   const [apiAngebote, setApiAngebote] = useState<Angebot[]>([])
   const [suche, setSuche] = useState('')
@@ -411,6 +412,8 @@ export function AngeboteAccordion({ domain = 'b-t-m-m.com' }: AngeboteAccordionP
           </div>
         )
       })}
+
+      {children && <div style={{ marginTop: '0.75rem' }}>{children}</div>}
 
       {/* Hinweis */}
       <div style={{
