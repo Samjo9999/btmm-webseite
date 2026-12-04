@@ -1,6 +1,6 @@
 import { BildKopf } from '@/components/btmm/BildKopf'
 import Link from 'next/link'
-import { setRequestLocale } from 'next-intl/server'
+import { setRequestLocale, getTranslations } from 'next-intl/server'
 import { JsonLd, SeitenRahmen, WeiterLinks } from '@/components/btmm/Bausteine'
 import { LernVideo } from '@/components/btmm/LernVideo'
 import { seitenMeta, breadcrumbLd, ORGANISATION_LD } from '@/lib/seiten'
@@ -14,15 +14,16 @@ export function generateMetadata({ params }: P) {
   return seitenMeta('lernpfad', params.locale)
 }
 
-export default function LernpfadSeite({ params: { locale } }: P) {
+export default async function LernpfadSeite({ params: { locale } }: P) {
   setRequestLocale(locale)
+  const tk = await getTranslations({ locale, namespace: 'common' })
   return (
     <SeitenRahmen>
       <JsonLd daten={[ORGANISATION_LD, breadcrumbLd(['start', 'lernpfad'], locale)]} />
-      <BildKopf h="h16" titel="Lernpfad" unterzeile="In neun Schritten vom ersten Satz bis zu den schwierigsten Regeln" />
+      <BildKopf h="h16" titel={tk('kopf.lernpfad.titel')} unterzeile={tk('kopf.lernpfad.unterzeile')} />
       <div className="btmm-inhalt btmm-lernpfad">
         {locale !== 'de' && (
-          <div className="btmm-hinweis btmm-hinweis--offen" role="note">This page is in German. The videos have English subtitles.</div>
+          <div className="btmm-hinweis btmm-hinweis--offen" role="note">{tk('ui.nur_deutsch_videos')}</div>
         )}
         <p>Jede Station hat ein kurzes Video, einen Satz, der alles Wichtige sagt, und ein Beispiel mit Aylin, Ben und Clara. Die drei sind erfunden. Jede Station baut auf den vorigen auf.</p>
         <p>Eine Eselsbrücke zieht sich durch: <strong>Man kann von beiden Seiten vom Pferd fallen.</strong> Jede Regel zeigt, welche zwei Stürze sie verhindern soll.</p>
@@ -40,7 +41,7 @@ export default function LernpfadSeite({ params: { locale } }: P) {
           <section key={s.nr} id={`station-${s.nr}`} className="lp-station" aria-labelledby={`h-${s.nr}`}>
             <h2 id={`h-${s.nr}`}><span className="lp-nr">{s.nr}</span>{s.titel}</h2>
             <p className="lp-satz">{s.satz}</p>
-            <LernVideo nr={s.nr} />
+            <LernVideo nr={s.nr} locale={locale} />
             <h3>Beispiel</h3>
             {s.beispiel.map((t) => <p key={t}>{t}</p>)}
             {s.tabelle && (

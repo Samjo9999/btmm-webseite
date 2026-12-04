@@ -67,5 +67,41 @@
         "benefits": "一人一票；须提前一年通知，至财政年度末生效"
       }
     ]
+  },
+  "start": {
+    "dach": "筹建中的合作社",
+    "h1": "平等相待的经济",
+    "satz": "我们共同采购，共享汽车、空间和工具，一起经营——用心，而不是盲目。",
+    "lernpfad_starten": "开始学习路径",
+    "mitmachen": "参与",
+    "fuerwen": "献给所有想用更少的钱过得更好、让工作重新有意义的人：三人起步，始于 Freiburg，面向全世界。",
+    "ki": "想先问问题？我们的 AI 为你讲解 BtMM。",
+    "neu_denken_titel": "重新思考经济",
+    "neu_denken_text": "今天的经济困在一个循环里：为增长而增长，把利润当作衡量一切的标准。Back to Meaning Maximization 提出的问题是：如果我们把意义、共同体和可持续性放在中心，会有什么不同？",
+    "anfangen_titel": "你想从哪里开始？",
+    "anfangen_text": "最重要的页面一览：学习路径、你能省下什么、需要多少费用，以及仍未解决的问题。",
+    "traegt_titel": "能承载人的经济",
+    "traegt_text": "Back to Meaning Maximization 是一种以人和共同体为中心的经济愿景。",
+    "saeule_wirtschaft_titel": "有意义的经济",
+    "saeule_wirtschaft_text": "盈利服务于更高的目的——不是目的本身，而是手段。",
+    "saeule_gemeinschaft_titel": "共同体",
+    "saeule_gemeinschaft_text": "一个由人和企业组成的网络，大家一起经营、相互学习。",
+    "saeule_nachhaltigkeit_titel": "可持续性",
+    "saeule_nachhaltigkeit_text": "尊重资源、为子孙后代保留资源的经济。",
+    "netzwerk_titel": "成为我们网络的一员",
+    "netzwerk_text": "Back to Meaning Maximization 因为像你这样的人而成长。无论你是从业者、企业主，还是只是感兴趣，都可以成为这个把经济实力与人的尊严结合起来的体系的一部分。我们一起创造另一种选择——立足本地，面向全球。"
+  },
+  "dokumentenstand": {
+    "titel": "来自最新文件的补充",
+    "details": "显示草案进展详情",
+    "stand": "截至 2026 年 11 月 24 日 · 计划中的 BtMM 合作社章程（草案）v9.1.4 · 概念 v22.69.0",
+    "offen_label": "尚未确定：",
+    "offen_text": "这些新信息是工作草案和章程草案。在作出任何有约束力的承诺之前，要先完成法律审查、落实可靠的资金并进行实际试验。",
+    "link_wissen": "用浅显的语言阅读新主题（德语）",
+    "link_geldfluss": "查看资金流向图",
+    "g1_titel": "三大支柱，一个计划中的合作社",
+    "g1_text": "最新文件描述了一个计划中的注册合作社内部的使用共同体、共同体企业和共同财产。不打算另设协会作为承办方。",
+    "g2_titel": "先试行，再承诺",
+    "g2_text": "在任何雇用之前，要先有付费订单、可靠的资金和专业澄清。萌芽小组还不是独立的法律形式。因此，只是一起采购或提供支持的人，不必成为自雇者。"
   }
 }

@@ -16,6 +16,7 @@ export function generateMetadata({ params }: P): Metadata { return seitenMeta('f
 export default async function Seite({ params: { locale } }: P) {
   setRequestLocale(locale)
   const tHero = await getTranslations('heroBilder')
+  const tk = await getTranslations({ locale, namespace: 'common' })
   // PR #38 r4: „Wie wird Arbeit bezahlt?“ (FaqLohn) steht zuerst, auch im FAQPage-JSON-LD
   const { lohn } = lueckenTexte(locale)
   return (
@@ -23,7 +24,7 @@ export default async function Seite({ params: { locale } }: P) {
       <JsonLd daten={[ORGANISATION_LD, breadcrumbLd(['start', 'faq'], locale),
         { '@type': 'FAQPage', url: absUrl('faq', locale),
           mainEntity: [lohn, ...FAQ].map((f) => ({ '@type': 'Question', name: f.frage, acceptedAnswer: { '@type': 'Answer', text: f.antwort } })) }]} />
-      <SeitenKopf titel="Häufige Fragen" unterzeile="Kurze Antworten – und ehrlich, wo etwas noch offen ist."
+      <SeitenKopf titel={tk('kopf.faq.titel')} unterzeile={tk('kopf.faq.unterzeile')}
         bild={HERO.h13} bildAlt={tHero('h13')} />
       <div className="btmm-inhalt">
 {/* BTMM-ADD-FAQ-STAND-START */}

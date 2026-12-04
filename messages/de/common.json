@@ -13,14 +13,28 @@
     "zellen": "Zellen",
     "presse": "Presse",
     "faq": "FAQ",
-    "login": "Login"
+    "login": "Login",
+    "wissen": "Wissen"
   },
   "footer": {
     "impressum": "Impressum",
     "datenschutz": "Datenschutz",
     "kontakt": "Kontakt",
     "tagline": "Wirtschaft, die trägt.",
-    "copyright": "© {jahr} Back to Meaning Maximization. Alle Rechte vorbehalten."
+    "copyright": "© {jahr} Back to Meaning Maximization. Alle Rechte vorbehalten.",
+    "ueberblick": "Überblick",
+    "wirtschaft": "Wirtschaft",
+    "gemeinschaft": "Gemeinschaft",
+    "international": "International",
+    "was_du_sparst": "Was du sparst",
+    "kosten": "Kosten",
+    "btmm_kennenlernen": "BtMM kennenlernen",
+    "erfahrungen": "Erfahrungen",
+    "gruendung": "Gründung",
+    "offene_fragen": "Offene Fragen",
+    "app_text": "Der digitale Arbeits- und Gemeinschaftsraum von BtMM",
+    "app_link": "Die App kennenlernen",
+    "buchungsbedingungen": "Buchungsbedingungen"
   },
   "actions": {
     "mehr_erfahren": "Mehr erfahren",
@@ -60,5 +74,139 @@
   },
   "hymne": {
     "kiHinweisMusik": "Musik mit KI erstellt"
+  },
+  "ui": {
+    "sprache_waehlen": "Sprache wählen",
+    "menue_oeffnen": "Menü öffnen",
+    "bild_ansehen": "Bild ansehen",
+    "bild_vergroessern": "Bild vergrößern: {alt}",
+    "weiterlesen": "Weiterlesen",
+    "nur_deutsch": "Diese Seite gibt es nur auf Deutsch.",
+    "nur_deutsch_videos": "Diese Seite gibt es nur auf Deutsch. Die Videos haben englische Untertitel."
+  },
+  "chat": {
+    "titel": "BtMM Assistent",
+    "oeffnen": "Chat öffnen",
+    "minimieren": "Minimieren",
+    "schliessen": "Schließen",
+    "begruessung": "Hallo! Ich bin der BtMM Assistent. Wie kann ich dir helfen?",
+    "keine_antwort": "Ich konnte leider keine Antwort finden.",
+    "fehler_technisch": "Entschuldigung, es gab ein technisches Problem. Bitte versuche es erneut.",
+    "fehler_verbindung": "Verbindungsproblem. Bitte versuche es erneut.",
+    "name_eingeben": "Deinen Namen eingeben (optional)",
+    "dein_name": "Dein Name",
+    "nachricht": "Schreibe eine Nachricht …",
+    "nachricht_mit_name": "Schreibe eine Nachricht, {name} …",
+    "schnell_1": "Was ist BtMM?",
+    "schnell_2": "BtMM kennenlernen",
+    "schnell_3": "Kontakt"
+  },
+  "seiten": {
+    "start": {
+      "kurz": "Start",
+      "beschreibung": "BtMM – Back to Meaning Maximization. Eine Wirtschaft, in der Sinn mehr zählt als Gewinn. Start in Freiburg, Ziel weltweit. Klein anfangen ab 3 Leuten, kein Investment."
+    },
+    "wasDuSparst": {
+      "kurz": "Was du sparst",
+      "beschreibung": "Lohnt sich gemeinsames Einkaufen und Autoteilen? Rechenbeispiele aus dem BtMM-Rechner: rund 240 € im Monat zu dritt – als Rechnung, nicht als Zusage."
+    },
+    "kosten": {
+      "kurz": "Kosten",
+      "beschreibung": "Was kostet ein Genossenschaftsanteil bei BtMM? Kein Investment, keine Vorkasse. Erst nach der Gründung der geplanten eG 100 € Anteil, auf Wunsch in Raten ab 10 €. BtMM ist noch nicht gegründet, eine Mitgliedschaft ist derzeit nicht möglich."
+    },
+    "offeneFragen": {
+      "kurz": "Offene Fragen",
+      "beschreibung": "Ehrlich offen: Haftung am Anfang, Rückzahlung des Anteils, Rente und Lohn. Was BtMM noch mit Fachleuten klärt, bevor mehr Menschen dazukommen."
+    },
+    "backToBalance": {
+      "kurz": "Back to Balance",
+      "beschreibung": "Back to Balance: Körperarbeit in Freiburg als Teil von BtMM. Ablauf, Kontakt und wie das Angebot zur Genossenschaft gehört – ohne Heilversprechen."
+    },
+    "faq": {
+      "kurz": "FAQ",
+      "beschreibung": "Kurze Antworten zu BtMM: Haftung, Anteil und Kündigung, BtMM-Coin, Mitmachen ab 18 und was noch offen ist."
+    },
+    "mitmachen": {
+      "kurz": "Mitmachen",
+      "beschreibung": "Mitmachen bei BtMM in Freiburg: Komm zu einem offenen Abend oder schreib uns, dass du dabei sein willst. Kein Investment, keine Vorkasse. Eine Mitgliedschaft ist derzeit nicht möglich."
+    },
+    "wissen": {
+      "kurz": "Wissen",
+      "beschreibung": "Ratgeber von BtMM: Genossenschaft gründen, gemeinsam einkaufen, Auto und Werkzeug teilen, gemeinschaftlich wohnen und ein Glossar der Begriffe."
+    },
+    "app": {
+      "kurz": "App",
+      "beschreibung": "Die BtMM-App ist der digitale Arbeits- und Gemeinschaftsraum der geplanten Genossenschaft BtMM. Gemeinschaft, Wissen, 15 Werkzeuge und Betrieb, in 11 Sprachen. Login unter app.b-t-m-m.com; neue Konten brauchen immer einen Zugangscode."
+    },
+    "glossar": {
+      "kurz": "Glossar",
+      "beschreibung": "Zelle, Geschäftsanteil, geplante eG und BtMM-Coin: die wichtigsten Begriffe von BtMM kurz erklärt, nach der Satzung der geplanten BtMM eG (Entwurf v9.1.4)."
+    },
+    "ueberSamjo": {
+      "kurz": "Über Samjo",
+      "beschreibung": "Samjo, Initiator von Back to Meaning Maximization: aufgewachsen auf der Happy Farm am Schwarzwald, Handwerker, offen mit seiner Diagnose. Wie die Idee zu BtMM entstand."
+    },
+    "lernpfad": {
+      "kurz": "Lernpfad",
+      "beschreibung": "Neun kurze Videos mit Beispielen: Teilen, Gründung, gleicher Stundenlohn, Überschuss, Coins, Mitentscheiden, Konsequenzen und Ausfall. BtMM ist noch nicht gegründet."
+    },
+    "rechner": {
+      "kurz": "Rechner",
+      "beschreibung": "Alle BtMM-Rechner als Excel-Datei zum Herunterladen: was jeder Rechner berechnet und wie du ihn benutzt. Modellrechnungen mit offenen Annahmen, keine Zusage. BtMM ist noch nicht gegründet."
+    }
+  },
+  "kopf": {
+    "mitmachen": {
+      "titel": "Mitmachen",
+      "unterzeile": "Start in Freiburg: Wir suchen die ersten drei. Kein Investment, keine Vorkasse."
+    },
+    "faq": {
+      "titel": "Häufige Fragen",
+      "unterzeile": "Kurze Antworten – und ehrlich, wo etwas noch offen ist."
+    },
+    "kosten": {
+      "titel": "Was kostet es dich – und was nicht?",
+      "unterzeile": "Kein Investment, keine Vorkasse. Der Anteil kommt erst mit der Genossenschaft."
+    },
+    "wasDuSparst": {
+      "titel": "Was du sparst",
+      "unterzeile": "Lohnt sich gemeinsames Einkaufen und Autoteilen? Rechenbeispiele – ehrlich als Rechnung gekennzeichnet."
+    },
+    "offeneFragen": {
+      "titel": "Was noch offen ist",
+      "unterzeile": "Wir sagen ehrlich, was noch nicht geklärt ist. Das klären wir mit Fachleuten, bevor mehr Menschen dazukommen."
+    },
+    "wissen": {
+      "titel": "Wissen",
+      "unterzeile": "Ratgeber rund um Genossenschaft, Teilen und Gemeinschaft. Der Bereich wächst."
+    },
+    "lernpfad": {
+      "titel": "Lernpfad",
+      "unterzeile": "In neun Schritten vom ersten Satz bis zu den schwierigsten Regeln"
+    },
+    "ueberSamjo": {
+      "titel": "Über Samjo",
+      "unterzeile": "Initiator von Back to Meaning Maximization"
+    },
+    "geldfluss": {
+      "titel": "Der BtMM-Geldfluss",
+      "unterzeile": "Wohin fließt das Geld? Die wichtigsten Schritte, Prozente und Töpfe auf einen Blick."
+    },
+    "glossar": {
+      "titel": "Glossar",
+      "unterzeile": "Die wichtigsten Begriffe von BtMM, nach der Satzung der geplanten BtMM eG (Entwurf v9.1.4, Stand 24. November 2026). Noch nicht beschlossen, kann sich ändern. BtMM ist noch nicht gegründet."
+    },
+    "dokumente": {
+      "titel": "Dokumente",
+      "unterzeile": "{anzahl} Dokumente als PDF zum Lesen und Herunterladen. Alles sind Entwürfe, keine Rechts- oder Steuerberatung."
+    }
+  },
+  "lernvideo": {
+    "dach": "Lernpfad · Station {nr} von {n}",
+    "titel_fremd": "In einer Minute",
+    "beispiel": "Beispiel nachlesen",
+    "weiter": "Weiter",
+    "alle": "Alle Stationen",
+    "ki_hinweis": "Mit KI erstellt: Avatar von Johannes-Samuel Gartzke. Englische Untertitel."
   }
 }

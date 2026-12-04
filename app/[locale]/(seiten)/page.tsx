@@ -17,6 +17,7 @@ import { BRAND_FULL, BRAND_LONG } from '@/lib/brand'
 import { seitenMeta, ORGANISATION_LD, SITE_URL, SEITEN, KERNSEITEN, href } from '@/lib/seiten'
 import { JsonLd, Karte } from '@/components/btmm/Bausteine'
 import { SEITENBILDER } from '@/lib/seitenbilder'
+import { seiteText } from '@/lib/seitenTexte'
 
 export const dynamic = 'force-dynamic'
 
@@ -56,21 +57,21 @@ export default async function HomePage({ params: { locale } }: { params: { local
             priority
           />
           {/* Hero beantwortet zuerst: Was ist das? Für wen ist das? (Feedback 30.11.2026) */}
-          <p className="klar-dach">{BRAND_LONG} · Genossenschaft im Aufbau</p>
-          <h1>Wirtschaften auf Augenhöhe</h1>
+          <p className="klar-dach">{BRAND_LONG} · {t('start.dach')}</p>
+          <h1>{t('start.h1')}</h1>
           <p className="klar-slogan">{t('hero.slogan')}</p>
-          <p className="klar-satz">Wir teilen Einkauf, Auto, Raum und Werkzeug und wirtschaften gemeinsam, achtsam statt kopflos.</p>
+          <p className="klar-satz">{t('start.satz')}</p>
           <div className="klar-knoepfe">
             <Link href={href(locale, 'lernpfad')} className="btn-primary">
-              Lernpfad starten
+              {t('start.lernpfad_starten')}
             </Link>
-            <Link href="/mitmachen" className="btn-secondary">
-              Mitmachen
+            <Link href={href(locale, 'mitmachen')} className="btn-secondary">
+              {t('start.mitmachen')}
             </Link>
           </div>
-          <p className="klar-fuerwen">Für alle, die mit weniger Geld besser leben und ihrer Arbeit wieder Sinn geben wollen: ab drei Leuten, Start in Freiburg, Ziel weltweit.</p>
+          <p className="klar-fuerwen">{t('start.fuerwen')}</p>
           <p className="klar-ki">
-            <a href={`/tuer/index.html?lang=${locale}`}>Lieber erst Fragen stellen? Unsere KI erklärt dir BtMM.</a>
+            <a href={`/tuer/index.html?lang=${locale}`}>{t('start.ki')}</a>
           </p>
         </div>
       </section>
@@ -110,7 +111,7 @@ export default async function HomePage({ params: { locale } }: { params: { local
               marginBottom: '0.75rem',
               fontStyle: 'italic',
             }}>
-              Wirtschaft neu denken
+              {t('start.neu_denken_titel')}
             </h2>
             <p style={{
               color: 'var(--btb-creme)',
@@ -120,7 +121,7 @@ export default async function HomePage({ params: { locale } }: { params: { local
               maxWidth: 540,
               margin: '0 auto',
             }}>
-              Die heutige Wirtschaft ist in einem Zirkel gefangen: Wachstum um des Wachstums willen, Gewinn als Maß aller Dinge. Back to Meaning Maximization fragt: Was wäre anders, wenn wir Bedeutung, Gemeinschaft und Nachhaltigkeit ins Zentrum stellen würden?
+              {t('start.neu_denken_text')}
             </p>
           </SectionReveal>
         </div>
@@ -130,14 +131,14 @@ export default async function HomePage({ params: { locale } }: { params: { local
       <LernVideoBlock nr={1} locale={locale} />
 
       {/* ── Kernseiten (Seitenstruktur SEO, modular aus lib/seiten.ts) ── */}
-      <JsonLd daten={[ORGANISATION_LD, { '@type': 'WebSite', name: BRAND_FULL, url: SITE_URL, inLanguage: 'de-DE', publisher: { '@id': ORGANISATION_LD['@id'] } }]} />
+      <JsonLd daten={[ORGANISATION_LD, { '@type': 'WebSite', name: BRAND_FULL, url: SITE_URL, inLanguage: locale === 'de' ? 'de-DE' : locale, publisher: { '@id': ORGANISATION_LD['@id'] } }]} />
       <section className="btmm-kopf" style={{ paddingTop: '3rem' }}>
-        <h2 style={{ color: 'var(--btmm-dunkel)', fontSize: 'clamp(1.8rem,3.5vw,2.6rem)', maxWidth: 820, margin: '0 auto .75rem' }}>Wo willst du anfangen?</h2>
-        <p className="btmm-unterzeile">Die wichtigsten Seiten im Überblick: der Lernpfad, was du sparst, was es kostet und was noch offen ist.</p>
+        <h2 style={{ color: 'var(--btmm-dunkel)', fontSize: 'clamp(1.8rem,3.5vw,2.6rem)', maxWidth: 820, margin: '0 auto .75rem' }}>{t('start.anfangen_titel')}</h2>
+        <p className="btmm-unterzeile">{t('start.anfangen_text')}</p>
         <div className="btmm-raster" style={{ maxWidth: 1100, margin: '2rem auto 0', textAlign: 'left' }}>
           {KERNSEITEN.map((k) => (
-            <Karte key={k} titel={SEITEN[k].kurz} link={href(locale, k)} bild={SEITENBILDER[k]}>
-              <p style={{ fontSize: '1rem', opacity: 0.8 }}>{SEITEN[k].beschreibung}</p>
+            <Karte key={k} titel={seiteText(locale, k).kurz} link={href(locale, k)} bild={SEITENBILDER[k]}>
+              <p style={{ fontSize: '1rem', opacity: 0.8 }}>{seiteText(locale, k).beschreibung}</p>
             </Karte>
           ))}
         </div>
@@ -155,10 +156,10 @@ export default async function HomePage({ params: { locale } }: { params: { local
               marginBottom: '0.75rem',
               color: 'var(--btb-oliv)',
             }}>
-              Wirtschaft, die trägt
+              {t('start.traegt_titel')}
             </h2>
             <p style={{ textAlign: 'center', opacity: 0.6, marginBottom: '3rem', maxWidth: 540, margin: '0 auto 3rem' }}>
-              Back to Meaning Maximization ist eine Vision von Wirtschaft, die Menschen und Gemeinschaft ins Zentrum stellt.
+              {t('start.traegt_text')}
             </p>
           </SectionReveal>
 
@@ -170,21 +171,21 @@ export default async function HomePage({ params: { locale } }: { params: { local
             {[
               {
                 icon: <TrendingUp size={32} style={{ color: 'var(--btb-rot)' }} />,
-                titel: 'Wirtschaft mit Sinn',
-                text: 'Profitabilität, die einem höheren Zweck dient — nicht Selbstzweck, sondern Mittel zum Zweck.',
-                href: '/konzept/wirtschaft',
+                titel: t('start.saeule_wirtschaft_titel'),
+                text: t('start.saeule_wirtschaft_text'),
+                href: `/${locale}/konzept/wirtschaft`,
               },
               {
                 icon: <Users size={32} style={{ color: 'var(--btb-blau)' }} />,
-                titel: 'Gemeinschaft',
-                text: 'Ein Netzwerk von Menschen und Betrieben, die zusammen wirtschaften und voneinander lernen.',
-                href: '/konzept/gemeinschaft',
+                titel: t('start.saeule_gemeinschaft_titel'),
+                text: t('start.saeule_gemeinschaft_text'),
+                href: `/${locale}/konzept/gemeinschaft`,
               },
               {
                 icon: <Leaf size={32} style={{ color: 'var(--btb-oliv)' }} />,
-                titel: 'Nachhaltigkeit',
-                text: 'Wirtschaft, die Ressourcen respektiert und für zukünftige Generationen bewahrt.',
-                href: '/nachhaltigkeit',
+                titel: t('start.saeule_nachhaltigkeit_titel'),
+                text: t('start.saeule_nachhaltigkeit_text'),
+                href: `/${locale}/nachhaltigkeit`,
               },
             ].map((item, i) => (
               <SectionReveal key={i} delay={i * 0.15}>
@@ -305,7 +306,7 @@ export default async function HomePage({ params: { locale } }: { params: { local
           </div>
 
           <div style={{ textAlign: 'center' }}>
-            <Link href="/mitmachen" className="btn-primary">
+            <Link href={href(locale, 'mitmachen')} className="btn-primary">
               {tc('actions.mehr_erfahren')} →
             </Link>
           </div>
@@ -328,14 +329,14 @@ export default async function HomePage({ params: { locale } }: { params: { local
                 color: 'var(--btb-oliv)',
                 marginBottom: '0.75rem',
               }}>
-                Teil unseres Netzwerks werden
+                {t('start.netzwerk_titel')}
               </h2>
               <p style={{ lineHeight: 1.75, opacity: 0.8, marginBottom: '1.75rem' }}>
-                Back to Meaning Maximization wächst durch Menschen wie dich. Als Praktizierender, Unternehmer oder Interessierter kannst du Teil eines Systems sein, das wirtschaftliche Stärke mit menschlicher Würde verbindet. Gemeinsam schaffen wir eine Alternative — lokal und global.
+                {t('start.netzwerk_text')}
               </p>
               <div style={{ marginTop: '1.5rem' }}>
-                <Link href="/mitmachen" className="btn-oliv">
-                  Mitmachen
+                <Link href={href(locale, 'mitmachen')} className="btn-oliv">
+                  {t('start.mitmachen')}
                 </Link>
               </div>
             </SectionReveal>

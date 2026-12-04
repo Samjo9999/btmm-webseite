@@ -67,5 +67,41 @@
         "benefits": "One person, one vote; notice period of one year to the end of the financial year"
       }
     ]
+  },
+  "start": {
+    "dach": "Cooperative in the making",
+    "h1": "An economy among equals",
+    "satz": "We share shopping, cars, space and tools and run things together, mindfully rather than mindlessly.",
+    "lernpfad_starten": "Start the learning path",
+    "mitmachen": "Join",
+    "fuerwen": "For everyone who wants to live better on less money and give their work meaning again: from three people, starting in Freiburg, aiming worldwide.",
+    "ki": "Rather ask questions first? Our AI explains BtMM to you.",
+    "neu_denken_titel": "Rethinking the economy",
+    "neu_denken_text": "Today's economy is caught in a loop: growth for the sake of growth, profit as the measure of everything. Back to Meaning Maximization asks: what would change if we put meaning, community and sustainability at the centre?",
+    "anfangen_titel": "Where do you want to start?",
+    "anfangen_text": "The most important pages at a glance: the learning path, what you save, what it costs and what is still open.",
+    "traegt_titel": "An economy that sustains",
+    "traegt_text": "Back to Meaning Maximization is a vision of an economy that puts people and community at the centre.",
+    "saeule_wirtschaft_titel": "An economy with meaning",
+    "saeule_wirtschaft_text": "Profitability that serves a higher purpose — not an end in itself, but a means to an end.",
+    "saeule_gemeinschaft_titel": "Community",
+    "saeule_gemeinschaft_text": "A network of people and businesses who run things together and learn from each other.",
+    "saeule_nachhaltigkeit_titel": "Sustainability",
+    "saeule_nachhaltigkeit_text": "An economy that respects resources and preserves them for future generations.",
+    "netzwerk_titel": "Become part of our network",
+    "netzwerk_text": "Back to Meaning Maximization grows through people like you. As a practitioner, business owner or simply interested, you can be part of a system that combines economic strength with human dignity. Together we create an alternative — locally and globally."
+  },
+  "dokumentenstand": {
+    "titel": "Update from the current documents",
+    "details": "Show details on the draft status",
+    "stand": "As of 24 November 2026 · Statutes of the planned BtMM cooperative (draft) v9.1.4 · Concept v22.69.0",
+    "offen_label": "Still open:",
+    "offen_text": "The new details are working drafts and draft statutes. Legal review, sound financing and practical testing come before any binding commitments.",
+    "link_wissen": "Read about the new topics in plain words (in German)",
+    "link_geldfluss": "To the money flow diagram",
+    "g1_titel": "Three pillars, one planned cooperative",
+    "g1_text": "The current documents describe a sharing community, community businesses and shared ownership within one planned registered cooperative. An additional association as a sponsor is not planned.",
+    "g2_titel": "Test first, then commit",
+    "g2_text": "Paid orders, reliable financing and expert advice come before any employment. A seed group is not yet a legal entity of its own. So anyone who only shops together or helps out does not have to become self-employed."
   }
 }

@@ -1,4 +1,5 @@
 import { BildKopf } from '@/components/btmm/BildKopf'
+import { getTranslations } from 'next-intl/server'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { Download, FileText } from 'lucide-react'
@@ -27,12 +28,13 @@ export function generateMetadata(): Metadata {
   }
 }
 
-export default function DokumentePage({ params }: { params: { locale: string } }) {
+export default async function DokumentePage({ params }: { params: { locale: string } }) {
+  const tk = await getTranslations({ locale: params.locale, namespace: 'common' })
   const gruppen = gruppiert() as Gruppe[]
   const anzahl = gruppen.reduce((n, g) => n + g.docs.length, 0)
   return (
     <>
-      <BildKopf h="h12" titel="Dokumente" unterzeile={`${anzahl} Dokumente als PDF zum Lesen und Herunterladen. Alles sind Entwürfe, keine Rechts- oder Steuerberatung.`} />
+      <BildKopf h="h12" titel={tk('kopf.dokumente.titel')} unterzeile={tk('kopf.dokumente.unterzeile', { anzahl })} />
       {params.locale !== 'de' && (
         <p role="note" style={{ textAlign: 'center', margin: '1.5rem 1.5rem 0', fontWeight: 600 }}>
           Die Dokumente sind nur auf Deutsch verfügbar.

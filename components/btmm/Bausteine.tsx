@@ -7,6 +7,7 @@ import type { ReactNode } from 'react'
 import { SEITEN, href, type SeitenSchluessel } from '@/lib/seiten'
 import { BRAND_FULL } from '@/lib/brand'
 import { SEITENBILDER } from '@/lib/seitenbilder'
+import { seiteText, weiterlesenText } from '@/lib/seitenTexte'
 
 export function JsonLd({ daten }: { daten: object | object[] }) {
   const graph = Array.isArray(daten) ? daten : [daten]
@@ -68,10 +69,10 @@ export function Karte({ titel, children, link, bild }: { titel: string; children
 }
 
 /** Markiert etwas ausdrücklich als offen / in Prüfung */
-export function Offen({ children }: { children: ReactNode }) {
+export function Offen({ children, label = 'Noch offen:' }: { children: ReactNode; label?: string }) {
   return (
     <div className="btmm-hinweis btmm-hinweis--offen">
-      <strong>Noch offen:</strong> {children}
+      <strong>{label}</strong> {children}
     </div>
   )
 }
@@ -99,14 +100,15 @@ export function Knopf({ link, children }: { link: string; children: ReactNode })
 }
 
 /** Interne Verlinkung: „Weiterlesen“-Karten aus dem Seiten-Register */
-export function WeiterLinks({ locale, seiten, titel = 'Weiterlesen' }: { locale: string; seiten: SeitenSchluessel[]; titel?: string }) {
+export function WeiterLinks({ locale, seiten, titel }: { locale: string; seiten: SeitenSchluessel[]; titel?: string }) {
+  titel = titel ?? weiterlesenText(locale)
   return (
     <nav className="btmm-weiter" aria-label={titel}>
       <h2>{titel}</h2>
       <div className="btmm-raster">
         {seiten.map((s) => (
-          <Karte key={s} titel={SEITEN[s].kurz} link={href(locale, s)} bild={SEITENBILDER[s]}>
-            <p style={{ fontSize: '1rem', opacity: 0.8 }}>{SEITEN[s].beschreibung}</p>
+          <Karte key={s} titel={seiteText(locale, s).kurz} link={href(locale, s)} bild={SEITENBILDER[s]}>
+            <p style={{ fontSize: '1rem', opacity: 0.8 }}>{seiteText(locale, s).beschreibung}</p>
           </Karte>
         ))}
       </div>

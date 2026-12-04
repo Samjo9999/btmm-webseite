@@ -3,6 +3,7 @@
 import { useState } from 'react'
 import { ImageZoomDialog } from '@/components/ImageZoomDialog'
 import { Maximize2 } from 'lucide-react'
+import { useTranslations } from 'next-intl'
 
 interface HeroImageLightboxProps {
   src: string
@@ -11,13 +12,14 @@ interface HeroImageLightboxProps {
 
 export function HeroImageLightbox({ src, alt }: HeroImageLightboxProps) {
   const [open, setOpen] = useState(false)
+  const t = useTranslations('common')
 
   return (
     <>
       {/* Klick-Overlay über dem Hero-Bild */}
       <button
         onClick={() => setOpen(true)}
-        aria-label={`Bild vergrößern: ${alt}`}
+        aria-label={t('ui.bild_vergroessern', { alt })}
         style={{
           position: 'absolute',
           top: 0, left: 0, right: 0, bottom: 0,
@@ -58,7 +60,7 @@ export function HeroImageLightbox({ src, alt }: HeroImageLightboxProps) {
         onMouseOut={(e) => { e.currentTarget.style.background = 'rgba(0, 0, 0, 0.5)' }}
       >
         <Maximize2 size={14} />
-        <span>Bild ansehen</span>
+        <span>{t('ui.bild_ansehen')}</span>
       </button>
 
       <ImageZoomDialog src={src} alt={alt} open={open} onOpenChange={setOpen} />

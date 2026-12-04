@@ -2,6 +2,7 @@
 
 import { useState, useRef, useEffect, useCallback } from 'react'
 import { MessageCircle, Send, X, Minus, User, Bot } from 'lucide-react'
+import { useTranslations } from 'next-intl'
 
 /* ------------------------------------------------------------------ */
 /*  Types                                                              */
@@ -19,11 +20,8 @@ const NAME_KEY = 'btb-chat-visitor-name'
 const EDGE_URL =
   'https://xcngmshjuqoucdlgikao.supabase.co/functions/v1/website-agent'
 
-const QUICK_ACTIONS = [
-  'Was ist BtMM?',
-  'BtMM kennenlernen',
-  'Kontakt',
-]
+// Schnellfragen: Texte in messages/<locale>/common.json (chat.schnell_1 … chat.schnell_3)
+const QUICK_ACTIONS = ['schnell_1', 'schnell_2', 'schnell_3'] as const
 
 /* ------------------------------------------------------------------ */
 /*  Helpers                                                            */
@@ -57,6 +55,7 @@ function loadName(): string {
 /* ------------------------------------------------------------------ */
 
 export function ChatWidget() {
+  const t = useTranslations('common')
   const [open, setOpen] = useState(false)
   const [minimized, setMinimized] = useState(false)
   const [messages, setMessages] = useState<Message[]>([])
@@ -96,14 +95,14 @@ export function ChatWidget() {
     const timer = setTimeout(() => {
       const greeting: Message = {
         role: 'assistant',
-        text: 'Hallo! Ich bin der BtMM Assistent. Wie kann ich dir helfen?',
+        text: t('chat.begruessung'),
         timestamp: Date.now(),
       }
       setMessages(prev => [...prev, greeting])
       setGreeted(true)
     }, 2000)
     return () => clearTimeout(timer)
-  }, [open, greeted])
+  }, [open, greeted, t])
 
   /* --- Focus input when opening ----------------------------------- */
   useEffect(() => {
@@ -136,7 +135,7 @@ export function ChatWidget() {
         const data = await res.json()
         const reply: Message = {
           role: 'assistant',
-          text: data.antwort ?? data.reply ?? data.message ?? 'Ich konnte leider keine Antwort finden.',
+          text: data.antwort ?? data.reply ?? data.message ?? t('chat.keine_antwort'),
           timestamp: Date.now(),
         }
         setMessages(prev => [...prev, reply])
@@ -145,7 +144,7 @@ export function ChatWidget() {
           ...prev,
           {
             role: 'assistant',
-            text: 'Entschuldigung, es gab ein technisches Problem. Bitte versuche es erneut.',
+            text: t('chat.fehler_technisch'),
             timestamp: Date.now(),
           },
         ])
@@ -155,14 +154,14 @@ export function ChatWidget() {
         ...prev,
         {
           role: 'assistant',
-          text: 'Verbindungsproblem. Bitte versuche es erneut.',
+          text: t('chat.fehler_verbindung'),
           timestamp: Date.now(),
         },
       ])
     } finally {
       setLoading(false)
     }
-  }, [input, loading, visitorName])
+  }, [input, loading, visitorName, t])
 
   const hasUserMessage = messages.some(m => m.role === 'user')
 
@@ -176,7 +175,7 @@ export function ChatWidget() {
       {!open && (
         <button
           onClick={() => setOpen(true)}
-          aria-label="Chat öffnen"
+          aria-label={t('chat.oeffnen')}
           style={{
             position: 'fixed',
             // W1 (Design-Bot 21.11.2026): BtMM-Lila statt BtB-Blau, heller Ring, näher an den Rand
@@ -249,7 +248,7 @@ export function ChatWidget() {
                 flex: 1,
               }}
             >
-              BtMM Assistent
+              {t('chat.titel')}
             </span>
             {/* Online dot */}
             <span
@@ -264,14 +263,14 @@ export function ChatWidget() {
             />
             <button
               onClick={() => setMinimized(!minimized)}
-              aria-label="Minimieren"
+              aria-label={t('chat.minimieren')}
               style={headerBtnStyle}
             >
               <Minus size={16} />
             </button>
             <button
               onClick={() => { setOpen(false); setMinimized(false) }}
-              aria-label="Schließen"
+              aria-label={t('chat.schliessen')}
               style={headerBtnStyle}
             >
               <X size={16} />
@@ -308,7 +307,7 @@ export function ChatWidget() {
                       opacity: 0.7,
                     }}
                   >
-                    Deinen Namen eingeben (optional)
+                    {t('chat.name_eingeben')}
                   </button>
                 )}
 
@@ -316,7 +315,7 @@ export function ChatWidget() {
                   <div style={{ display: 'flex', gap: 6, alignSelf: 'center', marginBottom: 4 }}>
                     <input
                       type="text"
-                      placeholder="Dein Name"
+                      placeholder={t('chat.dein_name')}
                       onKeyDown={e => {
                         if (e.key === 'Enter' && e.currentTarget.value.trim()) {
                           const name = e.currentTarget.value.trim()
@@ -419,7 +418,7 @@ export function ChatWidget() {
                       marginTop: 4,
                     }}
                   >
-                    {QUICK_ACTIONS.map(label => (
+                    {QUICK_ACTIONS.map(k => t(`chat.${k}`)).map(label => (
                       <button
                         key={label}
                         onClick={() => send(label)}
@@ -503,8 +502,8 @@ export function ChatWidget() {
                   onKeyDown={e => e.key === 'Enter' && send()}
                   placeholder={
                     visitorName
-                      ? `Schreibe eine Nachricht, ${visitorName} …`
-                      : 'Schreibe eine Nachricht …'
+                      ? t('chat.nachricht_mit_name', { name: visitorName })
+                      : t('chat.nachricht')
                   }
                   disabled={loading}
                   style={{
@@ -521,7 +520,7 @@ export function ChatWidget() {
                 <button
                   onClick={() => send()}
                   disabled={loading || !input.trim()}
-                  aria-label="Senden"
+                  aria-label={t('actions.senden')}
                   style={{
                     background: '#2a7cab',
                     color: '#fff',

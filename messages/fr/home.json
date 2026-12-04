@@ -67,5 +67,41 @@
         "benefits": "Une personne, une voix ; préavis d'un an pour la fin de l'exercice"
       }
     ]
+  },
+  "start": {
+    "dach": "Coopérative en construction",
+    "h1": "L'économie d'égal à égal",
+    "satz": "Nous partageons les achats, la voiture, les espaces et les outils, et nous gérons ensemble, avec attention plutôt qu'à l'aveugle.",
+    "lernpfad_starten": "Commencer le parcours",
+    "mitmachen": "Participer",
+    "fuerwen": "Pour toutes celles et ceux qui veulent mieux vivre avec moins d'argent et redonner du sens à leur travail : dès trois personnes, départ à Freiburg, horizon le monde entier.",
+    "ki": "Tu préfères d'abord poser des questions ? Notre IA t'explique BtMM.",
+    "neu_denken_titel": "Repenser l'économie",
+    "neu_denken_text": "L'économie d'aujourd'hui est prise dans un cercle : la croissance pour la croissance, le profit comme mesure de toute chose. Back to Meaning Maximization pose la question : qu'est-ce qui changerait si nous mettions le sens, la communauté et la durabilité au centre ?",
+    "anfangen_titel": "Par où veux-tu commencer ?",
+    "anfangen_text": "Les pages essentielles en un coup d'œil : le parcours, ce que tu économises, ce que ça coûte et ce qui reste ouvert.",
+    "traegt_titel": "Une économie qui porte",
+    "traegt_text": "Back to Meaning Maximization est une vision de l'économie qui place les personnes et la communauté au centre.",
+    "saeule_wirtschaft_titel": "Une économie qui a du sens",
+    "saeule_wirtschaft_text": "Une rentabilité au service d'un but plus grand — non pas une fin en soi, mais un moyen.",
+    "saeule_gemeinschaft_titel": "Communauté",
+    "saeule_gemeinschaft_text": "Un réseau de personnes et d'entreprises qui gèrent ensemble et apprennent les unes des autres.",
+    "saeule_nachhaltigkeit_titel": "Durabilité",
+    "saeule_nachhaltigkeit_text": "Une économie qui respecte les ressources et les préserve pour les générations futures.",
+    "netzwerk_titel": "Rejoindre notre réseau",
+    "netzwerk_text": "Back to Meaning Maximization grandit grâce à des personnes comme toi. Que tu sois praticien, entrepreneur ou simplement intéressé, tu peux faire partie d'un système qui allie force économique et dignité humaine. Ensemble, nous créons une alternative — localement et mondialement."
+  },
+  "dokumentenstand": {
+    "titel": "Complément tiré des documents actuels",
+    "details": "Afficher les détails sur l'état des projets",
+    "stand": "État au 24 novembre 2026 · Statuts de la coopérative BtMM prévue (projet) v9.1.4 · Concept v22.69.0",
+    "offen_label": "Encore ouvert :",
+    "offen_text": "Les nouvelles informations sont des projets de travail et de statuts. L'examen juridique, un financement solide et l'essai pratique passent avant tout engagement ferme.",
+    "link_wissen": "Lire les nouveaux thèmes en termes simples (en allemand)",
+    "link_geldfluss": "Vers le diagramme du flux d'argent",
+    "g1_titel": "Trois piliers, une coopérative prévue",
+    "g1_text": "Les documents actuels décrivent une communauté d'usage, des entreprises communes et une propriété commune au sein d'une coopérative enregistrée prévue. Une association supplémentaire comme porteur n'est pas prévue.",
+    "g2_titel": "D'abord tester, ensuite s'engager",
+    "g2_text": "Des commandes payées, un financement fiable et un avis d'expert passent avant toute embauche. Un germe n'est pas encore une forme juridique propre. Qui achète seulement ensemble ou apporte son soutien n'a donc pas à devenir indépendant."
   }
 }

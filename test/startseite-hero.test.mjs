@@ -13,14 +13,53 @@ test('Startseite zuerst: keine Umleitung durch die KI-Tür', () => {
 })
 
 test('Hero beantwortet: Was ist das? Für wen ist das?', () => {
-  const hero = start.slice(start.indexOf('1. HERO'), start.indexOf('Sinnmaximierung: was wir damit meinen'))
-  assert.match(hero, /Genossenschaft im Aufbau/)
-  assert.match(hero, /<h1[^>]*>[\s\S]*?Wirtschaften auf Augenhöhe[\s\S]*?<\/h1>/)
+  // Texte stehen in messages/<locale>/home.json (start.*), damit alle 11 Sprachen sie übersetzt zeigen.
+  const hero = start.slice(start.indexOf('1. HERO'), start.indexOf('INFINITY LOOP'))
+  assert.match(hero, /t\('start\.dach'\)/)
+  assert.match(hero, /<h1[^>]*>[\s\S]*?t\('start\.h1'\)[\s\S]*?<\/h1>/)
   assert.match(hero, /t\('hero\.slogan'\)/)
-  assert.match(hero, /Wir teilen Einkauf, Auto, Raum und Werkzeug/)
-  assert.match(hero, /Für alle, die/)
-  assert.match(hero, /Start in Freiburg, Ziel weltweit/)
-  assert.doesNotMatch(hero, /Genossenschaft in Freiburg/)
+  assert.match(hero, /t\('start\.satz'\)/)
+  assert.match(hero, /t\('start\.fuerwen'\)/)
+  const de = JSON.parse(readFileSync(join(root, 'messages/de/home.json'), 'utf8')).start
+  assert.equal(de.dach, 'Genossenschaft im Aufbau')
+  assert.equal(de.h1, 'Wirtschaften auf Augenhöhe')
+  assert.match(de.satz, /^Wir teilen Einkauf, Auto, Raum und Werkzeug/)
+  assert.match(de.fuerwen, /^Für alle, die/)
+  assert.match(de.fuerwen, /Start in Freiburg, Ziel weltweit/)
+  for (const v of Object.values(de)) assert.doesNotMatch(String(v), /Genossenschaft in Freiburg/)
+  // keine hart codierten deutschen Sätze mehr im Hero
+  assert.doesNotMatch(hero, /Wirtschaften auf Augenhöhe|Genossenschaft im Aufbau|Wir teilen Einkauf/)
+})
+
+test('Startseiten-Texte (start.*, dokumentenstand.*) gibt es in allen 11 Sprachen mit gleichen Schlüsseln', () => {
+  const locs = ['de', 'en', 'fr', 'es', 'pt', 'ru', 'zh', 'ja', 'hi', 'bn', 'ar']
+  const de = JSON.parse(readFileSync(join(root, 'messages/de/home.json'), 'utf8'))
+  for (const loc of locs) {
+    const j = JSON.parse(readFileSync(join(root, 'messages', loc, 'home.json'), 'utf8'))
+    for (const ns of ['start', 'dokumentenstand']) {
+      assert.deepEqual(Object.keys(j[ns]).sort(), Object.keys(de[ns]).sort(), `${loc}: ${ns}`)
+      if (loc !== 'de') assert.notEqual(j[ns].h1 ?? j[ns].titel, de[ns].h1 ?? de[ns].titel, `${loc}: ${ns} noch deutsch`)
+    }
+  }
+})
+
+test('common.json und home.json: gleiche Schlüssel in allen 11 Sprachen; Kopf, Fuß und Bild-Knopf übersetzt', () => {
+  const locs = ['de', 'en', 'fr', 'es', 'pt', 'ru', 'zh', 'ja', 'hi', 'bn', 'ar']
+  const keys = (o, p = '') => Object.entries(o).flatMap(([k, v]) => (v && typeof v === 'object' && !Array.isArray(v) ? keys(v, `${p}${k}.`) : [`${p}${k}`]))
+  for (const ns of ['common', 'home']) {
+    const de = keys(JSON.parse(readFileSync(join(root, 'messages/de', `${ns}.json`), 'utf8'))).sort()
+    for (const loc of locs) {
+      const k = keys(JSON.parse(readFileSync(join(root, 'messages', loc, `${ns}.json`), 'utf8'))).sort()
+      assert.deepEqual(k, de, `${loc}/${ns}.json`)
+    }
+  }
+  const header = readFileSync(join(root, 'components/Header.tsx'), 'utf8')
+  assert.match(header, /href: '\/wissen', label: t\('nav\.wissen'\)/)
+  assert.doesNotMatch(header, /aria-label="[^"]*[äöüÄÖÜß]/)
+  for (const f of ['components/Footer.tsx', 'components/HeroImageLightbox.tsx']) {
+    const src = readFileSync(join(root, f), 'utf8')
+    assert.doesNotMatch(src, /label: '[^']+'|Bild ansehen|Buchungsbedingungen\s*<|locale === 'de' \?/, f)
+  }
 })
 
 test('Infinity Loop steht direkt unter dem Hero', () => {

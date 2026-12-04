@@ -67,5 +67,41 @@
         "benefits": "Eine Person, eine Stimme; Kündigung mit Frist von einem Jahr zum Schluss eines Geschäftsjahres"
       }
     ]
+  },
+  "start": {
+    "dach": "Genossenschaft im Aufbau",
+    "h1": "Wirtschaften auf Augenhöhe",
+    "satz": "Wir teilen Einkauf, Auto, Raum und Werkzeug und wirtschaften gemeinsam, achtsam statt kopflos.",
+    "lernpfad_starten": "Lernpfad starten",
+    "mitmachen": "Mitmachen",
+    "fuerwen": "Für alle, die mit weniger Geld besser leben und ihrer Arbeit wieder Sinn geben wollen: ab drei Leuten, Start in Freiburg, Ziel weltweit.",
+    "ki": "Lieber erst Fragen stellen? Unsere KI erklärt dir BtMM.",
+    "neu_denken_titel": "Wirtschaft neu denken",
+    "neu_denken_text": "Die heutige Wirtschaft ist in einem Zirkel gefangen: Wachstum um des Wachstums willen, Gewinn als Maß aller Dinge. Back to Meaning Maximization fragt: Was wäre anders, wenn wir Bedeutung, Gemeinschaft und Nachhaltigkeit ins Zentrum stellen würden?",
+    "anfangen_titel": "Wo willst du anfangen?",
+    "anfangen_text": "Die wichtigsten Seiten im Überblick: der Lernpfad, was du sparst, was es kostet und was noch offen ist.",
+    "traegt_titel": "Wirtschaft, die trägt",
+    "traegt_text": "Back to Meaning Maximization ist eine Vision von Wirtschaft, die Menschen und Gemeinschaft ins Zentrum stellt.",
+    "saeule_wirtschaft_titel": "Wirtschaft mit Sinn",
+    "saeule_wirtschaft_text": "Profitabilität, die einem höheren Zweck dient — nicht Selbstzweck, sondern Mittel zum Zweck.",
+    "saeule_gemeinschaft_titel": "Gemeinschaft",
+    "saeule_gemeinschaft_text": "Ein Netzwerk von Menschen und Betrieben, die zusammen wirtschaften und voneinander lernen.",
+    "saeule_nachhaltigkeit_titel": "Nachhaltigkeit",
+    "saeule_nachhaltigkeit_text": "Wirtschaft, die Ressourcen respektiert und für zukünftige Generationen bewahrt.",
+    "netzwerk_titel": "Teil unseres Netzwerks werden",
+    "netzwerk_text": "Back to Meaning Maximization wächst durch Menschen wie dich. Als Praktizierender, Unternehmer oder Interessierter kannst du Teil eines Systems sein, das wirtschaftliche Stärke mit menschlicher Würde verbindet. Gemeinsam schaffen wir eine Alternative — lokal und global."
+  },
+  "dokumentenstand": {
+    "titel": "Ergänzung aus den aktuellen Dokumenten",
+    "details": "Details zum Entwurfsstand anzeigen",
+    "stand": "Stand: 24. November 2026 · Satzung der geplanten BtMM eG (Entwurf) v9.1.4 · Konzept v22.69.0",
+    "offen_label": "Noch offen:",
+    "offen_text": "Die neuen Angaben sind Arbeits- und Satzungsentwürfe. Rechtliche Prüfung, tragfähige Finanzierung und praktische Erprobung stehen vor verbindlichen Zusagen.",
+    "link_wissen": "Die neuen Themen verständlich nachlesen",
+    "link_geldfluss": "Zum Geldfluss-Diagramm",
+    "g1_titel": "Drei Säulen, eine geplante eG",
+    "g1_text": "Die aktuellen Dokumente beschreiben Nutzengemeinschaft, Gemeinschaftsbetriebe und Gemeinschaftseigentum innerhalb einer geplanten eingetragenen Genossenschaft. Ein zusätzlicher Verein als Träger ist nicht vorgesehen.",
+    "g2_titel": "Erst erproben, dann verpflichten",
+    "g2_text": "Bezahlte Aufträge, eine verlässliche Finanzierung und fachliche Klärung gehören vor eine Anstellung. Ein Keim ist noch keine eigene Rechtsform. Wer nur gemeinsam einkauft oder unterstützt, muss deshalb nicht selbstständig werden."
   }
 }

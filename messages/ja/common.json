@@ -13,14 +13,28 @@
     "zellen": "セル",
     "presse": "プレス",
     "faq": "FAQ",
-    "login": "ログイン"
+    "login": "ログイン",
+    "wissen": "ナレッジ"
   },
   "footer": {
     "impressum": "サイト運営者情報",
     "datenschutz": "プライバシーポリシー",
     "kontakt": "お問い合わせ",
     "tagline": "支え合う経済。",
-    "copyright": "© {jahr} Back to Meaning Maximization. All rights reserved."
+    "copyright": "© {jahr} Back to Meaning Maximization. All rights reserved.",
+    "ueberblick": "概要",
+    "wirtschaft": "経済",
+    "gemeinschaft": "コミュニティ",
+    "international": "国際",
+    "was_du_sparst": "節約できること",
+    "kosten": "費用",
+    "btmm_kennenlernen": "BtMMを知る",
+    "erfahrungen": "体験談",
+    "gruendung": "設立",
+    "offene_fragen": "未解決の問い",
+    "app_text": "BtMMのデジタルな仕事とコミュニティの場",
+    "app_link": "アプリを知る",
+    "buchungsbedingungen": "予約条件"
   },
   "actions": {
     "mehr_erfahren": "詳しく見る",
@@ -60,5 +74,139 @@
   },
   "hymne": {
     "kiHinweisMusik": "音楽はAIで作成"
+  },
+  "ui": {
+    "sprache_waehlen": "言語を選ぶ",
+    "menue_oeffnen": "メニューを開く",
+    "bild_ansehen": "画像を見る",
+    "bild_vergroessern": "画像を拡大：{alt}",
+    "weiterlesen": "続きを読む",
+    "nur_deutsch": "このページはドイツ語です。",
+    "nur_deutsch_videos": "このページはドイツ語です。動画には英語字幕があります。"
+  },
+  "chat": {
+    "titel": "BtMMアシスタント",
+    "oeffnen": "チャットを開く",
+    "minimieren": "最小化",
+    "schliessen": "閉じる",
+    "begruessung": "こんにちは！BtMMアシスタントです。何かお手伝いできますか？",
+    "keine_antwort": "申し訳ありません、答えが見つかりませんでした。",
+    "fehler_technisch": "申し訳ありません、技術的な問題が起きました。もう一度お試しください。",
+    "fehler_verbindung": "接続に問題があります。もう一度お試しください。",
+    "name_eingeben": "名前を入力（任意）",
+    "dein_name": "お名前",
+    "nachricht": "メッセージを入力 …",
+    "nachricht_mit_name": "{name}さん、メッセージを入力 …",
+    "schnell_1": "BtMMとは？",
+    "schnell_2": "BtMMを知る",
+    "schnell_3": "お問い合わせ"
+  },
+  "seiten": {
+    "start": {
+      "kurz": "トップ",
+      "beschreibung": "BtMM – Back to Meaning Maximization。利益より意味が重んじられる経済。スタートは Freiburg、目指すのは世界。3人から小さく始められ、出資は不要です。"
+    },
+    "wasDuSparst": {
+      "kurz": "節約できること",
+      "beschreibung": "一緒に買い物をし、車を共有すると得になる？BtMMの計算ツールの例：3人で月に約240ユーロ。計算であって、約束ではありません。"
+    },
+    "kosten": {
+      "kurz": "費用",
+      "beschreibung": "BtMMの組合出資金はいくら？出資も前払いも不要です。予定している協同組合の設立後に初めて100ユーロの出資金、希望すれば10ユーロからの分割も可能です。BtMMはまだ設立されておらず、現在は加入できません。"
+    },
+    "offeneFragen": {
+      "kurz": "未解決の問い",
+      "beschreibung": "正直に、まだ決まっていないこと：初期の責任、出資金の払い戻し、年金と賃金。より多くの人が加わる前に、BtMMが専門家と確認していることです。"
+    },
+    "backToBalance": {
+      "kurz": "Back to Balance",
+      "beschreibung": "Back to Balance：BtMMの一部としての Freiburg のボディワーク。流れ、連絡先、協同組合との関わり。治癒を約束するものではありません。"
+    },
+    "faq": {
+      "kurz": "よくある質問",
+      "beschreibung": "BtMMについての短い答え：責任、出資金と脱退、BtMM-Coin、18歳からの参加、まだ決まっていないこと。"
+    },
+    "mitmachen": {
+      "kurz": "参加する",
+      "beschreibung": "Freiburg で BtMM に参加する：オープンな夕べに来るか、参加したいと私たちに書いてください。出資も前払いも不要です。現在は加入できません。"
+    },
+    "wissen": {
+      "kurz": "ナレッジ",
+      "beschreibung": "BtMMのガイド：協同組合の設立、共同購入、車や道具の共有、共同での暮らし、そして用語集。"
+    },
+    "app": {
+      "kurz": "アプリ",
+      "beschreibung": "BtMMアプリは、予定している協同組合BtMMのデジタルな仕事とコミュニティの場です。コミュニティ、ナレッジ、15のツールと運営、11言語に対応。ログインは app.b-t-m-m.com、新しいアカウントには必ずアクセスコードが必要です。"
+    },
+    "glossar": {
+      "kurz": "用語集",
+      "beschreibung": "セル、出資金、予定している協同組合、BtMM-Coin：BtMMの主要な用語を短く説明。予定しているBtMM協同組合の定款（草案 v9.1.4）に基づきます。"
+    },
+    "ueberSamjo": {
+      "kurz": "Samjoについて",
+      "beschreibung": "Samjo、Back to Meaning Maximization の発起人：黒い森のふもとの Happy Farm で育った職人で、自分の診断についても率直に語ります。BtMMのアイデアが生まれた経緯。"
+    },
+    "lernpfad": {
+      "kurz": "学びの道",
+      "beschreibung": "例つきの短い動画9本：共有、設立、同じ時給、余剰、コイン、共に決めること、結果、働けないとき。BtMMはまだ設立されていません。"
+    },
+    "rechner": {
+      "kurz": "計算ツール",
+      "beschreibung": "BtMMの計算ツールはすべてExcelファイルでダウンロードできます：それぞれ何を計算し、どう使うか。前提が未確定のモデル計算で、約束ではありません。BtMMはまだ設立されていません。"
+    }
+  },
+  "kopf": {
+    "mitmachen": {
+      "titel": "参加する",
+      "unterzeile": "スタートは Freiburg：最初の3人を探しています。出資も前払いも不要です。"
+    },
+    "faq": {
+      "titel": "よくある質問",
+      "unterzeile": "短い答えと、まだ決まっていないことへの正直な説明。"
+    },
+    "kosten": {
+      "titel": "あなたにかかる費用と、かからないもの",
+      "unterzeile": "出資も前払いも不要です。出資金は協同組合ができてからです。"
+    },
+    "wasDuSparst": {
+      "titel": "節約できること",
+      "unterzeile": "一緒に買い物をし、車を共有すると得になる？計算例です。あくまで計算であることを明記しています。"
+    },
+    "offeneFragen": {
+      "titel": "まだ決まっていないこと",
+      "unterzeile": "まだはっきりしていないことを正直にお伝えします。より多くの人が加わる前に、専門家と確認します。"
+    },
+    "wissen": {
+      "titel": "ナレッジ",
+      "unterzeile": "協同組合、共有、コミュニティについてのガイド。このコーナーは増えていきます。"
+    },
+    "lernpfad": {
+      "titel": "学びの道",
+      "unterzeile": "最初のひと言から最も難しいルールまで、9つのステップで"
+    },
+    "ueberSamjo": {
+      "titel": "Samjoについて",
+      "unterzeile": "Back to Meaning Maximization の発起人"
+    },
+    "geldfluss": {
+      "titel": "BtMMのお金の流れ",
+      "unterzeile": "お金はどこへ流れる？主なステップ、割合、積立をひと目で。"
+    },
+    "glossar": {
+      "titel": "用語集",
+      "unterzeile": "BtMMの主要な用語。予定しているBtMM協同組合の定款（草案 v9.1.4、2026年11月24日時点）に基づきます。まだ決議されておらず、変わることがあります。BtMMはまだ設立されていません。"
+    },
+    "dokumente": {
+      "titel": "資料",
+      "unterzeile": "{anzahl}件の資料をPDFで閲覧・ダウンロードできます（ドイツ語）。すべて草案であり、法律や税務の助言ではありません。"
+    }
+  },
+  "lernvideo": {
+    "dach": "学びの道 · ステップ {nr} / {n}",
+    "titel_fremd": "1分で（ドイツ語、英語字幕）",
+    "beispiel": "例を読む（ドイツ語）",
+    "weiter": "次のステップ",
+    "alle": "すべてのステップ",
+    "ki_hinweis": "AIで作成：Johannes-Samuel Gartzke のアバター。英語字幕。"
   }
 }

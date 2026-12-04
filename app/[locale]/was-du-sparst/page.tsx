@@ -20,11 +20,12 @@ const BEISPIELE = [
 export default async function Seite({ params: { locale } }: P) {
   setRequestLocale(locale)
   const tHero = await getTranslations('heroBilder')
+  const tk = await getTranslations({ locale, namespace: 'common' })
   return (
     <SeitenRahmen>
       <JsonLd daten={[ORGANISATION_LD, breadcrumbLd(['start', 'wasDuSparst'], locale),
         { '@type': 'WebPage', name: SEITEN.wasDuSparst.titel, url: absUrl('wasDuSparst', locale), description: SEITEN.wasDuSparst.beschreibung }]} />
-      <SeitenKopf titel="Was du sparst" unterzeile="Lohnt sich gemeinsames Einkaufen und Autoteilen? Rechenbeispiele – ehrlich als Rechnung gekennzeichnet."
+      <SeitenKopf titel={tk('kopf.wasDuSparst.titel')} unterzeile={tk('kopf.wasDuSparst.unterzeile')}
         bild={HERO.h08} bildAlt={tHero('h08')} />
       <div className="btmm-inhalt">
         <Abschnitt titel="Mehr Geld im Monat, laut Rechnung">

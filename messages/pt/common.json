@@ -13,14 +13,28 @@
     "zellen": "Células",
     "presse": "Imprensa",
     "faq": "FAQ",
-    "login": "Login"
+    "login": "Login",
+    "wissen": "Saber"
   },
   "footer": {
     "impressum": "Aviso Legal",
     "datenschutz": "Proteção de Dados",
     "kontakt": "Contacto",
     "tagline": "Economia que sustenta.",
-    "copyright": "© {jahr} Back to Meaning Maximization. Todos os direitos reservados."
+    "copyright": "© {jahr} Back to Meaning Maximization. Todos os direitos reservados.",
+    "ueberblick": "Visão geral",
+    "wirtschaft": "Economia",
+    "gemeinschaft": "Comunidade",
+    "international": "Internacional",
+    "was_du_sparst": "O que você economiza",
+    "kosten": "Custos",
+    "btmm_kennenlernen": "Conhecer o BtMM",
+    "erfahrungen": "Experiências",
+    "gruendung": "Fundação",
+    "offene_fragen": "Perguntas em aberto",
+    "app_text": "O espaço digital de trabalho e comunidade do BtMM",
+    "app_link": "Conhecer o app",
+    "buchungsbedingungen": "Condições de reserva"
   },
   "actions": {
     "mehr_erfahren": "Saiba mais",
@@ -60,5 +74,139 @@
   },
   "hymne": {
     "kiHinweisMusik": "Música criada com IA"
+  },
+  "ui": {
+    "sprache_waehlen": "Escolher idioma",
+    "menue_oeffnen": "Abrir menu",
+    "bild_ansehen": "Ver imagem",
+    "bild_vergroessern": "Ampliar imagem: {alt}",
+    "weiterlesen": "Continuar lendo",
+    "nur_deutsch": "Esta página está em alemão.",
+    "nur_deutsch_videos": "Esta página está em alemão. Os vídeos têm legendas em inglês."
+  },
+  "chat": {
+    "titel": "Assistente do BtMM",
+    "oeffnen": "Abrir chat",
+    "minimieren": "Minimizar",
+    "schliessen": "Fechar",
+    "begruessung": "Olá! Sou o assistente do BtMM. Como posso ajudar?",
+    "keine_antwort": "Desculpe, não encontrei uma resposta.",
+    "fehler_technisch": "Desculpe, houve um problema técnico. Tente novamente.",
+    "fehler_verbindung": "Problema de conexão. Tente novamente.",
+    "name_eingeben": "Digite seu nome (opcional)",
+    "dein_name": "Seu nome",
+    "nachricht": "Escreva uma mensagem …",
+    "nachricht_mit_name": "Escreva uma mensagem, {name} …",
+    "schnell_1": "O que é o BtMM?",
+    "schnell_2": "Conhecer o BtMM",
+    "schnell_3": "Contato"
+  },
+  "seiten": {
+    "start": {
+      "kurz": "Início",
+      "beschreibung": "BtMM – Back to Meaning Maximization. Uma economia em que o sentido conta mais do que o lucro. Começo em Freiburg, destino o mundo inteiro. Começar pequeno a partir de 3 pessoas, sem investimento."
+    },
+    "wasDuSparst": {
+      "kurz": "O que você economiza",
+      "beschreibung": "Vale a pena comprar juntos e partilhar o carro? Exemplos da calculadora do BtMM: cerca de 240 € por mês a três – um cálculo, não uma promessa."
+    },
+    "kosten": {
+      "kurz": "Custos",
+      "beschreibung": "Quanto custa uma quota na cooperativa BtMM? Sem investimento, sem pagamento antecipado. Só depois da fundação da cooperativa planejada: uma quota de 100 €, em parcelas a partir de 10 € se quiser. O BtMM ainda não foi fundado; por enquanto não é possível ser membro."
+    },
+    "offeneFragen": {
+      "kurz": "Perguntas em aberto",
+      "beschreibung": "Em aberto, com honestidade: responsabilidade no início, devolução da quota, aposentadoria e salário. O que o BtMM ainda esclarece com especialistas antes que mais pessoas entrem."
+    },
+    "backToBalance": {
+      "kurz": "Back to Balance",
+      "beschreibung": "Back to Balance: trabalho corporal em Freiburg como parte do BtMM. Como funciona, contato e como a oferta pertence à cooperativa – sem promessas de cura."
+    },
+    "faq": {
+      "kurz": "Perguntas frequentes",
+      "beschreibung": "Respostas curtas sobre o BtMM: responsabilidade, quota e saída, BtMM-Coin, participar a partir dos 18 anos e o que ainda está em aberto."
+    },
+    "mitmachen": {
+      "kurz": "Participar",
+      "beschreibung": "Participar do BtMM em Freiburg: venha a uma noite aberta ou escreva para nós dizendo que quer participar. Sem investimento, sem pagamento antecipado. Por enquanto não é possível ser membro."
+    },
+    "wissen": {
+      "kurz": "Saber",
+      "beschreibung": "Guias do BtMM: fundar uma cooperativa, comprar juntos, partilhar carro e ferramentas, morar em comunidade e um glossário de termos."
+    },
+    "app": {
+      "kurz": "App",
+      "beschreibung": "O app do BtMM é o espaço digital de trabalho e comunidade da cooperativa planejada BtMM. Comunidade, saber, 15 ferramentas e gestão, em 11 idiomas. Login em app.b-t-m-m.com; contas novas sempre precisam de um código de acesso."
+    },
+    "glossar": {
+      "kurz": "Glossário",
+      "beschreibung": "Célula, quota, cooperativa planejada e BtMM-Coin: os termos principais do BtMM explicados em poucas palavras, segundo o estatuto da cooperativa BtMM planejada (rascunho v9.1.4)."
+    },
+    "ueberSamjo": {
+      "kurz": "Sobre Samjo",
+      "beschreibung": "Samjo, idealizador do Back to Meaning Maximization: cresceu na Happy Farm junto à Floresta Negra, artesão, aberto sobre o seu diagnóstico. Como surgiu a ideia do BtMM."
+    },
+    "lernpfad": {
+      "kurz": "Trilha de aprendizagem",
+      "beschreibung": "Nove vídeos curtos com exemplos: partilhar, fundar, mesmo salário por hora, excedente, coins, decidir juntos, consequências e ausência. O BtMM ainda não foi fundado."
+    },
+    "rechner": {
+      "kurz": "Calculadoras",
+      "beschreibung": "Todas as calculadoras do BtMM em Excel para baixar: o que cada uma calcula e como usá-la. Cálculos modelo com premissas em aberto, não uma promessa. O BtMM ainda não foi fundado."
+    }
+  },
+  "kopf": {
+    "mitmachen": {
+      "titel": "Participar",
+      "unterzeile": "Começo em Freiburg: procuramos as três primeiras pessoas. Sem investimento, sem pagamento antecipado."
+    },
+    "faq": {
+      "titel": "Perguntas frequentes",
+      "unterzeile": "Respostas curtas – e honestas sobre o que ainda está em aberto."
+    },
+    "kosten": {
+      "titel": "Quanto custa para você – e o que não custa?",
+      "unterzeile": "Sem investimento, sem pagamento antecipado. A quota só vem com a cooperativa."
+    },
+    "wasDuSparst": {
+      "titel": "O que você economiza",
+      "unterzeile": "Vale a pena comprar juntos e partilhar o carro? Exemplos de cálculo – honestamente marcados como cálculos."
+    },
+    "offeneFragen": {
+      "titel": "O que ainda está em aberto",
+      "unterzeile": "Dizemos com honestidade o que ainda não está esclarecido. Esclarecemos isso com especialistas antes que mais pessoas entrem."
+    },
+    "wissen": {
+      "titel": "Saber",
+      "unterzeile": "Guias sobre cooperativa, partilha e comunidade. Esta seção está crescendo."
+    },
+    "lernpfad": {
+      "titel": "Trilha de aprendizagem",
+      "unterzeile": "Em nove passos, da primeira frase às regras mais difíceis"
+    },
+    "ueberSamjo": {
+      "titel": "Sobre Samjo",
+      "unterzeile": "Idealizador do Back to Meaning Maximization"
+    },
+    "geldfluss": {
+      "titel": "O fluxo de dinheiro do BtMM",
+      "unterzeile": "Para onde vai o dinheiro? Os principais passos, percentagens e fundos num relance."
+    },
+    "glossar": {
+      "titel": "Glossário",
+      "unterzeile": "Os termos principais do BtMM, segundo o estatuto da cooperativa BtMM planejada (rascunho v9.1.4, versão de 24 de novembro de 2026). Ainda não aprovado, pode mudar. O BtMM ainda não foi fundado."
+    },
+    "dokumente": {
+      "titel": "Documentos",
+      "unterzeile": "{anzahl} documentos em PDF para ler e baixar (em alemão). Todos são rascunhos, não aconselhamento jurídico ou fiscal."
+    }
+  },
+  "lernvideo": {
+    "dach": "Trilha de aprendizagem · passo {nr} de {n}",
+    "titel_fremd": "Em um minuto (em alemão, legendas em inglês)",
+    "beispiel": "Ler o exemplo (em alemão)",
+    "weiter": "Próximo passo",
+    "alle": "Todos os passos",
+    "ki_hinweis": "Criado com IA: avatar de Johannes-Samuel Gartzke. Legendas em inglês."
   }
 }

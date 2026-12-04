@@ -13,11 +13,12 @@ export function generateMetadata({ params }: P): Metadata { return seitenMeta('m
 export default async function Seite({ params: { locale } }: P) {
   setRequestLocale(locale)
   const tHero = await getTranslations('heroBilder')
+  const tk = await getTranslations({ locale, namespace: 'common' })
   return (
     <SeitenRahmen>
       <JsonLd daten={[ORGANISATION_LD, breadcrumbLd(['start', 'mitmachen'], locale),
         { '@type': 'ContactPage', name: SEITEN.mitmachen.titel, url: absUrl('mitmachen', locale), description: SEITEN.mitmachen.beschreibung }]} />
-      <SeitenKopf titel="Mitmachen" unterzeile="Start in Freiburg: Wir suchen die ersten drei. Kein Investment, keine Vorkasse."
+      <SeitenKopf titel={tk('kopf.mitmachen.titel')} unterzeile={tk('kopf.mitmachen.unterzeile')}
         bild={HERO.h14} bildAlt={tHero('h14')} />
       <div className="btmm-inhalt">
         <Abschnitt titel="Hör rein">

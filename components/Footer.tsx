@@ -62,10 +62,10 @@ export function Footer() {
             </h4>
             <nav style={{ display: 'flex', flexDirection: 'column', gap: '0.4rem' }}>
               {[
-                { href: '/konzept', label: 'Überblick' },
-                { href: '/konzept/wirtschaft', label: 'Wirtschaft' },
-                { href: '/konzept/gemeinschaft', label: 'Gemeinschaft' },
-                { href: '/konzept/international', label: 'International' },
+                { href: '/konzept', label: t('footer.ueberblick') },
+                { href: '/konzept/wirtschaft', label: t('footer.wirtschaft') },
+                { href: '/konzept/gemeinschaft', label: t('footer.gemeinschaft') },
+                { href: '/konzept/international', label: t('footer.international') },
               ].map((item) => (
                 <Link
                   key={item.href}
@@ -91,9 +91,9 @@ export function Footer() {
             </h4>
             <nav style={{ display: 'flex', flexDirection: 'column', gap: '0.4rem' }}>
               {[
-                { href: '/angebote', label: 'Überblick' },
-                { href: '/was-du-sparst', label: 'Was du sparst' },
-                { href: '/kosten', label: 'Kosten' },
+                { href: '/angebote', label: t('footer.ueberblick') },
+                { href: '/was-du-sparst', label: t('footer.was_du_sparst') },
+                { href: '/kosten', label: t('footer.kosten') },
               ].map((item) => (
                 <Link
                   key={item.href}
@@ -115,20 +115,20 @@ export function Footer() {
               color: 'var(--btb-oliv)',
               marginBottom: '0.75rem',
             }}>
-              Mitmachen
+              {t('nav.mitmachen')}
             </h4>
             <nav style={{ display: 'flex', flexDirection: 'column', gap: '0.4rem' }}>
               {[
-                { href: '/mitmachen', label: 'BtMM kennenlernen' },
-                { href: '/ueber-samjo', label: 'Über Samjo' },
-                { href: '/erfahrungen', label: 'Erfahrungen' },
-                { href: '/gruendung', label: 'Gründung' },
-                { href: '/offene-fragen', label: 'Offene Fragen' },
-                { href: '/zellen', label: 'Zellen' },
-                { href: '/faq', label: 'FAQ' },
-                { href: '/dokumente', label: 'Dokumente' },
-                { href: '/rechner', label: 'Rechner' },
-                { href: '/lernpfad', label: 'Lernpfad' },
+                { href: '/mitmachen', label: t('footer.btmm_kennenlernen') },
+                { href: '/ueber-samjo', label: t('nav.ueberSamjo') },
+                { href: '/erfahrungen', label: t('footer.erfahrungen') },
+                { href: '/gruendung', label: t('footer.gruendung') },
+                { href: '/offene-fragen', label: t('footer.offene_fragen') },
+                { href: '/zellen', label: t('nav.zellen') },
+                { href: '/faq', label: t('nav.faq') },
+                { href: '/dokumente', label: t('nav.dokumente') },
+                { href: '/rechner', label: t('nav.rechner') },
+                { href: '/lernpfad', label: t('nav.lernpfad') },
               ].map((item) => (
                 <Link
                   key={item.href}
@@ -150,10 +150,10 @@ export function Footer() {
               color: 'var(--btb-oliv)',
               marginBottom: '0.75rem',
             }}>
-              App
+              {t('nav.app')}
             </h4>
             <p style={{ fontSize: '0.875rem', opacity: 0.7, marginBottom: '0.75rem', lineHeight: 1.5 }}>
-              {locale === 'de' ? 'Der digitale Arbeits- und Gemeinschaftsraum von BtMM' : 'The digital workspace and community space of BtMM'}
+              {t('footer.app_text')}
             </p>
             <Link
               href={l('/app')}
@@ -163,7 +163,7 @@ export function Footer() {
               }}
               className="hover:opacity-100"
             >
-              {locale === 'de' ? 'Die App kennenlernen' : 'Discover the app'}
+              {t('footer.app_link')}
             </Link>
             <a
               href="https://app.b-t-m-m.com"
@@ -203,7 +203,7 @@ export function Footer() {
             </Link>
             <Link href={l('/buchungsbedingungen')} style={{ color: 'var(--btb-creme)', fontSize: '0.8rem', opacity: 0.6, textDecoration: 'none' }}
               className="hover:opacity-100">
-              Buchungsbedingungen
+              {t('footer.buchungsbedingungen')}
             </Link>
           </div>
         </div>

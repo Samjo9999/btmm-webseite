@@ -15,12 +15,13 @@ export function generateMetadata({ params }: P): Metadata { return seitenMeta('w
 export default async function Seite({ params: { locale } }: P) {
   setRequestLocale(locale)
   const tHero = await getTranslations('heroBilder')
+  const tk = await getTranslations({ locale, namespace: 'common' })
   return (
     <SeitenRahmen>
       <JsonLd daten={[ORGANISATION_LD, breadcrumbLd(['start', 'wissen'], locale),
         { '@type': 'CollectionPage', name: SEITEN.wissen.titel, url: absUrl('wissen', locale),
           hasPart: RATGEBER.filter((r) => r.status === 'online').map((r) => ({ '@type': 'WebPage', name: r.titel, url: `${absUrl('wissen', locale)}/${r.slug}` })) }]} />
-      <SeitenKopf titel="Wissen" unterzeile="Ratgeber rund um Genossenschaft, Teilen und Gemeinschaft. Der Bereich wächst."
+      <SeitenKopf titel={tk('kopf.wissen.titel')} unterzeile={tk('kopf.wissen.unterzeile')}
         bild={HERO.h16} bildAlt={tHero('h16')} />
       <div className="btmm-inhalt">
 {/* BTMM-ADD-WISSEN-THEMEN-START */}

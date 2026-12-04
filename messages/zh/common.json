@@ -13,14 +13,28 @@
     "zellen": "细胞组",
     "presse": "新闻",
     "faq": "常见问题",
-    "login": "登录"
+    "login": "登录",
+    "wissen": "知识"
   },
   "footer": {
     "impressum": "法律声明",
     "datenschutz": "隐私政策",
     "kontakt": "联系我们",
     "tagline": "承载人心的经济。",
-    "copyright": "© {jahr} Back to Meaning Maximization。保留所有权利。"
+    "copyright": "© {jahr} Back to Meaning Maximization。保留所有权利。",
+    "ueberblick": "概览",
+    "wirtschaft": "经济",
+    "gemeinschaft": "共同体",
+    "international": "国际",
+    "was_du_sparst": "你能省下什么",
+    "kosten": "费用",
+    "btmm_kennenlernen": "了解 BtMM",
+    "erfahrungen": "经验分享",
+    "gruendung": "创立",
+    "offene_fragen": "未决问题",
+    "app_text": "BtMM 的数字工作与社区空间",
+    "app_link": "了解应用",
+    "buchungsbedingungen": "预约条款"
   },
   "actions": {
     "mehr_erfahren": "了解更多",
@@ -60,5 +74,139 @@
   },
   "hymne": {
     "kiHinweisMusik": "音乐由人工智能制作"
+  },
+  "ui": {
+    "sprache_waehlen": "选择语言",
+    "menue_oeffnen": "打开菜单",
+    "bild_ansehen": "查看图片",
+    "bild_vergroessern": "放大图片：{alt}",
+    "weiterlesen": "继续阅读",
+    "nur_deutsch": "本页为德语。",
+    "nur_deutsch_videos": "本页为德语。视频带有英文字幕。"
+  },
+  "chat": {
+    "titel": "BtMM 助手",
+    "oeffnen": "打开聊天",
+    "minimieren": "最小化",
+    "schliessen": "关闭",
+    "begruessung": "你好！我是 BtMM 助手。有什么可以帮你的？",
+    "keine_antwort": "抱歉，我没有找到答案。",
+    "fehler_technisch": "抱歉，出现了技术问题。请再试一次。",
+    "fehler_verbindung": "连接出现问题。请再试一次。",
+    "name_eingeben": "输入你的名字（可选）",
+    "dein_name": "你的名字",
+    "nachricht": "写一条消息 …",
+    "nachricht_mit_name": "{name}，写一条消息 …",
+    "schnell_1": "BtMM 是什么？",
+    "schnell_2": "了解 BtMM",
+    "schnell_3": "联系"
+  },
+  "seiten": {
+    "start": {
+      "kurz": "首页",
+      "beschreibung": "BtMM – Back to Meaning Maximization。一种意义重于利润的经济。始于 Freiburg，面向全世界。从 3 个人起步，无需投资。"
+    },
+    "wasDuSparst": {
+      "kurz": "你能省下什么",
+      "beschreibung": "一起采购、共享汽车划算吗？来自 BtMM 计算器的示例：三人每月约 240 欧元——这是计算，不是承诺。"
+    },
+    "kosten": {
+      "kurz": "费用",
+      "beschreibung": "BtMM 合作社的一份股金是多少？无需投资，无需预付。只有在计划中的合作社成立之后：股金 100 欧元，可按需从 10 欧元起分期支付。BtMM 尚未成立，目前无法成为成员。"
+    },
+    "offeneFragen": {
+      "kurz": "未决问题",
+      "beschreibung": "坦诚说明尚未解决的问题：起步阶段的责任、股金退还、养老金和工资。在更多人加入之前，BtMM 仍在与专业人士澄清这些问题。"
+    },
+    "backToBalance": {
+      "kurz": "Back to Balance",
+      "beschreibung": "Back to Balance：Freiburg 的身体工作，属于 BtMM 的一部分。流程、联系方式以及它与合作社的关系——不作任何治愈承诺。"
+    },
+    "faq": {
+      "kurz": "常见问题",
+      "beschreibung": "关于 BtMM 的简短回答：责任、股金与退出、BtMM-Coin、18 岁起可参与，以及仍未解决的问题。"
+    },
+    "mitmachen": {
+      "kurz": "参与",
+      "beschreibung": "在 Freiburg 参与 BtMM：来参加开放之夜，或写信告诉我们你想加入。无需投资，无需预付。目前无法成为成员。"
+    },
+    "wissen": {
+      "kurz": "知识",
+      "beschreibung": "BtMM 指南：创立合作社、共同采购、共享汽车和工具、共同居住，以及术语表。"
+    },
+    "app": {
+      "kurz": "应用",
+      "beschreibung": "BtMM 应用是计划中的合作社 BtMM 的数字工作与社区空间。社区、知识、15 个工具和运营，支持 11 种语言。登录地址 app.b-t-m-m.com；新账户始终需要访问码。"
+    },
+    "glossar": {
+      "kurz": "术语表",
+      "beschreibung": "小组、股金、计划中的合作社和 BtMM-Coin：简要解释 BtMM 最重要的术语，依据计划中的 BtMM 合作社章程（草案 v9.1.4）。"
+    },
+    "ueberSamjo": {
+      "kurz": "关于 Samjo",
+      "beschreibung": "Samjo，Back to Meaning Maximization 的发起人：在黑森林边的 Happy Farm 长大，手艺人，坦然谈及自己的诊断。BtMM 的想法是如何产生的。"
+    },
+    "lernpfad": {
+      "kurz": "学习路径",
+      "beschreibung": "九个带示例的短视频：共享、创立、同等时薪、盈余、Coins、共同决策、后果和缺勤。BtMM 尚未成立。"
+    },
+    "rechner": {
+      "kurz": "计算器",
+      "beschreibung": "所有 BtMM 计算器均可下载为 Excel 文件：每个计算器算什么、怎么用。基于开放假设的模型计算，不是承诺。BtMM 尚未成立。"
+    }
+  },
+  "kopf": {
+    "mitmachen": {
+      "titel": "参与",
+      "unterzeile": "始于 Freiburg：我们在寻找最初的三个人。无需投资，无需预付。"
+    },
+    "faq": {
+      "titel": "常见问题",
+      "unterzeile": "简短的回答——并坦诚说明哪些问题仍未解决。"
+    },
+    "kosten": {
+      "titel": "你需要付出什么——不需要付出什么？",
+      "unterzeile": "无需投资，无需预付。股金要等合作社成立后才有。"
+    },
+    "wasDuSparst": {
+      "titel": "你能省下什么",
+      "unterzeile": "一起采购、共享汽车划算吗？计算示例——如实标注为计算。"
+    },
+    "offeneFragen": {
+      "titel": "仍未解决的问题",
+      "unterzeile": "我们坦诚说明尚未澄清的事项。在更多人加入之前，我们会与专业人士把它们弄清楚。"
+    },
+    "wissen": {
+      "titel": "知识",
+      "unterzeile": "关于合作社、共享和共同体的指南。本栏目正在扩充。"
+    },
+    "lernpfad": {
+      "titel": "学习路径",
+      "unterzeile": "九个步骤：从第一句话到最难的规则"
+    },
+    "ueberSamjo": {
+      "titel": "关于 Samjo",
+      "unterzeile": "Back to Meaning Maximization 的发起人"
+    },
+    "geldfluss": {
+      "titel": "BtMM 的资金流向",
+      "unterzeile": "钱流向哪里？一览主要步骤、百分比和资金池。"
+    },
+    "glossar": {
+      "titel": "术语表",
+      "unterzeile": "BtMM 最重要的术语，依据计划中的 BtMM 合作社章程（草案 v9.1.4，截至 2026 年 11 月 24 日）。尚未通过，可能会变。BtMM 尚未成立。"
+    },
+    "dokumente": {
+      "titel": "文件",
+      "unterzeile": "{anzahl} 份 PDF 文件，可阅读和下载（德语）。全部为草案，不构成法律或税务建议。"
+    }
+  },
+  "lernvideo": {
+    "dach": "学习路径 · 第 {nr} 步，共 {n} 步",
+    "titel_fremd": "一分钟了解（德语，英文字幕）",
+    "beispiel": "阅读示例（德语）",
+    "weiter": "下一步",
+    "alle": "全部步骤",
+    "ki_hinweis": "由 AI 制作：Johannes-Samuel Gartzke 的虚拟形象。英文字幕。"
   }
 }

@@ -14,11 +14,12 @@ export function generateMetadata({ params }: P): Metadata { return seitenMeta('k
 export default async function Seite({ params: { locale } }: P) {
   setRequestLocale(locale)
   const tHero = await getTranslations('heroBilder')
+  const tk = await getTranslations({ locale, namespace: 'common' })
   return (
     <SeitenRahmen>
       <JsonLd daten={[ORGANISATION_LD, breadcrumbLd(['start', 'kosten'], locale),
         { '@type': 'WebPage', name: SEITEN.kosten.titel, url: absUrl('kosten', locale), description: SEITEN.kosten.beschreibung }]} />
-      <SeitenKopf titel="Was kostet es dich – und was nicht?" unterzeile="Kein Investment, keine Vorkasse. Der Anteil kommt erst mit der Genossenschaft."
+      <SeitenKopf titel={tk('kopf.kosten.titel')} unterzeile={tk('kopf.kosten.unterzeile')}
         bild={HERO.h08} bildAlt={tHero('h08')} />
       <div className="btmm-inhalt">
 {/* BTMM-ADD-KOSTEN-STAND-START */}

@@ -9,27 +9,24 @@ const intl = createMiddleware({
   defaultLocale,
   localePrefix: 'always',
   localeDetection: false,
-  // Keine automatischen Link-Alternates für alle 11 Locales:
-  // nur Deutsch ist vollständig übersetzt.
+  // Link-Alternates setzen wir unten selbst (alle 11 Sprachen + x-default auf Deutsch).
   alternateLinks: false,
 })
 
 const LOCALE_RE = new RegExp(`^/(${locales.join('|')})(?=/|$)`)
 
-function deUrl(pathname: string) {
-  const dePath = LOCALE_RE.test(pathname) ? pathname.replace(LOCALE_RE, '/de') : `/de${pathname}`
-  return `${SITE_URL}${dePath}`
+function hreflangHeader(pathname: string) {
+  const rest = LOCALE_RE.test(pathname) ? pathname.replace(LOCALE_RE, '') : pathname
+  const teile = locales.map((lang) => `<${SITE_URL}/${lang}${rest}>; rel="alternate"; hreflang="${lang}"`)
+  teile.push(`<${SITE_URL}/de${rest}>; rel="alternate"; hreflang="x-default"`)
+  return teile.join(', ')
 }
 
 export default function middleware(req: NextRequest) {
   const res = intl(req)
-  // Ehrliches hreflang nur setzen, wenn die Antwort keine Weiterleitung ist.
+  // hreflang nur setzen, wenn die Antwort keine Weiterleitung ist.
   if (!res.headers.has('location') && LOCALE_RE.test(req.nextUrl.pathname)) {
-    const url = deUrl(req.nextUrl.pathname)
-    res.headers.set(
-      'Link',
-      `<${url}>; rel="alternate"; hreflang="de", <${url}>; rel="alternate"; hreflang="x-default"`,
-    )
+    res.headers.set('Link', hreflangHeader(req.nextUrl.pathname))
   }
   // Vorschau-/Preview-Hosts (z. B. vorschau.b-t-m-m.com) nicht indexieren.
   if (!istProdHost(req.headers.get('x-forwarded-host') ?? req.headers.get('host'))) {

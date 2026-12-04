@@ -54,21 +54,23 @@ test('Sitemap liefert gültiges urlset-XML mit HTTP-200-tauglichen DE-URLs', () 
   assert.equal(xml.includes('<url>'), true)
 })
 
-test('Sitemap-hreflang nennt nur de und x-default, keine 11 Sprachen', () => {
+const ALLE_SPRACHEN = ['de', 'en', 'zh', 'es', 'hi', 'ar', 'bn', 'pt', 'ru', 'ja', 'fr']
+
+test('Sitemap-hreflang nennt alle 11 Sprachen plus x-default (auf Deutsch)', () => {
   const liste = eintraege()
   const xml = sitemapAlsXml(liste)
   for (const e of liste) {
     if (!e.alternates) continue
     const sprachen = Object.keys(e.alternates.languages)
-    assert.deepEqual(sprachen.sort(), ['de', 'x-default'])
+    assert.deepEqual(sprachen.sort(), [...ALLE_SPRACHEN, 'x-default'].sort())
     assert.equal(e.alternates.languages.de, e.url)
     assert.equal(e.alternates.languages['x-default'], e.url)
+    for (const lang of ALLE_SPRACHEN) {
+      assert.equal(e.alternates.languages[lang], e.url.replace(`${SITE_URL}/de`, `${SITE_URL}/${lang}`))
+    }
   }
-  assert.match(xml, /hreflang="de"/)
   assert.match(xml, /hreflang="x-default"/)
-  for (const lang of ['en', 'zh', 'es', 'hi', 'ar', 'bn', 'pt', 'ru', 'ja', 'fr']) {
-    assert.doesNotMatch(xml, new RegExp(`hreflang="${lang}"`))
-  }
+  for (const lang of ALLE_SPRACHEN) assert.match(xml, new RegExp(`hreflang="${lang}"`))
 })
 
 test('sitemap.ts ist statisch und nutzt baueSitemap, kein force-dynamic', () => {
@@ -110,20 +112,16 @@ test('seitenMeta und Impressum setzen seitenbezogene og:url inkl. Share-Bild', (
   assert.match(impressum, /openGraphFuer/)
 })
 
-test('Middleware wirbt hreflang nur für de und x-default', () => {
+test('Middleware und Kopf-Links nennen hreflang für alle 11 Sprachen plus x-default', () => {
   const src = lese('middleware.ts')
   assert.match(src, /alternateLinks:\s*false/)
-  assert.match(src, /hreflang="de"/)
+  assert.match(src, /locales\.map/)
   assert.match(src, /hreflang="x-default"/)
-  assert.doesNotMatch(src, /locales\.map/)
   const layout = lese('app/[locale]/layout.tsx')
   assert.match(layout, /HreflangLinks/)
   const links = lese('components/btmm/HreflangLinks.tsx')
-  assert.match(links, /hrefLang="de"/)
+  assert.match(links, /locales\.map/)
   assert.match(links, /hrefLang="x-default"/)
-  for (const lang of ['en', 'zh', 'es', 'fr']) {
-    assert.doesNotMatch(links, new RegExp(`hrefLang="${lang}"`))
-  }
 })
 
 test('Datenschutz-Redirects sind permanent, X-Powered-By ist aus', () => {

@@ -1,5 +1,5 @@
 import Image from 'next/image'
-import { setRequestLocale } from 'next-intl/server'
+import { setRequestLocale, getTranslations } from 'next-intl/server'
 import { Abschnitt, Knopf, SeitenKopf, JsonLd, SeitenRahmen, WeiterLinks } from '@/components/btmm/Bausteine'
 import { seitenMeta, breadcrumbLd, ORGANISATION_LD, KONTAKT_MAIL } from '@/lib/seiten'
 
@@ -12,15 +12,16 @@ export function generateMetadata({ params }: P) {
 }
 
 // Text von Samjo (4.12.2026) im Wortlaut und mit seinen Absätzen; nur offensichtliche Tippfehler korrigiert. NICHT umschreiben. Offen mit der Diagnose: ausdrücklich so gewünscht.
-export default function UeberSamjoSeite({ params: { locale } }: P) {
+export default async function UeberSamjoSeite({ params: { locale } }: P) {
   setRequestLocale(locale)
+  const tk = await getTranslations({ locale, namespace: 'common' })
   return (
     <SeitenRahmen>
       <JsonLd daten={[ORGANISATION_LD, breadcrumbLd(['start', 'ueberSamjo'], locale)]} />
-      <SeitenKopf titel="Über Samjo" unterzeile="Initiator von Back to Meaning Maximization" bild="/images/happyfarm-tal.webp" bildAlt="Blick über eine Wiese mit Hund auf die Happy Farm im Tal, Nebel über dem Schwarzwald" />
+      <SeitenKopf titel={tk('kopf.ueberSamjo.titel')} unterzeile={tk('kopf.ueberSamjo.unterzeile')} bild="/images/happyfarm-tal.webp" bildAlt="Blick über eine Wiese mit Hund auf die Happy Farm im Tal, Nebel über dem Schwarzwald" />
       <div className="btmm-inhalt">
         {locale !== 'de' && (
-          <div className="btmm-hinweis btmm-hinweis--offen" role="note">This page is in German.</div>
+          <div className="btmm-hinweis btmm-hinweis--offen" role="note">{tk('ui.nur_deutsch')}</div>
         )}
         <div style={{ margin: '2.5rem auto 1rem', maxWidth: 640 }}>
           <Image

@@ -67,5 +67,41 @@
         "benefits": "Uma pessoa, um voto; pré-aviso de um ano para o fim do exercício"
       }
     ]
+  },
+  "start": {
+    "dach": "Cooperativa em construção",
+    "h1": "Uma economia entre iguais",
+    "satz": "Partilhamos compras, carro, espaço e ferramentas e gerimos juntos, com atenção em vez de às cegas.",
+    "lernpfad_starten": "Começar a trilha",
+    "mitmachen": "Participar",
+    "fuerwen": "Para todos que querem viver melhor com menos dinheiro e voltar a dar sentido ao seu trabalho: a partir de três pessoas, começo em Freiburg, destino o mundo inteiro.",
+    "ki": "Prefere perguntar primeiro? Nossa IA explica o BtMM para você.",
+    "neu_denken_titel": "Repensar a economia",
+    "neu_denken_text": "A economia de hoje está presa num círculo: crescer por crescer, o lucro como medida de todas as coisas. Back to Meaning Maximization pergunta: o que mudaria se colocássemos o sentido, a comunidade e a sustentabilidade no centro?",
+    "anfangen_titel": "Por onde você quer começar?",
+    "anfangen_text": "As páginas mais importantes num relance: a trilha de aprendizagem, o que você economiza, quanto custa e o que ainda está em aberto.",
+    "traegt_titel": "Uma economia que sustenta",
+    "traegt_text": "Back to Meaning Maximization é uma visão de economia que coloca as pessoas e a comunidade no centro.",
+    "saeule_wirtschaft_titel": "Uma economia com sentido",
+    "saeule_wirtschaft_text": "Lucratividade a serviço de um propósito maior — não um fim em si, mas um meio.",
+    "saeule_gemeinschaft_titel": "Comunidade",
+    "saeule_gemeinschaft_text": "Uma rede de pessoas e empresas que gerem juntas e aprendem umas com as outras.",
+    "saeule_nachhaltigkeit_titel": "Sustentabilidade",
+    "saeule_nachhaltigkeit_text": "Uma economia que respeita os recursos e os preserva para as gerações futuras.",
+    "netzwerk_titel": "Fazer parte da nossa rede",
+    "netzwerk_text": "Back to Meaning Maximization cresce com pessoas como você. Como profissional, empreendedor ou interessado, você pode fazer parte de um sistema que une força econômica e dignidade humana. Juntos criamos uma alternativa — local e global."
+  },
+  "dokumentenstand": {
+    "titel": "Complemento dos documentos atuais",
+    "details": "Mostrar detalhes sobre o estado do rascunho",
+    "stand": "Versão de 24 de novembro de 2026 · Estatuto da cooperativa BtMM planejada (rascunho) v9.1.4 · Conceito v22.69.0",
+    "offen_label": "Ainda em aberto:",
+    "offen_text": "As novas informações são rascunhos de trabalho e de estatuto. Revisão jurídica, financiamento sólido e teste prático vêm antes de qualquer compromisso vinculante.",
+    "link_wissen": "Ler os novos temas de forma simples (em alemão)",
+    "link_geldfluss": "Para o diagrama do fluxo de dinheiro",
+    "g1_titel": "Três pilares, uma cooperativa planejada",
+    "g1_text": "Os documentos atuais descrevem uma comunidade de uso, empresas comunitárias e propriedade comum dentro de uma cooperativa registrada planejada. Não está prevista uma associação adicional como entidade mantenedora.",
+    "g2_titel": "Primeiro testar, depois comprometer-se",
+    "g2_text": "Encomendas pagas, financiamento confiável e esclarecimento técnico vêm antes de qualquer contratação. Um núcleo inicial ainda não é uma forma jurídica própria. Quem só compra em conjunto ou apoia não precisa se tornar autônomo."
   }
 }

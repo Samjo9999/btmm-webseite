@@ -21,7 +21,7 @@ export function Header({ locale }: { locale: Locale }) {
     { href: '/nachhaltigkeit', label: t('nav.nachhaltigkeit') },
     { href: '/angebote', label: t('nav.angebote') },
     { href: '/mitmachen', label: t('nav.mitmachen') },
-    { href: '/wissen', label: 'Wissen' },
+    { href: '/wissen', label: t('nav.wissen') },
     { href: '/dokumente', label: t('nav.dokumente') },
     { href: '/rechner', label: t('nav.rechner') },
     { href: '/app', label: t('nav.app') },
@@ -58,7 +58,7 @@ export function Header({ locale }: { locale: Locale }) {
     }}>
       <div className="container-btb" style={{ display: 'flex', alignItems: 'center', height: 64, gap: '1.5rem' }}>
         {/* Logo */}
-        <Link href="/" style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', textDecoration: 'none', flexShrink: 0 }}>
+        <Link href={`/${locale}`} style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', textDecoration: 'none', flexShrink: 0 }}>
           <Image
             src="/logo.png"
             alt={`${BRAND_FULL} Logo`}
@@ -82,7 +82,7 @@ export function Header({ locale }: { locale: Locale }) {
           {navItems.map((item) => (
             <Link
               key={item.href}
-              href={item.href}
+              href={`/${locale}${item.href}`}
               style={{
                 padding: '0.4rem 0.6rem',
                 borderRadius: 6,
@@ -114,7 +114,7 @@ export function Header({ locale }: { locale: Locale }) {
                 fontSize: '0.85rem', color: 'var(--btb-dunkel)',
                 fontFamily: 'var(--font-garamond)',
               }}
-              aria-label="Sprache wählen"
+              aria-label={t('ui.sprache_waehlen')}
             >
               <Globe size={16} />
               <span style={{ textTransform: 'uppercase', fontWeight: 600 }}>{locale}</span>
@@ -171,7 +171,7 @@ export function Header({ locale }: { locale: Locale }) {
             onClick={() => setMenuOpen(!menuOpen)}
             className="xl:hidden flex items-center p-1 bg-transparent border-none cursor-pointer"
             style={{ color: 'var(--btb-dunkel)' }}
-            aria-label="Menü öffnen"
+            aria-label={t('ui.menue_oeffnen')}
           >
             {menuOpen ? <X size={22} /> : <Menu size={22} />}
           </button>
@@ -192,7 +192,7 @@ export function Header({ locale }: { locale: Locale }) {
             {navItems.map((item) => (
               <Link
                 key={item.href}
-                href={item.href}
+                href={`/${locale}${item.href}`}
                 onClick={() => setMenuOpen(false)}
                 style={{
                   padding: '0.6rem 0.75rem',

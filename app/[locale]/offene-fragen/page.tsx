@@ -23,11 +23,12 @@ const OFFEN = [
 export default async function Seite({ params: { locale } }: P) {
   setRequestLocale(locale)
   const tHero = await getTranslations('heroBilder')
+  const tk = await getTranslations({ locale, namespace: 'common' })
   return (
     <SeitenRahmen>
       <JsonLd daten={[ORGANISATION_LD, breadcrumbLd(['start', 'offeneFragen'], locale),
         { '@type': 'WebPage', name: SEITEN.offeneFragen.titel, url: absUrl('offeneFragen', locale), description: SEITEN.offeneFragen.beschreibung }]} />
-      <SeitenKopf titel="Was noch offen ist" unterzeile="Wir sagen ehrlich, was noch nicht geklärt ist. Das klären wir mit Fachleuten, bevor mehr Menschen dazukommen."
+      <SeitenKopf titel={tk('kopf.offeneFragen.titel')} unterzeile={tk('kopf.offeneFragen.unterzeile')}
         bild={HERO.h13} bildAlt={tHero('h13')} />
       <div className="btmm-inhalt">
 {/* BTMM-ADD-OFFENE-FRAGEN-STAND-START */}
