@@ -1,3 +1,4 @@
+import { BildKopf } from '@/components/btmm/BildKopf'
 import type { Metadata } from 'next'
 import { SITE_URL, openGraphFuer, twitterFuer } from '@/lib/seiten'
 import { SectionReveal } from '@/components/AnimatedCounter'
@@ -83,20 +84,7 @@ export default async function ImpressumPage({ params }: { params: Promise<{ loca
   const bildHinweis = BILD_HINWEIS[locale] ?? BILD_HINWEIS.de
   return (
     <>
-      <section style={{
-        background: 'var(--btb-oliv)',
-        padding: '4rem 1.5rem 3rem',
-      }}>
-        <div className="container-btb">
-          <h1 style={{
-            fontFamily: 'var(--font-garamond)',
-            fontSize: 'clamp(2rem, 4vw, 3rem)',
-            color: 'var(--btb-creme)',
-          }}>
-            Impressum & Datenschutz
-          </h1>
-        </div>
-      </section>
+      <BildKopf h="h02" titel="Impressum & Datenschutz" />
 
       <section className="section" style={{ background: 'var(--btb-weiss)' }}>
         <div className="container-btb" style={{ maxWidth: 800 }}>

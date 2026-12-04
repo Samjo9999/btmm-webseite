@@ -8,7 +8,6 @@ import { SectionReveal } from '@/components/AnimatedCounter'
 import { HeroImageLightbox } from '@/components/HeroImageLightbox'
 import { NextAvailabilityFloat } from '@/components/NextAvailabilityFloat'
 import contactData from '@/data/contact.json'
-import { HERO } from '@/lib/heroBilder'
 
 export const dynamic = 'force-dynamic'
 
@@ -18,7 +17,6 @@ export const metadata: Metadata = {
 }
 
 export default async function UeberPage() {
-  const tHero = await getTranslations('heroBilder')
   const t = await getTranslations('koerperarbeit')
 
   const qualifikationen = [
@@ -30,33 +28,24 @@ export default async function UeberPage() {
   return (
     <>
       <NextAvailabilityFloat companyId={contactData.company_id ?? ''} />
-      <section style={{
-        position: 'relative',
-        overflow: 'hidden',
-        background: '#0d1a05',
-        padding: '5rem 1.5rem 4rem', textAlign: 'center',
-      }}>
-        <Image
-          src={HERO.h11}
-          alt={tHero('h11')}
-          fill
-          style={{ objectFit: 'cover' }}
-          priority
-        />
-        <HeroImageLightbox
-          src={HERO.h11}
-          alt={tHero('h11')}
-        />
-        <div className="hero-text" style={{ maxWidth: 640, position: 'relative', zIndex: 2 }}>
-          <p style={{ color: 'var(--btb-creme)', opacity: 0.6, marginBottom: '0.5rem', fontSize: '0.9rem' }}>
-            <Link href="/koerperarbeit" style={{ color: 'var(--btb-creme)', opacity: 0.6 }}>Körperarbeit</Link> ›
+      <section style={{ background: 'var(--btb-weiss)', textAlign: 'center' }}>
+        {/* Eigenes Foto als Kopfbild: Titel steht darunter, damit er nichts verdeckt. */}
+        <div style={{ position: 'relative', width: '100%', maxWidth: 1280, margin: '0 auto', aspectRatio: '16 / 9' }}>
+          <Image
+            src="/images/johannes-mit-hund-kopf.webp"
+            alt={t('ueber.name')}
+            fill
+            sizes="(max-width: 1280px) 100vw, 1280px"
+            style={{ objectFit: 'cover' }}
+            priority
+          />
+          <HeroImageLightbox src="/images/johannes-mit-hund-kopf.webp" alt={t('ueber.name')} />
+        </div>
+        <div style={{ maxWidth: 640, margin: '0 auto', padding: '2rem 1.5rem 0' }}>
+          <p style={{ opacity: 0.6, marginBottom: '0.5rem', fontSize: '0.9rem' }}>
+            <Link href="/koerperarbeit" style={{ color: 'var(--btb-dunkel)' }}>Körperarbeit</Link> ›
           </p>
-          <h1 style={{
-            fontFamily: 'var(--font-garamond)',
-            fontSize: 'clamp(2rem, 4vw, 3rem)',
-            color: 'var(--btb-creme)',
-            marginBottom: '0.5rem',
-          }}>
+          <h1 style={{ fontFamily: 'var(--font-garamond)', fontSize: 'clamp(2rem, 4vw, 3rem)', marginBottom: '0.5rem' }}>
             {t('ueber.titel')}
           </h1>
           <p style={{ color: 'var(--btb-oliv)', fontFamily: 'var(--font-garamond)', fontStyle: 'italic', fontSize: '1.2rem' }}>

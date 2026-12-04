@@ -1,7 +1,8 @@
+import { BildKopf } from '@/components/btmm/BildKopf'
 import type { Metadata } from 'next'
 import { getTranslations, setRequestLocale } from 'next-intl/server'
 import { Download, FileText } from 'lucide-react'
-import { SeitenKopf, Abschnitt, Karte, WeiterLinks, JsonLd, SeitenRahmen } from '@/components/btmm/Bausteine'
+import { Abschnitt, Karte, WeiterLinks, JsonLd, SeitenRahmen } from '@/components/btmm/Bausteine'
 import { seitenMeta, breadcrumbLd, ORGANISATION_LD } from '@/lib/seiten'
 import { RECHNER, downloadPfad, groesseKb } from '@/lib/rechner.mjs'
 
@@ -21,7 +22,7 @@ export default async function RechnerSeite({ params: { locale } }: P) {
   return (
     <SeitenRahmen>
       <JsonLd daten={[ORGANISATION_LD, breadcrumbLd(['start', 'rechner'], locale)]} />
-      <SeitenKopf titel={t('ui.kopf_titel')} unterzeile={t('ui.kopf_unter')} />
+      <BildKopf h="h08" titel={t('ui.kopf_titel')} unterzeile={t('ui.kopf_unter')} />
       <div className="btmm-inhalt">
         <Abschnitt>
           <p>{t('ui.intro')}</p>

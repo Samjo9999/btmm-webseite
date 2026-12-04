@@ -1,3 +1,4 @@
+import { BildKopf } from '@/components/btmm/BildKopf'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
@@ -36,6 +37,8 @@ export default function DokumentSeite({ params }: { params: { locale: string; sl
   const deutsch = params.locale === 'de'
   const gruppe = (gruppiert() as { titel: string; docs: { slug: string }[] }[]).find((g) => g.docs.some((x) => x.slug === d.slug))
   return (
+    <>
+    <BildKopf h="h12" />
     <section className="section" style={{ background: 'var(--btb-weiss)' }}>
       <div className="container-btb" style={{ maxWidth: 900 }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '0.75rem', margin: '0 0 1.5rem', paddingBottom: '1rem', borderBottom: '2px solid var(--btb-creme)' }}>
@@ -66,5 +69,6 @@ export default function DokumentSeite({ params }: { params: { locale: string; sl
         </p>
       </div>
     </section>
+    </>
   )
 }

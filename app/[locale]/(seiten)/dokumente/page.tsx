@@ -1,3 +1,4 @@
+import { BildKopf } from '@/components/btmm/BildKopf'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { Download, FileText } from 'lucide-react'
@@ -31,19 +32,12 @@ export default function DokumentePage({ params }: { params: { locale: string } }
   const anzahl = gruppen.reduce((n, g) => n + g.docs.length, 0)
   return (
     <>
-      <section style={{ background: 'var(--btb-oliv)', padding: '4rem 1.5rem 3rem' }}>
-        <div className="container-btb" style={{ maxWidth: 900 }}>
-          <h1 style={{ fontFamily: 'var(--font-garamond)', fontSize: 'clamp(2rem, 4vw, 3rem)', color: 'var(--btb-creme)' }}>Dokumente</h1>
-          <p style={{ color: 'var(--btb-creme)', opacity: 0.9, marginTop: '0.75rem', lineHeight: 1.6 }}>
-            {anzahl} Dokumente als PDF zum Lesen und Herunterladen. Alles sind Entwürfe, keine Rechts- oder Steuerberatung.
-          </p>
-          {params.locale !== 'de' && (
-            <p role="note" style={{ color: 'var(--btb-creme)', marginTop: '0.75rem', fontWeight: 600 }}>
-              Die Dokumente sind nur auf Deutsch verfügbar.
-            </p>
-          )}
-        </div>
-      </section>
+      <BildKopf h="h12" titel="Dokumente" unterzeile={`${anzahl} Dokumente als PDF zum Lesen und Herunterladen. Alles sind Entwürfe, keine Rechts- oder Steuerberatung.`} />
+      {params.locale !== 'de' && (
+        <p role="note" style={{ textAlign: 'center', margin: '1.5rem 1.5rem 0', fontWeight: 600 }}>
+          Die Dokumente sind nur auf Deutsch verfügbar.
+        </p>
+      )}
 
       <section className="section" style={{ background: 'var(--btb-weiss)' }}>
         <div className="container-btb" style={{ maxWidth: 900 }}>

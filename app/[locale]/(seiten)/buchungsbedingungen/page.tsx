@@ -1,5 +1,6 @@
 'use client'
 
+import { BildKopf } from '@/components/btmm/BildKopf'
 import { useState, useEffect } from 'react'
 
 interface ServiceCancellation {
@@ -34,20 +35,7 @@ export default function BuchungsbedingungenPage() {
 
   return (
     <>
-      <section style={{
-        background: 'var(--btb-oliv)',
-        padding: '4rem 1.5rem 3rem',
-      }}>
-        <div className="container-btb">
-          <h1 style={{
-            fontFamily: 'var(--font-garamond)',
-            fontSize: 'clamp(2rem, 4vw, 3rem)',
-            color: 'var(--btb-creme)',
-          }}>
-            Buchungsbedingungen
-          </h1>
-        </div>
-      </section>
+      <BildKopf h="h09" titel="Buchungsbedingungen" />
 
       <section className="section" style={{ background: 'var(--btb-weiss)' }}>
         <div className="container-btb" style={{ maxWidth: 800 }}>

@@ -1,7 +1,8 @@
+import { BildKopf } from '@/components/btmm/BildKopf'
 import { LernVideoBlock } from '@/components/btmm/LernVideo'
 import type { Metadata } from 'next'
 import { setRequestLocale } from 'next-intl/server'
-import { SeitenKopf, SeitenRahmen, WeiterLinks } from '@/components/btmm/Bausteine'
+import { SeitenRahmen, WeiterLinks } from '@/components/btmm/Bausteine'
 import { GeldflussDiagramm } from '@/components/btmm/GeldflussDiagramm'
 import { NeueInhalteStil } from '@/components/btmm/NeueInhalteStil'
 import { SITE_URL, openGraphFuer, twitterFuer } from '@/lib/seiten'
@@ -23,7 +24,7 @@ export default function GeldflussSeite({ params: { locale } }: P) {
   setRequestLocale(locale)
   return <SeitenRahmen><div className="btmm-ergaenzung">
     <NeueInhalteStil />
-    <SeitenKopf titel="Der BtMM-Geldfluss" unterzeile="Wohin fließt das Geld? Die wichtigsten Schritte, Prozente und Töpfe auf einen Blick." />
+    <BildKopf h="h06" titel="Der BtMM-Geldfluss" unterzeile="Wohin fließt das Geld? Die wichtigsten Schritte, Prozente und Töpfe auf einen Blick." />
     <div className="btmm-inhalt">
       <GeldflussDiagramm />
       <LernVideoBlock nr={5} locale={locale} />

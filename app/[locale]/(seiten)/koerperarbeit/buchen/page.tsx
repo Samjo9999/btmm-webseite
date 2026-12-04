@@ -1,3 +1,4 @@
+import { BildKopf } from '@/components/btmm/BildKopf'
 import Link from 'next/link'
 import contactData from '@/data/contact.json'
 
@@ -7,6 +8,7 @@ export default function BuchenPage() {
   const betreff = encodeURIComponent('Terminanfrage Körperarbeit')
   return (
     <div>
+      <BildKopf h="h09" titel="Termin anfragen" />
       <section style={{ background: 'var(--btb-weiss)', padding: '2rem 1.5rem 0' }}>
         <div className="container-btb" style={{ maxWidth: 800 }}>
           <p style={{ color: 'var(--btb-dunkel)', opacity: 0.6, marginBottom: '0.5rem', fontSize: '0.9rem' }}>
@@ -20,7 +22,6 @@ export default function BuchenPage() {
 
       <section style={{ background: 'var(--btb-weiss)', padding: '1rem 1.5rem 3rem' }}>
         <div className="container-btb prose-btb" style={{ maxWidth: 800 }}>
-          <h1 style={{ fontFamily: 'var(--font-garamond)', color: 'var(--btb-rot)' }}>Termin anfragen</h1>
           <p>
             Termine vergeben wir derzeit nur auf Anfrage. Deine Anfrage ist unverbindlich:
             Es kommt noch kein Vertrag zustande, und es gibt keine Vorkasse und keine Online-Zahlung.

@@ -304,6 +304,18 @@ export function AngeboteAccordion({ domain = 'b-t-m-m.com', children }: Angebote
               />
             </button>
 
+            {/* Webadresse externer Angebote: immer sichtbar, auch eingeklappt */}
+            {angebot.extern && (
+              <a
+                href={angebot.link}
+                target="_blank"
+                rel="noopener"
+                style={{ display: 'inline-block', margin: '0 1.5rem 1rem', fontSize: '0.95rem', fontWeight: 600, color: 'var(--btb-blau)', textDecoration: 'underline' }}
+              >
+                {angebot.link.replace('https://', '')} ↗
+              </a>
+            )}
+
             {/* Expandable content */}
             <div style={{
               maxHeight: isOpen ? '600px' : '0',

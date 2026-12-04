@@ -6,10 +6,11 @@
  * Runde 4: statt app/[locale]/(seiten)/fuer-dich/[thema] je Thema eine feste Route (fuer-dich/<thema>/page.tsx), weil die Lint-Regel
  * @next/next/no-html-link-for-pages zwei dynamische Segmente in einem Pfad als „passt auf alles“ liest (Lint über Basis).
  */
+import { BildKopf } from '@/components/btmm/BildKopf'
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { getTranslations, setRequestLocale } from 'next-intl/server'
-import { SeitenKopf, Abschnitt, SeitenRahmen } from '@/components/btmm/Bausteine'
+import { Abschnitt, SeitenRahmen } from '@/components/btmm/Bausteine'
 import { FaqLohn } from '@/components/btmm/FaqLohn'
 import { lueckenTexte } from '@/lib/inhalte/tuer-luecken'
 import { r3Texte } from '@/lib/inhalte/tuer-r3'
@@ -49,7 +50,7 @@ export async function FuerDichSeite({ locale, thema }: { locale: string; thema: 
   const tk = await getTranslations({ locale, namespace: 'konzept' })
   return (
     <SeitenRahmen>
-      <SeitenKopf titel={k.titel} unterzeile={k.kurz} />
+      <BildKopf h={({ berufseinstieg: 'h04', kunden: 'h07', lebensphasen: 'h05', ruhestand: 'h01', unterstuetzen: 'h14' } as const)[thema]} titel={k.titel} unterzeile={k.kurz} />
       <div className="btmm-inhalt">
         {thema === 'berufseinstieg' && (
           <Abschnitt id="berufseinstieg">

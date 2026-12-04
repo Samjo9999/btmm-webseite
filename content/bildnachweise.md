@@ -84,6 +84,8 @@ Die Lernpfad-Videos zeigen einen mit KI erstellten Avatar mit KI-Stimme; die ein
 | --- | --- |
 | `public/profil-johannes.jpg` | Eigenes Foto des Betreibers |
 | `public/images/johannes-mit-hund.webp` | Eigenes Foto des Betreibers |
+| `public/images/johannes-mit-hund-kopf.webp` | Eigenes Foto des Betreibers |
+| `public/images/johannes-mit-hund-kopf.jpg` | Eigenes Foto des Betreibers |
 | `public/tuer/bilder/logo.png` | Eigene Marke BtMM (Logo) |
 | `public/tuer/bilder/logo-glow-schrift-weiss.png` | Eigene Marke BtMM (Logo) |
 | `public/infinity-dark.png` | Eigene Marke BtMM (Logo bzw. Vorschaubild mit Logo) |

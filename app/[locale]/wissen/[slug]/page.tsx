@@ -1,8 +1,9 @@
+import { BildKopf } from '@/components/btmm/BildKopf'
 import { NeueInhalteStil } from '@/components/btmm/NeueInhalteStil'
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { setRequestLocale } from 'next-intl/server'
-import { SeitenKopf, Abschnitt, Offen, Knopf, WeiterLinks, JsonLd, SeitenRahmen, Marke } from '@/components/btmm/Bausteine'
+import { Abschnitt, Offen, Knopf, WeiterLinks, JsonLd, SeitenRahmen, Marke } from '@/components/btmm/Bausteine'
 import { VERTIEFUNGEN } from '@/lib/inhalte/vertiefungen'
 import { SITE_URL, KONTAKT_MAIL, breadcrumbLd, openGraphFuer, twitterFuer } from '@/lib/seiten'
 
@@ -30,7 +31,7 @@ export default function WissensSeite({ params: { locale, slug } }: P) {
       breadcrumbLd(['start', 'wissen'], locale),
       { '@type': 'Article', headline: artikel.titel, description: artikel.kurz, inLanguage: 'de', url: `${SITE_URL}/${locale}/wissen/${slug}` },
     ]} />
-    <SeitenKopf titel={artikel.titel} unterzeile={artikel.kurz} />
+    <BildKopf h="h16" titel={artikel.titel} unterzeile={artikel.kurz} />
     <div className="btmm-inhalt">
       <Abschnitt>
         <p><Marke art="geplant" /> Stand: November 2026</p>

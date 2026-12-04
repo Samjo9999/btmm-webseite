@@ -1,10 +1,11 @@
 /* eslint-disable @typescript-eslint/no-unused-vars */
 // BTMM-ADD-GLOSSAR-IMPORT-START
+import { BildKopf } from '@/components/btmm/BildKopf'
 import { AktuellerDokumentenstand } from '@/components/btmm/AktuellerDokumentenstand'
 // BTMM-ADD-GLOSSAR-IMPORT-END
 import type { Metadata } from 'next'
 import { setRequestLocale } from 'next-intl/server'
-import { SeitenKopf, Abschnitt, Karte, Offen, Rechnung, Knopf, WeiterLinks, JsonLd, SeitenRahmen, Marke } from '@/components/btmm/Bausteine'
+import { Abschnitt, Karte, Offen, Rechnung, Knopf, WeiterLinks, JsonLd, SeitenRahmen, Marke } from '@/components/btmm/Bausteine'
 import { seitenMeta, breadcrumbLd, absUrl, href, ORGANISATION_LD, KONTAKT_MAIL, SEITEN } from '@/lib/seiten'
 
 import { GLOSSAR } from '@/lib/inhalte/glossar'
@@ -18,7 +19,7 @@ export default function Seite({ params: { locale } }: P) {
       <JsonLd daten={[ORGANISATION_LD, breadcrumbLd(['start', 'wissen', 'glossar'], locale),
         { '@type': 'DefinedTermSet', name: 'BtMM-Glossar', url: absUrl('glossar', locale),
           hasDefinedTerm: GLOSSAR.map((b) => ({ '@type': 'DefinedTerm', name: b.begriff, description: b.erklaerung })) }]} />
-      <SeitenKopf titel="Glossar" unterzeile="Die wichtigsten Begriffe von BtMM, nach der Satzung der geplanten BtMM eG (Entwurf v9.1.4, Stand 24. November 2026). Noch nicht beschlossen, kann sich ändern. BtMM ist noch nicht gegründet." />
+      <BildKopf h="h16" titel="Glossar" unterzeile="Die wichtigsten Begriffe von BtMM, nach der Satzung der geplanten BtMM eG (Entwurf v9.1.4, Stand 24. November 2026). Noch nicht beschlossen, kann sich ändern. BtMM ist noch nicht gegründet." />
       <div className="btmm-inhalt">
 {/* BTMM-ADD-GLOSSAR-STAND-START */}
 <AktuellerDokumentenstand locale={locale} thema="wirtschaft" />

@@ -1,9 +1,10 @@
+import { BildKopf } from '@/components/btmm/BildKopf'
 import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
 import { getTranslations, setRequestLocale } from 'next-intl/server'
 import { ExternalLink } from 'lucide-react'
-import { SeitenKopf, Abschnitt, Knopf, WeiterLinks, JsonLd, SeitenRahmen } from '@/components/btmm/Bausteine'
+import { Abschnitt, Knopf, WeiterLinks, JsonLd, SeitenRahmen } from '@/components/btmm/Bausteine'
 import { seitenMeta, breadcrumbLd, absUrl, href, ORGANISATION_LD } from '@/lib/seiten'
 
 type P = { params: { locale: string } }
@@ -61,7 +62,7 @@ export default async function Seite({ params: { locale } }: P) {
     <SeitenRahmen>
       <JsonLd daten={[ORGANISATION_LD, breadcrumbLd(['start', 'app'], locale),
         { '@type': 'WebPage', name: t('meta.titel'), url: absUrl('app', locale), description: t('meta.beschreibung') }]} />
-      <SeitenKopf titel={t('h1')} unterzeile={t('unterzeile')} />
+      <BildKopf h="h04" titel={t('h1')} unterzeile={t('unterzeile')} />
       <div className="btmm-inhalt">
         <Abschnitt>
           <p style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '0.85rem 1.25rem' }}>

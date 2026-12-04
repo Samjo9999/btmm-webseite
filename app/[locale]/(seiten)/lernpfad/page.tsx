@@ -1,6 +1,7 @@
+import { BildKopf } from '@/components/btmm/BildKopf'
 import Link from 'next/link'
 import { setRequestLocale } from 'next-intl/server'
-import { SeitenKopf, JsonLd, SeitenRahmen, WeiterLinks } from '@/components/btmm/Bausteine'
+import { JsonLd, SeitenRahmen, WeiterLinks } from '@/components/btmm/Bausteine'
 import { LernVideo } from '@/components/btmm/LernVideo'
 import { seitenMeta, breadcrumbLd, ORGANISATION_LD } from '@/lib/seiten'
 import { STATIONEN } from '@/lib/lernweg.mjs'
@@ -18,7 +19,7 @@ export default function LernpfadSeite({ params: { locale } }: P) {
   return (
     <SeitenRahmen>
       <JsonLd daten={[ORGANISATION_LD, breadcrumbLd(['start', 'lernpfad'], locale)]} />
-      <SeitenKopf titel="Lernpfad" unterzeile="In neun Schritten vom ersten Satz bis zu den schwierigsten Regeln" />
+      <BildKopf h="h16" titel="Lernpfad" unterzeile="In neun Schritten vom ersten Satz bis zu den schwierigsten Regeln" />
       <div className="btmm-inhalt btmm-lernpfad">
         {locale !== 'de' && (
           <div className="btmm-hinweis btmm-hinweis--offen" role="note">This page is in German. The videos have English subtitles.</div>

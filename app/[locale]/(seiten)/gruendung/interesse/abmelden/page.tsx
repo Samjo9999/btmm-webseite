@@ -1,7 +1,8 @@
+import { BildKopf } from '@/components/btmm/BildKopf'
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { getTranslations, setRequestLocale } from 'next-intl/server'
-import { SeitenRahmen, SeitenKopf, Abschnitt } from '@/components/btmm/Bausteine'
+import { SeitenRahmen, Abschnitt } from '@/components/btmm/Bausteine'
 import { InteresseToken } from '@/components/Interesse'
 import { edgeUrl, interessenlisteAktiv } from '@/lib/interessenliste.mjs'
 
@@ -22,7 +23,7 @@ export default async function Seite({ params: { locale } }: P) {
   const t = await getTranslations('interesse')
   return (
     <SeitenRahmen>
-      <SeitenKopf titel={t('abmelden_titel')} />
+      <BildKopf h="h06" titel={t('abmelden_titel')} />
       <div className="btmm-inhalt">
         <Abschnitt>
           <InteresseToken aktion="abmelden" edgeUrl={edgeUrl()} />
