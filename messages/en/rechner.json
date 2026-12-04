@@ -60,11 +60,6 @@
       "was": "Works out the community's social figures from the seed to one million members: contributions by size and income, wage path above €20, solidarity fund, old-age provision and pension gap, late entry, childcare, plus stress tests and continued pay during absence. It also contains ageing models (demography) in several cases and the question of what becomes possible for the system.",
       "wie": "Sheet “Annahmen” (assumptions): inputs are blue on a yellow background (for example employer factor, paid hours, solidarity contribution, target base wage); everything else is a formula. On the other sheets, too, inputs are blue. Change an assumption and the sheets recalculate. The figure status (B documented, E estimate, S assumption) is given per row. All values are model calculations, not promises."
     },
-    "berufe": {
-      "titel": "Occupations without a degree, searchable list (document 20)",
-      "was": "Not a calculator in the strict sense but a list of 83 occupations and activities. For each entry it shows the level (A free to E degree or state examination required), what is required, the legal basis and a note on the route without a conventional degree. The sheet “Übersicht” (overview) counts the entries per level by formula.",
-      "wie": "On the sheet “Liste” (list) you filter by occupational field and level using the header row. There is nothing to enter. The list is not legal advice; in case of doubt the responsible authority decides."
-    },
     "bildung": {
       "titel": "Financing education, calculation model (document 21)",
       "was": "Works out four things: (1) what certificates and qualifications cost and which track (A, B or C) fits, (2) how long an income-based repayment takes, (3) how far a qualification fund lasts when repayments flow back, (4) whether a master craftsman’s certificate pays off for the community. It also covers commitment periods, compensation on leaving and a template for the skills inventory.",

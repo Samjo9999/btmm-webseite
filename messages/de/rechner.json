@@ -60,11 +60,6 @@
       "was": "Rechnet die sozialen Zahlen der Gemeinschaft vom Keim bis zur Million Mitglieder: Beiträge nach Größe und Einkommen, Lohnpfad über 20 €, Solidarfonds, Altersvorsorge und Rentenlücke, Späteintritt, Kinderbetreuung sowie Stresstests und Lohnfortzahlung bei Ausfall. Dazu Alterungsmodelle (Demografie) in mehreren Fällen und die Frage, was für das System möglich wird.",
       "wie": "Blatt „Annahmen“: Eingaben sind blau auf gelbem Grund (zum Beispiel Arbeitgeber-Faktor, bezahlte Stunden, Solidarbeitrag, Ziel-Grundlohn); alles andere ist Formel. Auch in den übrigen Blättern sind Eingaben blau. Ändere eine Annahme, und die Blätter rechnen neu. Der Zahlenstatus (B belegt, E Schätzung, S Setzung) steht je Zeile. Alle Werte sind Modellrechnung, keine Zusage."
     },
-    "berufe": {
-      "titel": "Berufe ohne Abschluss, durchsuchbare Liste (Dokument 20)",
-      "was": "Kein Rechner im engeren Sinn, sondern eine Liste mit 83 Berufen und Tätigkeiten. Sie zeigt je Eintrag die Stufe (A frei bis E Abschluss oder Staatsprüfung nötig), was nötig ist, die rechtliche Grundlage und einen Hinweis zum Weg ohne klassischen Abschluss. Das Blatt „Übersicht“ zählt die Einträge je Stufe per Formel.",
-      "wie": "Im Blatt „Liste“ filterst du über die Kopfzeile nach Berufsfeld und Stufe. Es gibt nichts einzutragen. Die Liste ersetzt keine Rechtsberatung; im Zweifel entscheidet die zuständige Behörde."
-    },
     "bildung": {
       "titel": "Bildung finanzieren, Rechenmodell (Dokument 21)",
       "was": "Rechnet vier Dinge: (1) was Nachweise und Abschlüsse kosten und welche Bahn (A, B oder C) passt, (2) wie lange eine einkommensabhängige Rückzahlung dauert, (3) wie weit ein Qualifizierungsfonds trägt, wenn Rückzahlungen zurückfließen, (4) ob sich ein Meisterbrief für die Gemeinschaft rechnet. Dazu: Bindungsdauer, Entschädigung bei Abwanderung und eine Vorlage für das Kompetenz-Inventar.",

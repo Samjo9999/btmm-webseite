@@ -60,11 +60,6 @@
       "was": "Calcula las cifras sociales de la comunidad desde el germen hasta un millón de miembros: cuotas según tamaño e ingresos, trayectoria salarial por encima de 20 €, fondo solidario, previsión para la vejez y brecha de pensión, ingreso tardío, cuidado infantil, además de pruebas de estrés y continuación del salario en caso de ausencia. Incluye modelos de envejecimiento (demografía) en varios casos y la pregunta de qué se hace posible para el sistema.",
       "wie": "Hoja «Annahmen» (supuestos): las entradas son azules sobre fondo amarillo (por ejemplo factor del empleador, horas pagadas, aportación solidaria, salario base objetivo); todo lo demás es fórmula. En las demás hojas las entradas también son azules. Cambia un supuesto y las hojas se recalculan. El estado de la cifra (B documentada, E estimación, S supuesto) figura en cada fila. Todos los valores son cálculos de modelo, no promesas."
     },
-    "berufe": {
-      "titel": "Profesiones sin título, lista consultable (documento 20)",
-      "was": "No es una calculadora en sentido estricto, sino una lista de 83 profesiones y actividades. De cada una muestra el nivel (A libre hasta E título o examen estatal obligatorio), lo que se necesita, la base legal y una indicación sobre el camino sin título convencional. La hoja «Übersicht» (resumen) cuenta las entradas por nivel mediante fórmula.",
-      "wie": "En la hoja «Liste» filtras por campo profesional y nivel con la fila de encabezado. No hay nada que introducir. La lista no sustituye el asesoramiento jurídico; en caso de duda decide la autoridad competente."
-    },
     "bildung": {
       "titel": "Financiar la formación, modelo de cálculo (documento 21)",
       "was": "Calcula cuatro cosas: (1) cuánto cuestan los certificados y títulos y qué vía (A, B o C) encaja, (2) cuánto dura una devolución según los ingresos, (3) hasta dónde llega un fondo de cualificación cuando vuelven las devoluciones, (4) si un título de maestro compensa a la comunidad. Además: duración del compromiso, indemnización por abandono y una plantilla para el inventario de competencias.",

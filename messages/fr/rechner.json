@@ -60,11 +60,6 @@
       "was": "Calcule les chiffres sociaux de la communauté du germe jusqu’au million de membres : cotisations selon la taille et le revenu, trajectoire salariale au-dessus de 20 €, fonds de solidarité, prévoyance vieillesse et écart de retraite, entrée tardive, garde d’enfants, ainsi que tests de résistance et maintien du salaire en cas d’absence. S’y ajoutent des modèles de vieillissement (démographie) dans plusieurs cas et la question de ce qui devient possible pour le système.",
       "wie": "Feuille « Annahmen » (hypothèses) : les saisies sont en bleu sur fond jaune (par exemple facteur employeur, heures payées, cotisation de solidarité, salaire de base cible) ; tout le reste est formule. Dans les autres feuilles aussi, les saisies sont en bleu. Modifiez une hypothèse et les feuilles se recalculent. Le statut du chiffre (B établi, E estimation, S hypothèse) figure à chaque ligne. Toutes les valeurs sont des calculs de modèle, pas des promesses."
     },
-    "berufe": {
-      "titel": "Métiers sans diplôme, liste consultable (document 20)",
-      "was": "Pas un calculateur au sens strict, mais une liste de 83 métiers et activités. Pour chaque entrée, elle indique le niveau (A libre à E diplôme ou examen d’État requis), ce qui est nécessaire, la base juridique et une indication sur la voie sans diplôme classique. La feuille « Übersicht » (vue d’ensemble) compte les entrées par niveau au moyen d’une formule.",
-      "wie": "Dans la feuille « Liste », filtrez par domaine professionnel et par niveau à l’aide de la ligne d’en-tête. Il n’y a rien à saisir. La liste ne remplace pas un conseil juridique ; en cas de doute, l’autorité compétente décide."
-    },
     "bildung": {
       "titel": "Financer la formation, modèle de calcul (document 21)",
       "was": "Calcule quatre choses : (1) ce que coûtent les certificats et diplômes et quelle voie (A, B ou C) convient, (2) combien de temps dure un remboursement selon le revenu, (3) jusqu’où tient un fonds de qualification lorsque les remboursements reviennent, (4) si un brevet de maîtrise est rentable pour la communauté. S’y ajoutent les durées d’engagement, l’indemnisation en cas de départ et un modèle d’inventaire des compétences.",

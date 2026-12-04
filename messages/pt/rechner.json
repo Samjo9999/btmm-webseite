@@ -60,11 +60,6 @@
       "was": "Calcula os números sociais da comunidade desde o germe até um milhão de membros: contribuições por dimensão e rendimento, evolução salarial acima de 20 €, fundo solidário, previdência para a velhice e lacuna de pensão, entrada tardia, acolhimento de crianças, além de testes de esforço e manutenção do salário em caso de ausência. Inclui modelos de envelhecimento (demografia) em vários casos e a questão do que se torna possível para o sistema.",
       "wie": "Folha «Annahmen» (pressupostos): as entradas são azuis sobre fundo amarelo (por exemplo fator do empregador, horas pagas, contribuição solidária, salário base de referência); tudo o resto é fórmula. Nas outras folhas as entradas também são azuis. Altere um pressuposto e as folhas recalculam-se. O estado do valor (B comprovado, E estimativa, S pressuposto) consta de cada linha. Todos os valores são cálculos de modelo, não promessas."
     },
-    "berufe": {
-      "titel": "Profissões sem diploma, lista pesquisável (documento 20)",
-      "was": "Não é uma calculadora em sentido estrito, mas uma lista de 83 profissões e atividades. Para cada entrada mostra o nível (A livre até E diploma ou exame estatal obrigatório), o que é necessário, a base legal e uma indicação sobre o caminho sem diploma convencional. A folha «Übersicht» (resumo) conta as entradas por nível através de fórmula.",
-      "wie": "Na folha «Liste» filtra por área profissional e nível através da linha de cabeçalho. Não há nada a introduzir. A lista não substitui aconselhamento jurídico; em caso de dúvida decide a autoridade competente."
-    },
     "bildung": {
       "titel": "Financiar a formação, modelo de cálculo (documento 21)",
       "was": "Calcula quatro coisas: (1) quanto custam certificados e diplomas e que via (A, B ou C) se adequa, (2) quanto tempo dura um reembolso consoante o rendimento, (3) até onde chega um fundo de qualificação quando os reembolsos voltam, (4) se um título de mestre compensa para a comunidade. Inclui ainda períodos de vinculação, indemnização por saída e um modelo para o inventário de competências.",

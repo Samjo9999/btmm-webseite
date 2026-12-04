@@ -31,6 +31,15 @@ test('jede Rechner-Datei liegt unter public/downloads/rechner, Größe stimmt, g
   assert.deepEqual(dateien, RECHNER.map((r) => r.datei).sort(), 'Ordner und Liste stimmen nicht überein')
 })
 
+test('Es sind genau 11 Rechner; Nr. 20 fehlt bewusst, Nr. 19 ist die Fassung v1.23.1', () => {
+  assert.equal(RECHNER.length, 11)
+  assert.ok(!RECHNER.some((r) => r.id === 'berufe' || /^20_/.test(r.datei)))
+  const soziale = RECHNER.find((r) => r.id === 'soziale')
+  assert.equal(soziale.datei, '19_BtMM_Soziale_Zahlen_v1_23_1.xlsx')
+  assert.ok(!RECHNER.some((r) => /v1_18_0/.test(r.datei)))
+  for (const loc of LOCALES) assert.ok(!('berufe' in json(`messages/${loc}/rechner.json`).items), `berufe noch in ${loc}`)
+})
+
 test('Größenanzeige in KB nutzt lateinische Ziffern', () => {
   assert.equal(groesseKb(1024, 'de'), '1,0 KB')
   assert.equal(groesseKb(1024, 'en'), '1.0 KB')
