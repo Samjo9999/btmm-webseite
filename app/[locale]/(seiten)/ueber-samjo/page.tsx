@@ -23,14 +23,15 @@ export default function UeberSamjoSeite({ params: { locale } }: P) {
         {locale !== 'de' && (
           <div className="btmm-hinweis btmm-hinweis--offen" role="note">This page is in German.</div>
         )}
-        <div style={{ display: 'flex', justifyContent: 'center', margin: '2.5rem 0 1rem' }}>
+        <div style={{ margin: '2.5rem auto 1rem', maxWidth: 640 }}>
           <Image
             src="/images/samjo-profil.webp"
-            alt="Samjo sitzt mit seinem Hund im Gras und lächelt"
-            width={220}
-            height={220}
+            alt="Samjo sitzt mit seinem Hund am Hang im Gras und lächelt"
+            width={1280}
+            height={960}
             priority
-            style={{ borderRadius: '50%', objectFit: 'cover', boxShadow: '0 0 40px rgba(var(--btmm-glow-rgb), 0.35)' }}
+            sizes="(max-width: 700px) 100vw, 640px"
+            style={{ width: '100%', height: 'auto', borderRadius: 24, boxShadow: '0 0 40px rgba(var(--btmm-glow-rgb), 0.35)' }}
           />
         </div>
         <Abschnitt>
