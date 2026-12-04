@@ -121,6 +121,14 @@ export const SEITEN = {
     kurz: 'Glossar',
     bereich: 'wissen',
   },
+  ueberSamjo: {
+    pfad: '/ueber-samjo',
+    titel: 'Über Samjo – wie BtMM entstanden ist',
+    beschreibung:
+      'Samjo, Initiator von Back to Meaning Maximization: aufgewachsen auf der Happy Farm am Schwarzwald, Handwerker, offen mit seiner Diagnose. Wie die Idee zu BtMM entstand.',
+    kurz: 'Über Samjo',
+    bereich: 'kern',
+  },
   lernpfad: {
     pfad: '/lernpfad',
     titel: 'Lernpfad – BtMM in neun Schritten verstehen',

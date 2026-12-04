@@ -11,6 +11,8 @@ const ERLAUBT = [/werdende (und junge )?Eltern/i]
 const ERLAUBT_INDEX = [/(?<!hof der )eltern(?!zeit|hof)/i]
 // Tür-KI (25.11.2026): reine Serverseitige Filterliste, nie sichtbar, dient genau dazu, diese Begriffe abzufangen.
 const NUR_FILTERLISTE = new Set(['lib/tuerKi/sensibel-liste.ts', 'lib/wissen/beispielrechnung-ausnahme.mjs'])
+// Samjo 4.12.2026: auf seiner eigenen Seite „Über Samjo“ will er „ganz offen“ über seine Erkrankung schreiben (bewusste Ausnahme nur für diese Datei).
+NUR_FILTERLISTE.add('app/[locale]/(seiten)/ueber-samjo/page.tsx')
 // content/wissen-mitglieder: nur serverseitig (JWT), nicht öffentlich – bewusst ausgenommen.
 const OEFFENTLICH = ['messages', 'app', 'components', 'lib', 'public', 'content/dokumente', 'content/wissen', 'content/drive-dokumente']
 
