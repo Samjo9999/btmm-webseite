@@ -1,0 +1,84 @@
+{
+  "ui": {
+    "meta_titel": "Calculators – Excel spreadsheets to download",
+    "meta_beschreibung": "All BtMM calculators as Excel files to download: what each calculator works out and how to use it. Model calculations, not forecasts.",
+    "kopf_titel": "Calculators",
+    "kopf_unter": "Excel spreadsheets to download, each with an explanation of what it calculates and how to use it.",
+    "intro": "These are the calculators that belong to the BtMM documents. Each card tells you what the calculator works out and how to handle it.",
+    "sprache_hinweis": "The spreadsheets themselves are available in German only. The explanations on this page are translated.",
+    "allg_titel": "How to work with all spreadsheets",
+    "allg_1": "All files are .xlsx without macros. They open in Excel, LibreOffice, Numbers and Google Sheets.",
+    "allg_2": "Yellow cells (often with blue text) are inputs. Everything else calculates itself, so do not change it.",
+    "allg_3": "Save your changes under your own file name; the file here stays unchanged. Do not enter names, addresses or health details of other people.",
+    "allg_4": "All figures are model calculations based on openly stated assumptions. They are not forecasts and not legal, tax or investment advice. BtMM has not been founded yet.",
+    "liste_titel": "The calculators",
+    "sprung_titel": "On this page",
+    "was_titel": "What does this calculator work out?",
+    "wie_titel": "How do you use it?",
+    "datei": "File",
+    "format": "Format",
+    "groesse": "Size",
+    "blaetter": "{n} sheets",
+    "download": "Download",
+    "download_aria": "Download {titel}",
+    "oeffnen": "Open it with Excel or LibreOffice Calc (save the file first, then open it). Enter values only in the yellow cells; everything else calculates itself.",
+    "dokument": "Go to document {nr}"
+  },
+  "items": {
+    "einfach": {
+      "titel": "BtMM calculated simply (document 00)",
+      "was": "Roughly estimates what you save per month if you share a car, shopping, tools, workspace and housing with others, in a community or just with two or three friends. Result: your monthly saving, minus contribution, service levy and living-standard contribution, then what is left for you each month and how many working hours that equals.",
+      "wie": "Sheet “Gemeinschaft” (community): choose the number of people in cell B4. Sheet “Dein Spar-Rechner” (your savings calculator): enter your own figures in the yellow cells (fixed car costs and kilometres, groceries, living space and rent, workspace, tools, bodywork sessions, net wage per hour); for yes/no cells pick from a list. The column “Wie gerechnet” (how calculated) explains every row; the assumptions are on the sheet “Werte” (values) and can be changed."
+    },
+    "rechner09": {
+      "titel": "BtMM calculator, three-pillar model (calculator 09)",
+      "was": "The main calculator: it works out the three-pillar model from 2 members up to a federation of countries with 1 million members, in three scenarios (pessimistic, realistic, optimistic). Pillar 1: savings, contribution and net benefit of the members. Pillar 2: the equal hourly wage of the community businesses, derived from value added. Pillar 3: capital needed and cost rent for community property.",
+      "wie": "Read the sheet “Lies mich” (read me) first. Blue numbers on the sheets “Annahmen” (assumptions), “Stufen” (stages) and “Felder” (fields) are assumptions you may change; everything else calculates itself. The key figures and two charts are on the sheet “Übersicht” (overview). On the sheet “Jahreskreis” (annual cycle) you choose the scenario in cell B4 (1, 2 or 3). Every input figure is an assumption until it has been verified."
+    },
+    "keim": {
+      "titel": "Seed diary (document 14)",
+      "was": "Compares the real monthly figures of a seed group with the model calculation. Result per month: balance per person, possible hourly wage, time wealth in hours, whether the set-up budget is kept, and how far the group is above or below the model. It also provides ready-made sentences for the monthly video episode.",
+      "wie": "Sheet “Monate” (months): one row per month (up to 24); fill in the yellow cells: amounts saved by the whole group, solidarity pot, income and expenses of the small business, paid hours, set-up hours per person. Use real receipts, not estimates. The sheets “Auswertung” (evaluation) and “Video” calculate themselves. The sheet “Beispiel” (example) shows a sample with invented figures."
+    },
+    "einnahmen": {
+      "titel": "Quick income, calculation model (document 16)",
+      "was": "Measures 18 small activities and larger businesses against a yardstick: what gross margin must one working hour bring so that a business can pay the minimum wage (€14.60) or the target base wage (€20)? It also shows from which community size an activity is possible, how far it can grow and when it pays off. A further sheet works through side income and allowances.",
+      "wie": "Sheet “Annahmen” (assumptions): adjust the yellow cells (minimum wage, target base wage, fixed costs, people in the first business); the yardstick recalculates. Sheet “Tätigkeiten” (activities): overwrite price, hours, material and fee per unit in the yellow cells. Most hourly values are estimates or assumptions: they show ranking and order of magnitude, not your own figure."
+    },
+    "fahrplan": {
+      "titel": "The big roadmap, calculation model (document 17)",
+      "was": "Shows from which community size and in which year the universe can afford houses, energy plants, a school, partner cells abroad and its own health insurer. The interest check compares cost rent with market rent at different interest rates; further sheets work out an energy plant, a school start-up and milestones.",
+      "wie": "Change the yellow cells: purchase price per m², house size, equity ratio, interest rates, plant costs, classes and pupils, milestone assumptions. All results recalculate. Year and member numbers are assumptions, not forecasts. The calculator assumes 1 % interest; the interest check shows how much direct loan is needed at bank interest rates."
+    },
+    "demokratie": {
+      "titel": "Democracy key, calculation model (document 18)",
+      "was": "Shows how much voting power a cell really has under different voting rules, measured as the probability that its vote is decisive (Banzhaf index). Further sheets show how many votes a majority needs and how many block it, how supervisory board seats are distributed, and which bodies are needed at which size.",
+      "wie": "Sheet “Stimmkraft” (voting power): enter the number of members per cell in B6 to B11 (up to six cells; empty or 0 means no cell), for example 18, 12, 8, 5, 3. The table shows the share of power under each rule. Sheet “Mehrheiten” (majorities): enter votes cast (B3), majority levels and the number of eligible members (B14). The sheets “Gremien”, “Zuständigkeiten” and “Simulation” are for reference. Except for “heads”, all rules are proposals."
+    },
+    "soziale": {
+      "titel": "Social figures, calculation model (document 19)",
+      "was": "Works out the community's social figures from the seed to one million members: contributions by size and income, wage path above €20, solidarity fund, old-age provision and pension gap, late entry, childcare, plus stress tests and continued pay during absence. It also contains ageing models (demography) in several cases and the question of what becomes possible for the system.",
+      "wie": "Sheet “Annahmen” (assumptions): inputs are blue on a yellow background (for example employer factor, paid hours, solidarity contribution, target base wage); everything else is a formula. On the other sheets, too, inputs are blue. Change an assumption and the sheets recalculate. The figure status (B documented, E estimate, S assumption) is given per row. All values are model calculations, not promises."
+    },
+    "bildung": {
+      "titel": "Financing education, calculation model (document 21)",
+      "was": "Works out four things: (1) what certificates and qualifications cost and which track (A, B or C) fits, (2) how long an income-based repayment takes, (3) how far a qualification fund lasts when repayments flow back, (4) whether a master craftsman’s certificate pays off for the community. It also covers commitment periods, compensation on leaving and a template for the skills inventory.",
+      "wie": "Change the yellow cells, for example on “Annahmen” (education share, grant amount, repayment rate, allowance threshold), “Rückzahlung” (repayment), “Nutzen” (benefit) and “Entschädigung” (compensation); all results recalculate. On the sheet “Inventar” (inventory) you enter, using initials instead of names, which qualifications exist and which are missing, only with consent. The fund is a proposal."
+    },
+    "ausfall": {
+      "titel": "Cell absence check (document 23)",
+      "was": "Answers three questions: (1) Does every key task, every animal and every care duty have a substitute who can really do it? A traffic light (green, yellow, red) shows this. (2) How many hours of care per week does the cell need when people are absent, and can the standby pool carry it? (3) What do the animals need, and does the substitute know?",
+      "wie": "Fill in the yellow cells: sheet “Ausfall-Check” (named substitutes, practised yes/no, emergency card yes/no), “Tiere” (animals: number, minutes per day, emergency card) and “Kapazität” (capacity: members, share on standby, hours). Enter roles instead of names and no health data. Replace the sample values (cell with 20 members, small farm) with your own. Green means arranged and practised, not safe."
+    },
+    "wegstufen": {
+      "titel": "Path-stage check for companies (document 24)",
+      "was": "For a company considering a path agreement: how large is the pay range today, what does path stage II (limiting) cost on three routes (II-A, II-B, II-C), and what does path stage III (binding) cost? A further sheet shows the maximum return capital may receive and how the profit above it is split into thirds.",
+      "wie": "Change only the blue cells on a yellow background. Sheet “Löhne” (wages): one row per pay group (people, hours per person and year, pay per hour including all components, employer cost factor). Sheet “Wegstufen” (path stages): assumptions such as pay floor, maximum pay range and planned base wage. Sheet “Gewinn” (profit): annual surplus, equity, maximum return. A made-up example is pre-filled (organic bakery, 60 employees); negative figures are savings."
+    },
+    "kreislauf": {
+      "titel": "Circular economy calculator (document 27)",
+      "was": "Works out repair café, swapping and second-hand: the cost-covering price per item for a swap shelf, shop and department store, every second-hand form with 0 to 100 % paid share, demand, appointments and volunteer hours of the repair café, and the saving per member on clothing, household goods and repairs. The sheet “Ab_wann” (from when) states from which member number (2 to 1,000) what is viable, in three scenarios.",
+      "wie": "You enter figures only on the sheet “Annahmen” (assumptions; blue, three scenarios each); all other sheets are formulas. The answers are on the sheet “Ab_wann”, the savings on the sheet “Ersparnis”; the check row must show 0. Values between the stages are not calculated. Almost all values are assumptions."
+    }
+  }
+}

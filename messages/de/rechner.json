@@ -1,0 +1,84 @@
+{
+  "ui": {
+    "meta_titel": "Rechner – Excel-Tabellen zum Herunterladen",
+    "meta_beschreibung": "Alle BtMM-Rechner als Excel-Datei zum Herunterladen: was jeder Rechner berechnet und wie du ihn benutzt. Modellrechnungen, keine Prognose.",
+    "kopf_titel": "Rechner",
+    "kopf_unter": "Excel-Tabellen zum Herunterladen, jeweils mit Erklärung: was sie berechnen und wie du sie benutzt.",
+    "intro": "Hier liegen die Rechner zu den BtMM-Dokumenten. Jede Karte sagt dir, was der Rechner berechnet und wie du ihn handhabst.",
+    "sprache_hinweis": "Die Tabellen selbst gibt es nur auf Deutsch. Die Erklärungen auf dieser Seite sind übersetzt.",
+    "allg_titel": "So gehst du mit allen Tabellen um",
+    "allg_1": "Alle Dateien sind .xlsx ohne Makros. Sie öffnen sich in Excel, LibreOffice, Numbers und Google Tabellen.",
+    "allg_2": "Gelbe Felder (oft mit blauer Schrift) sind Eingaben. Alles andere rechnet sich selbst, ändere es nicht.",
+    "allg_3": "Speichere deine Änderungen unter eigenem Namen, die Datei hier bleibt unverändert. Trage keine Namen, Adressen oder Gesundheitsangaben anderer Menschen ein.",
+    "allg_4": "Alle Zahlen sind Modellrechnungen auf offenen Annahmen, keine Prognose und keine Rechts-, Steuer- oder Anlageberatung. BtMM ist noch nicht gegründet.",
+    "liste_titel": "Die Rechner",
+    "sprung_titel": "Auf dieser Seite",
+    "was_titel": "Was berechnet dieser Rechner?",
+    "wie_titel": "Wie wird er gehandhabt?",
+    "datei": "Datei",
+    "format": "Format",
+    "groesse": "Größe",
+    "blaetter": "{n} Blätter",
+    "download": "Herunterladen",
+    "download_aria": "{titel} herunterladen",
+    "oeffnen": "Öffnen: mit Excel oder LibreOffice Calc (Datei speichern, dann öffnen). Eingeben: nur in die gelben Felder, alles andere rechnet sich selbst.",
+    "dokument": "Zum Dokument {nr}"
+  },
+  "items": {
+    "einfach": {
+      "titel": "BtMM einfach gerechnet (Dokument 00)",
+      "was": "Schätzt grob, was du im Monat sparst, wenn du Auto, Einkauf, Werkzeug, Raum und Wohnung mit anderen teilst, in einer Gemeinschaft oder zu dritt mit Freunden. Ergebnis: deine Ersparnis je Monat, davon abgezogen Beitrag, Dienst-Umlage und Lebensstandard-Beitrag, dann was dir jeden Monat bleibt und wie vielen Arbeitsstunden das entspricht.",
+      "wie": "Blatt „Gemeinschaft“: in Feld B4 die Zahl der Menschen wählen. Blatt „Dein Spar-Rechner“: in die gelben Felder deine eigenen Zahlen eintragen (Auto-Fixkosten und Kilometer, Lebensmittel, Wohnfläche und Miete, Raum, Werkzeug, Körperarbeit, Nettolohn je Stunde); Ja/Nein wählst du aus einer Liste. Die Spalte „Wie gerechnet“ erklärt jede Zeile, die Annahmen stehen im Blatt „Werte“ und lassen sich ändern."
+    },
+    "rechner09": {
+      "titel": "BtMM-Rechner, Drei-Säulen-Modell (Rechner 09)",
+      "was": "Der Hauptrechner: Er rechnet das Drei-Säulen-Modell von 2 Mitgliedern bis zum Länderverbund mit 1 Million Mitgliedern, in drei Szenarien (pessimistisch, realistisch, optimistisch). Säule 1: Ersparnis, Beitrag und Nutzen-Bilanz der Mitglieder. Säule 2: gleicher Stundenlohn der Gemeinschaftsbetriebe aus der Wertschöpfung. Säule 3: Kapitalbedarf und Kostenmiete für Gemeinschaftseigentum.",
+      "wie": "Lies zuerst das Blatt „Lies mich“. Blaue Zahlen in den Blättern „Annahmen“, „Stufen“ und „Felder“ sind Annahmen, die du ändern darfst; alles andere rechnet sich selbst. Die Kernzahlen und zwei Diagramme stehen im Blatt „Übersicht“. Im Blatt „Jahreskreis“ wählst du das Szenario in Feld B4 (1, 2 oder 3). Jede Eingangszahl ist eine Setzung, bis sie belegt ist."
+    },
+    "keim": {
+      "titel": "Keim-Tagebuch (Dokument 14)",
+      "was": "Vergleicht die echten Monatszahlen einer Keim-Gruppe mit der Modellrechnung. Ergebnis je Monat: Bilanz je Person, möglicher Stundenlohn, Zeitwohlstand in Stunden, ob das Aufbau-Budget eingehalten ist und wie weit die Gruppe über oder unter dem Modell liegt. Dazu fertige Sätze für die monatliche Video-Folge.",
+      "wie": "Blatt „Monate“: eine Zeile je Monat (bis zu 24), gelbe Felder ausfüllen: gesparte Beträge der ganzen Gruppe, Solidartopf, Einnahmen und Ausgaben des Kleingewerbes, bezahlte Stunden, Aufbaustunden je Person. Rechne mit echten Belegen, nicht mit Schätzungen. Die Blätter „Auswertung“ und „Video“ rechnen sich selbst. Das Blatt „Beispiel“ zeigt ein Muster mit erfundenen Zahlen."
+    },
+    "einnahmen": {
+      "titel": "Schnelle Einnahmen, Rechenmodell (Dokument 16)",
+      "was": "Misst 18 kleine Tätigkeiten und größere Betriebe an einer Messlatte: Welchen Rohertrag muss eine Arbeitsstunde bringen, damit ein Betrieb den Mindestlohn (14,60 €) oder den Ziel-Grundlohn (20 €) zahlen kann? Dazu: ab welcher Gemeinschaftsgröße eine Tätigkeit möglich ist, bis wohin sie wächst und ab wann sie sich rechnet. Ein weiteres Blatt rechnet Nebenverdienst und Freibeträge durch.",
+      "wie": "Blatt „Annahmen“: gelbe Felder anpassen (Mindestlohn, Ziel-Grundlohn, Fixkosten, Personen im ersten Betrieb), die Messlatte rechnet sich neu. Blatt „Tätigkeiten“: in den gelben Feldern Preis, Stunden, Material und Gebühr je Einheit überschreiben. Die meisten Stundenwerte sind Schätzungen oder Setzungen: Sie zeigen Rangfolge und Größenordnung, nicht deine Zahl."
+    },
+    "fahrplan": {
+      "titel": "Der große Fahrplan, Rechenmodell (Dokument 17)",
+      "was": "Zeigt, ab welcher Gemeinschaftsgröße und in welchem Jahr sich das Universum Häuser, Energieanlagen, eine Schule, Partnerzellen im Ausland und eine eigene Krankenkasse leisten kann. Der Zins-Check vergleicht Kostenmiete und Marktmiete bei verschiedenen Zinsen; weitere Blätter rechnen Energieanlage, Schulstart und Meilensteine.",
+      "wie": "Ändere die gelben Felder: Kaufpreis je m², Hausgröße, Eigenkapital-Quote, Zinssätze, Anlagenkosten, Klassen und Schüler, Meilenstein-Setzungen. Alle Ergebnisse rechnen sich neu. Jahr und Mitgliederzahl sind Setzungen, keine Prognose. Der Rechner nimmt 1 % Zins an; der Zins-Check zeigt, wie viel Direktkredit bei Bankzinsen nötig ist."
+    },
+    "demokratie": {
+      "titel": "Demokratie-Schlüssel, Rechenmodell (Dokument 18)",
+      "was": "Zeigt, wie viel Stimmkraft eine Zelle bei verschiedenen Abstimmungsregeln wirklich hat, gemessen als Wahrscheinlichkeit, dass ihre Stimme den Ausschlag gibt (Banzhaf-Index). Weitere Blätter zeigen, wie viele Stimmen eine Mehrheit braucht und wie viele sie blockieren, wie die Sitze im Aufsichtsrat verteilt werden und welche Gremien in welcher Größe nötig sind.",
+      "wie": "Blatt „Stimmkraft“: in B6 bis B11 die Mitgliederzahl je Zelle eintragen (bis zu sechs Zellen; leer oder 0 heißt keine Zelle), zum Beispiel 18, 12, 8, 5, 3. Die Tabelle zeigt den Machtanteil je Regel. Blatt „Mehrheiten“: abgegebene Stimmen (B3), Mehrheitsstufen und Zahl der Stimmberechtigten (B14) eintragen. Die Blätter „Gremien“, „Zuständigkeiten“ und „Simulation“ sind zum Nachlesen. Außer „Köpfe“ sind alle Regeln Vorschläge."
+    },
+    "soziale": {
+      "titel": "Soziale Zahlen, Rechenmodell (Dokument 19)",
+      "was": "Rechnet die sozialen Zahlen der Gemeinschaft vom Keim bis zur Million Mitglieder: Beiträge nach Größe und Einkommen, Lohnpfad über 20 €, Solidarfonds, Altersvorsorge und Rentenlücke, Späteintritt, Kinderbetreuung sowie Stresstests und Lohnfortzahlung bei Ausfall. Dazu Alterungsmodelle (Demografie) in mehreren Fällen und die Frage, was für das System möglich wird.",
+      "wie": "Blatt „Annahmen“: Eingaben sind blau auf gelbem Grund (zum Beispiel Arbeitgeber-Faktor, bezahlte Stunden, Solidarbeitrag, Ziel-Grundlohn); alles andere ist Formel. Auch in den übrigen Blättern sind Eingaben blau. Ändere eine Annahme, und die Blätter rechnen neu. Der Zahlenstatus (B belegt, E Schätzung, S Setzung) steht je Zeile. Alle Werte sind Modellrechnung, keine Zusage."
+    },
+    "bildung": {
+      "titel": "Bildung finanzieren, Rechenmodell (Dokument 21)",
+      "was": "Rechnet vier Dinge: (1) was Nachweise und Abschlüsse kosten und welche Bahn (A, B oder C) passt, (2) wie lange eine einkommensabhängige Rückzahlung dauert, (3) wie weit ein Qualifizierungsfonds trägt, wenn Rückzahlungen zurückfließen, (4) ob sich ein Meisterbrief für die Gemeinschaft rechnet. Dazu: Bindungsdauer, Entschädigung bei Abwanderung und eine Vorlage für das Kompetenz-Inventar.",
+      "wie": "Ändere die gelben Felder, zum Beispiel in „Annahmen“ (Bildungsanteil, Förderbetrag, Rückzahlungsquote, Freigrenze), „Rückzahlung“, „Nutzen“ und „Entschädigung“; alle Ergebnisse rechnen sich neu. Im Blatt „Inventar“ trägst du mit Kürzeln statt Namen ein, welche Nachweise da sind und welche fehlen, nur mit Einwilligung. Der Fonds ist ein Vorschlag."
+    },
+    "ausfall": {
+      "titel": "Ausfall-Check der Zelle (Dokument 23)",
+      "was": "Beantwortet drei Fragen: (1) Hat jede tragende Aufgabe, jedes Tier und jede Betreuung eine Vertretung, die es wirklich kann? Das zeigt eine Ampel (grün, gelb, rot). (2) Wie viele Stunden Versorgung pro Woche braucht die Zelle bei Ausfällen, und trägt das die Bereitschaft? (3) Was brauchen die Tiere, und weiß die Vertretung Bescheid?",
+      "wie": "Fülle die gelben Felder aus: Blatt „Ausfall-Check“ (benannte Vertretungen, geübt ja/nein, Notfallkarte ja/nein), „Tiere“ (Anzahl, Minuten pro Tag, Notfallkarte) und „Kapazität“ (Mitglieder, Anteil Bereitschaft, Stunden). Trage Rollen statt Namen ein und keine Gesundheitsdaten. Die Beispielwerte (Zelle mit 20 Mitgliedern, kleiner Hof) ersetzt du durch deine. Grün heißt geregelt und geübt, nicht sicher."
+    },
+    "wegstufen": {
+      "titel": "Wegstufen-Check für Unternehmen (Dokument 24)",
+      "was": "Für ein Unternehmen, das eine Wegvereinbarung erwägt: Wie groß ist die Lohnspanne heute, was kostet Wegstufe II (Begrenzen) auf drei Wegen (II-A, II-B, II-C), was Wegstufe III (Binden)? Ein weiteres Blatt zeigt, wie viel Verzinsung das Kapital höchstens bekommt und wie der Gewinn darüber in Dritteln geteilt wird.",
+      "wie": "Ändere nur die blauen Felder auf gelbem Grund. Blatt „Löhne“: eine Zeile je Lohngruppe (Personen, Stunden je Person und Jahr, Vergütung je Stunde mit allen Bestandteilen, Faktor Arbeitgeberkosten). Blatt „Wegstufen“: Annahmen wie Lohnuntergrenze, Höchstspanne und Plan-Grundlohn. Blatt „Gewinn“: Jahresüberschuss, Eigenkapital, Höchstverzinsung. Voreingetragen ist ein ausgedachtes Beispiel (Bio-Bäckerei, 60 Beschäftigte); negative Zahlen sind Ersparnis."
+    },
+    "kreislauf": {
+      "titel": "Kreislauf-Rechner (Dokument 27)",
+      "was": "Rechnet Repair-Café, Tauschen und Second-Hand: den kostendeckenden Preis je Teil für Tauschregal, Laden und Kaufhaus, jede Second-Hand-Form mit 0 bis 100 % bezahltem Anteil, Nachfrage, Termine und Ehrenamts-Stunden des Repair-Cafés sowie die Ersparnis je Mitglied bei Kleidung, Hausrat und Reparatur. Das Blatt „Ab_wann“ nennt, ab welcher Mitgliederzahl (2 bis 1.000) was trägt, in drei Szenarien.",
+      "wie": "Zahlen gibst du nur im Blatt „Annahmen“ ein (blau, je drei Szenarien); alle anderen Blätter sind Formeln. Die Antworten stehen im Blatt „Ab_wann“, die Ersparnis im Blatt „Ersparnis“ (die Prüfzeile muss 0 zeigen). Zwischenwerte zwischen den Stufen sind nicht gerechnet. Fast alle Werte sind Setzungen."
+    }
+  }
+}

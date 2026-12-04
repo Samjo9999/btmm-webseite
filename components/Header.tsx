@@ -23,6 +23,7 @@ export function Header({ locale }: { locale: Locale }) {
     { href: '/so-funktionierts', label: "So funktioniert's" },
     { href: '/wissen', label: 'Wissen' },
     { href: '/dokumente', label: t('nav.dokumente') },
+    { href: '/rechner', label: t('nav.rechner') },
     { href: '/app', label: t('nav.app') },
     { href: '/zellen', label: t('nav.zellen') },
     { href: '/presse', label: t('nav.presse') },
@@ -76,7 +77,7 @@ export function Header({ locale }: { locale: Locale }) {
         </Link>
 
         {/* Desktop Nav */}
-        <nav className="hidden lg:flex items-center gap-1 flex-1">
+        <nav className="hidden xl:flex items-center gap-1 flex-1">
           {navItems.map((item) => (
             <Link
               key={item.href}
@@ -166,7 +167,7 @@ export function Header({ locale }: { locale: Locale }) {
           {/* Mobile Menu Toggle */}
           <button
             onClick={() => setMenuOpen(!menuOpen)}
-            className="lg:hidden flex items-center p-1 bg-transparent border-none cursor-pointer"
+            className="xl:hidden flex items-center p-1 bg-transparent border-none cursor-pointer"
             style={{ color: 'var(--btb-dunkel)' }}
             aria-label="Menü öffnen"
           >
@@ -178,7 +179,7 @@ export function Header({ locale }: { locale: Locale }) {
       {/* Mobile Menu */}
       {menuOpen && (
         <div
-          className="lg:hidden"
+          className="xl:hidden"
           style={{
             background: 'var(--btb-weiss)',
             borderTop: '1px solid var(--btb-creme)',

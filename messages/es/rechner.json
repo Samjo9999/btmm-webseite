@@ -1,0 +1,84 @@
+{
+  "ui": {
+    "meta_titel": "Calculadoras – hojas de Excel para descargar",
+    "meta_beschreibung": "Todas las calculadoras de BtMM como archivo de Excel: qué calcula cada una y cómo usarla. Cálculos de modelo, no previsiones.",
+    "kopf_titel": "Calculadoras",
+    "kopf_unter": "Hojas de Excel para descargar, cada una con una explicación de lo que calcula y cómo se usa.",
+    "intro": "Aquí están las calculadoras de los documentos de BtMM. Cada ficha te dice qué calcula la herramienta y cómo manejarla.",
+    "sprache_hinweis": "Las hojas de cálculo solo existen en alemán. Las explicaciones de esta página están traducidas.",
+    "allg_titel": "Cómo trabajar con todas las hojas",
+    "allg_1": "Todos los archivos son .xlsx sin macros. Se abren en Excel, LibreOffice, Numbers y Hojas de cálculo de Google.",
+    "allg_2": "Las celdas amarillas (a menudo con texto azul) son entradas. Todo lo demás se calcula solo, no lo cambies.",
+    "allg_3": "Guarda tus cambios con un nombre propio; el archivo de aquí no cambia. No introduzcas nombres, direcciones ni datos de salud de otras personas.",
+    "allg_4": "Todas las cifras son cálculos de modelo con supuestos abiertos. No son previsiones ni asesoramiento jurídico, fiscal o de inversión. BtMM todavía no está fundada.",
+    "liste_titel": "Las calculadoras",
+    "sprung_titel": "En esta página",
+    "was_titel": "¿Qué calcula esta herramienta?",
+    "wie_titel": "¿Cómo se usa?",
+    "datei": "Archivo",
+    "format": "Formato",
+    "groesse": "Tamaño",
+    "blaetter": "{n} hojas",
+    "download": "Descargar",
+    "download_aria": "Descargar {titel}",
+    "oeffnen": "Abrir con Excel o LibreOffice Calc (guardar el archivo y luego abrirlo). Escribir solo en las celdas amarillas; todo lo demás se calcula solo.",
+    "dokument": "Ir al documento {nr}"
+  },
+  "items": {
+    "einfach": {
+      "titel": "BtMM calculado de forma sencilla (documento 00)",
+      "was": "Estima a grandes rasgos cuánto ahorras al mes si compartes coche, compras, herramientas, espacio de trabajo y vivienda con otras personas, en una comunidad o solo con dos o tres amistades. Resultado: tu ahorro mensual, menos la cuota, el recargo por servicios y la aportación al nivel de vida, y después lo que te queda cada mes y a cuántas horas de trabajo equivale.",
+      "wie": "Hoja «Gemeinschaft» (comunidad): elige el número de personas en la celda B4. Hoja «Dein Spar-Rechner» (tu calculadora de ahorro): introduce tus propias cifras en las celdas amarillas (costes fijos del coche y kilómetros, alimentación, superficie y alquiler, espacio de trabajo, herramientas, sesiones de trabajo corporal, salario neto por hora); en las casillas sí/no eliges de una lista. La columna «Wie gerechnet» (cómo se calcula) explica cada fila; los supuestos están en la hoja «Werte» (valores) y se pueden cambiar."
+    },
+    "rechner09": {
+      "titel": "Calculadora BtMM, modelo de tres pilares (calculadora 09)",
+      "was": "La calculadora principal: calcula el modelo de tres pilares desde 2 miembros hasta una federación de países con 1 millón de miembros, en tres escenarios (pesimista, realista, optimista). Pilar 1: ahorro, cuota y balance de beneficio de los miembros. Pilar 2: el mismo salario por hora de las empresas comunitarias, a partir del valor añadido. Pilar 3: necesidad de capital y alquiler a coste para la propiedad comunitaria.",
+      "wie": "Lee primero la hoja «Lies mich» (léeme). Los números azules de las hojas «Annahmen» (supuestos), «Stufen» (etapas) y «Felder» (campos) son supuestos que puedes cambiar; todo lo demás se calcula solo. Las cifras clave y dos gráficos están en la hoja «Übersicht» (resumen). En la hoja «Jahreskreis» (ciclo anual) eliges el escenario en la celda B4 (1, 2 o 3). Cada cifra de entrada es un supuesto mientras no esté documentada."
+    },
+    "keim": {
+      "titel": "Diario del germen (documento 14)",
+      "was": "Compara las cifras reales mensuales de un grupo germen con el cálculo del modelo. Resultado por mes: balance por persona, salario por hora posible, riqueza de tiempo en horas, si se cumple el presupuesto de puesta en marcha y cuánto se está por encima o por debajo del modelo. También ofrece frases preparadas para el episodio de vídeo mensual.",
+      "wie": "Hoja «Monate» (meses): una fila por mes (hasta 24); rellena las celdas amarillas: importes ahorrados por todo el grupo, fondo solidario, ingresos y gastos del pequeño negocio, horas pagadas, horas de puesta en marcha por persona. Usa justificantes reales, no estimaciones. Las hojas «Auswertung» (evaluación) y «Video» se calculan solas. La hoja «Beispiel» (ejemplo) muestra un modelo con cifras inventadas."
+    },
+    "einnahmen": {
+      "titel": "Ingresos rápidos, modelo de cálculo (documento 16)",
+      "was": "Mide 18 pequeñas actividades y empresas mayores con una vara de medir: ¿qué rendimiento bruto debe aportar una hora de trabajo para que una empresa pueda pagar el salario mínimo (14,60 €) o el salario base objetivo (20 €)? Muestra además desde qué tamaño de comunidad es posible una actividad, hasta dónde crece y desde cuándo resulta rentable. Otra hoja calcula ingresos complementarios y franquicias.",
+      "wie": "Hoja «Annahmen» (supuestos): ajusta las celdas amarillas (salario mínimo, salario base objetivo, costes fijos, personas en la primera empresa); la vara de medir se recalcula. Hoja «Tätigkeiten» (actividades): sobrescribe en las celdas amarillas el precio, las horas, el material y la tasa por unidad. La mayoría de los valores por hora son estimaciones o supuestos: muestran el orden y la magnitud, no tu cifra."
+    },
+    "fahrplan": {
+      "titel": "La gran hoja de ruta, modelo de cálculo (documento 17)",
+      "was": "Muestra desde qué tamaño de comunidad y en qué año el universo puede permitirse casas, instalaciones de energía, una escuela, células asociadas en el extranjero y un seguro médico propio. La comprobación de intereses compara el alquiler a coste con el alquiler de mercado con distintos tipos de interés; otras hojas calculan una instalación de energía, la puesta en marcha de una escuela y los hitos.",
+      "wie": "Cambia las celdas amarillas: precio de compra por m², tamaño de la casa, cuota de capital propio, tipos de interés, costes de la instalación, clases y alumnos, supuestos de los hitos. Todos los resultados se recalculan. El año y el número de miembros son supuestos, no previsiones. La calculadora supone un 1 % de interés; la comprobación de intereses muestra cuánto préstamo directo hace falta con los tipos bancarios."
+    },
+    "demokratie": {
+      "titel": "Clave democrática, modelo de cálculo (documento 18)",
+      "was": "Muestra cuánto poder de voto tiene realmente una célula con distintas reglas de votación, medido como la probabilidad de que su voto sea decisivo (índice de Banzhaf). Otras hojas muestran cuántos votos necesita una mayoría y cuántos la bloquean, cómo se reparten los puestos del consejo de supervisión y qué órganos hacen falta según el tamaño.",
+      "wie": "Hoja «Stimmkraft» (poder de voto): introduce en B6 a B11 el número de miembros por célula (hasta seis células; vacío o 0 significa que no hay célula), por ejemplo 18, 12, 8, 5, 3. La tabla muestra la cuota de poder según cada regla. Hoja «Mehrheiten» (mayorías): introduce los votos emitidos (B3), los niveles de mayoría y el número de personas con derecho a voto (B14). Las hojas «Gremien», «Zuständigkeiten» y «Simulation» son de consulta. Salvo «una persona, un voto», todas las reglas son propuestas."
+    },
+    "soziale": {
+      "titel": "Cifras sociales, modelo de cálculo (documento 19)",
+      "was": "Calcula las cifras sociales de la comunidad desde el germen hasta un millón de miembros: cuotas según tamaño e ingresos, trayectoria salarial por encima de 20 €, fondo solidario, previsión para la vejez y brecha de pensión, ingreso tardío, cuidado infantil, además de pruebas de estrés y continuación del salario en caso de ausencia. Incluye modelos de envejecimiento (demografía) en varios casos y la pregunta de qué se hace posible para el sistema.",
+      "wie": "Hoja «Annahmen» (supuestos): las entradas son azules sobre fondo amarillo (por ejemplo factor del empleador, horas pagadas, aportación solidaria, salario base objetivo); todo lo demás es fórmula. En las demás hojas las entradas también son azules. Cambia un supuesto y las hojas se recalculan. El estado de la cifra (B documentada, E estimación, S supuesto) figura en cada fila. Todos los valores son cálculos de modelo, no promesas."
+    },
+    "bildung": {
+      "titel": "Financiar la formación, modelo de cálculo (documento 21)",
+      "was": "Calcula cuatro cosas: (1) cuánto cuestan los certificados y títulos y qué vía (A, B o C) encaja, (2) cuánto dura una devolución según los ingresos, (3) hasta dónde llega un fondo de cualificación cuando vuelven las devoluciones, (4) si un título de maestro compensa a la comunidad. Además: duración del compromiso, indemnización por abandono y una plantilla para el inventario de competencias.",
+      "wie": "Cambia las celdas amarillas, por ejemplo en «Annahmen» (cuota de formación, importe de la ayuda, tasa de devolución, umbral exento), «Rückzahlung» (devolución), «Nutzen» (beneficio) y «Entschädigung» (indemnización); todos los resultados se recalculan. En la hoja «Inventar» (inventario) anotas, con iniciales en lugar de nombres, qué acreditaciones hay y cuáles faltan, solo con consentimiento. El fondo es una propuesta."
+    },
+    "ausfall": {
+      "titel": "Control de ausencias de la célula (documento 23)",
+      "was": "Responde a tres preguntas: (1) ¿Tiene cada tarea clave, cada animal y cada cuidado una persona suplente que realmente sepa hacerlo? Lo muestra un semáforo (verde, amarillo, rojo). (2) ¿Cuántas horas de atención por semana necesita la célula ante ausencias y puede cubrirlas la reserva voluntaria? (3) ¿Qué necesitan los animales y lo sabe la persona suplente?",
+      "wie": "Rellena las celdas amarillas: hoja «Ausfall-Check» (suplentes nombrados, practicado sí/no, tarjeta de emergencia sí/no), «Tiere» (animales: número, minutos al día, tarjeta de emergencia) y «Kapazität» (capacidad: miembros, parte en reserva, horas). Introduce funciones en lugar de nombres y ningún dato de salud. Sustituye los valores de ejemplo (célula de 20 miembros, finca pequeña) por los tuyos. Verde significa regulado y practicado, no seguro."
+    },
+    "wegstufen": {
+      "titel": "Control de etapas para empresas (documento 24)",
+      "was": "Para una empresa que estudia un acuerdo de camino: ¿qué amplitud salarial tiene hoy, cuánto cuesta la etapa II (limitar) por tres vías (II-A, II-B, II-C) y cuánto la etapa III (vincular)? Otra hoja muestra la remuneración máxima del capital y cómo se reparte en tercios el beneficio que queda por encima.",
+      "wie": "Cambia solo las celdas azules sobre fondo amarillo. Hoja «Löhne» (salarios): una fila por grupo salarial (personas, horas por persona y año, retribución por hora con todos sus componentes, factor de costes del empleador). Hoja «Wegstufen» (etapas): supuestos como suelo salarial, amplitud máxima y salario base previsto. Hoja «Gewinn» (beneficio): excedente anual, capital propio, remuneración máxima. Viene rellenado un ejemplo inventado (panadería ecológica, 60 empleados); las cifras negativas son ahorro."
+    },
+    "kreislauf": {
+      "titel": "Calculadora de economía circular (documento 27)",
+      "was": "Calcula café de reparación, trueque y segunda mano: el precio que cubre costes por artículo para una estantería de intercambio, una tienda y unos grandes almacenes, cada forma de segunda mano con 0 a 100 % de parte remunerada, la demanda, las citas y las horas de voluntariado del café de reparación, y el ahorro por miembro en ropa, menaje y reparaciones. La hoja «Ab_wann» (desde cuándo) indica desde qué número de miembros (2 a 1.000) qué es viable, en tres escenarios.",
+      "wie": "Solo introduces cifras en la hoja «Annahmen» (supuestos; azul, tres escenarios cada una); todas las demás hojas son fórmulas. Las respuestas están en la hoja «Ab_wann» y el ahorro en la hoja «Ersparnis»; la fila de control debe mostrar 0. Los valores entre etapas no se calculan. Casi todos los valores son supuestos."
+    }
+  }
+}

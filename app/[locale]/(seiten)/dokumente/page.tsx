@@ -80,6 +80,10 @@ export default function DokumentePage({ params }: { params: { locale: string } }
               </ul>
             </div>
           ))}
+          <p style={{ fontSize: '0.95rem', marginBottom: '0.75rem' }}>
+            Die Rechner zu den Dokumenten (Excel) findest du auf der Seite{' '}
+            <Link href={`/${params.locale}/rechner`} style={{ color: 'var(--btb-oliv)' }}>Rechner</Link>.
+          </p>
           <p style={{ fontSize: '0.9rem', opacity: 0.75 }}>
             <Link href={`/${params.locale}/impressum`} style={{ color: 'var(--btb-oliv)' }}>Impressum</Link>
           </p>
