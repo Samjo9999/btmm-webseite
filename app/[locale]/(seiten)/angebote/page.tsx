@@ -6,6 +6,7 @@ import { HeroImageLightbox } from '@/components/HeroImageLightbox'
 import { AngeboteAccordion } from '@/components/AngeboteAccordion'
 import { BtmmShopKarte } from '@/components/BtmmShopKarte'
 import { ZehnfingerTrainerKarte } from '@/components/ZehnfingerTrainerKarte'
+import { HERO } from '@/lib/heroBilder'
 
 export const dynamic = 'force-dynamic'
 
@@ -18,6 +19,7 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 export default async function AngebotePage() {
+  const tHero = await getTranslations('heroBilder')
   const t = await getTranslations('angebote')
 
   return (
@@ -31,15 +33,15 @@ export default async function AngebotePage() {
         textAlign: 'center',
       }}>
         <Image
-          src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1920&q=80"
-          alt="Berglandschaft – Natur als Inspiration"
+          src={HERO.h07}
+          alt={tHero('h07')}
           fill
           style={{ objectFit: 'cover' }}
           priority
         />
         <HeroImageLightbox
-          src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1920&q=80"
-          alt="Berglandschaft – Natur als Inspiration"
+          src={HERO.h07}
+          alt={tHero('h07')}
         />
         <div className="hero-text" style={{ maxWidth: 680, position: 'relative', zIndex: 2 }}>
           <SectionReveal>

@@ -7,6 +7,7 @@ import { SectionReveal } from '@/components/AnimatedCounter'
 import { HeroImageLightbox } from '@/components/HeroImageLightbox'
 import { NextAvailabilityFloat } from '@/components/NextAvailabilityFloat'
 import contactData from '@/data/contact.json'
+import { HERO } from '@/lib/heroBilder'
 
 export const dynamic = 'force-dynamic'
 
@@ -16,6 +17,7 @@ export const metadata: Metadata = {
 }
 
 export default async function AblaufPage() {
+  const tHero = await getTranslations('heroBilder')
   const t = await getTranslations('koerperarbeit')
 
   const schritte = [
@@ -35,15 +37,15 @@ export default async function AblaufPage() {
         padding: '5rem 1.5rem 4rem', textAlign: 'center',
       }}>
         <Image
-          src="https://images.unsplash.com/photo-1600618528240-fb9fc964b853?w=1920&q=80"
-          alt="Ruhiger Raum für Körperarbeit — Raum für Veränderung"
+          src={HERO.h09}
+          alt={tHero('h09')}
           fill
           style={{ objectFit: 'cover' }}
           priority
         />
         <HeroImageLightbox
-          src="https://images.unsplash.com/photo-1600618528240-fb9fc964b853?w=1920&q=80"
-          alt="Ruhiger Raum für Körperarbeit — Raum für Veränderung"
+          src={HERO.h09}
+          alt={tHero('h09')}
         />
         <div className="hero-text" style={{ maxWidth: 640, position: 'relative', zIndex: 2 }}>
           <p style={{ color: 'var(--btb-creme)', opacity: 0.6, marginBottom: '0.5rem', fontSize: '0.9rem' }}>

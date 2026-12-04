@@ -16,7 +16,7 @@ export function bildnachweiseMd(d) {
   const z = []
   z.push('# Bildnachweise')
   z.push('')
-  z.push(`Stand ${d.stand}. Ein Teil der Fotos steht unter der Unsplash-Lizenz (${d.lizenzUrl}): kostenlos nutzbar, auch gewerblich, ohne Namensnennungspflicht. Wir nennen die Fotografinnen und Fotografen trotzdem. Diese Einträge sind echte Fotos (unter anderem Social-Bilder und das Kosten-Bild). Die Grafik der Eingangstür, die Fotos im Kennenlern-Weg und die Inhaltsbilder der Körperarbeit-Seiten sind KI-Bilder. Video und Musik der Hymne wurden ebenfalls mit KI erstellt.`)
+  z.push(`Stand ${d.stand}. Ein Teil der Fotos steht unter der Unsplash-Lizenz (${d.lizenzUrl}): kostenlos nutzbar, auch gewerblich, ohne Namensnennungspflicht. Wir nennen die Fotografinnen und Fotografen trotzdem. Diese Einträge sind echte Fotos (Social-Bilder, nicht auf der Website eingebunden). Die Grafik der Eingangstür, die Fotos im Kennenlern-Weg, die Kopfbilder der Seiten und die Inhaltsbilder der Körperarbeit-Seiten sind KI-Bilder. Video und Musik der Hymne wurden ebenfalls mit KI erstellt.`)
   z.push('')
   z.push('Diese Datei wird aus `data/bildnachweise.json` erzeugt (`node scripts/bildnachweise-md.mjs`). Nicht von Hand ändern.')
   z.push('')
@@ -36,7 +36,7 @@ export function bildnachweiseMd(d) {
   z.push('')
   z.push('Die Grafik der Eingangstür (Holztür) wurde mit KI erstellt. Sie bleibt in der Fassung, die vor dem Austausch der Weg- und Kostenbilder im Einsatz war. Das Logo ist Teil der Grafik.')
   z.push('')
-  z.push('Die Fotos im Kennenlern-Weg und die Inhaltsbilder der Körperarbeit-Seiten sind KI-Bilder.')
+  z.push('Die Fotos im Kennenlern-Weg, die Kopfbilder der Seiten und die Inhaltsbilder der Körperarbeit-Seiten sind KI-Bilder.')
   z.push('')
   z.push('Die Hymne-Videos (Bild und Ton) und die Hymne-Datei (Musik) wurden mit KI erstellt. Die Social-Videos sind nicht auf der Website eingebunden; die Musik läuft auf der Seite Mitmachen.')
   z.push('')
@@ -54,14 +54,16 @@ export function bildnachweiseMd(d) {
   z.push('| --- | --- |')
   for (const e of d.eigene) z.push(`| \`${e.datei}\` | ${e.hinweis} |`)
   z.push('')
-  z.push('## Per Link eingebundene Unsplash-Kopfbilder')
-  z.push('')
-  z.push('Diese Fotos werden direkt von images.unsplash.com geladen (Unsplash-Lizenz). Der Name der Fotografin oder des Fotografen ist über die Bild-ID nicht ermittelbar und noch offen.')
-  z.push('')
-  z.push('| Bild-URL | Verwendet auf |')
-  z.push('| --- | --- |')
-  for (const e of d.extern) z.push(`| ${e.url} | ${e.seiten.length} Seite(n) |`)
-  z.push('')
+  if (d.extern.length) {
+    z.push('## Per Link eingebundene Unsplash-Kopfbilder')
+    z.push('')
+    z.push('Diese Fotos werden direkt von images.unsplash.com geladen (Unsplash-Lizenz). Der Name der Fotografin oder des Fotografen ist über die Bild-ID nicht ermittelbar und noch offen.')
+    z.push('')
+    z.push('| Bild-URL | Verwendet auf |')
+    z.push('| --- | --- |')
+    for (const e of d.extern) z.push(`| ${e.url} | ${e.seiten.length} Seite(n) |`)
+    z.push('')
+  }
   return z.join('\n')
 }
 

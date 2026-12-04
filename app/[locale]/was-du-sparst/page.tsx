@@ -1,9 +1,10 @@
 /* eslint-disable @typescript-eslint/no-unused-vars */
 import { LernVideoBlock } from '@/components/btmm/LernVideo'
 import type { Metadata } from 'next'
-import { setRequestLocale } from 'next-intl/server'
+import { setRequestLocale, getTranslations } from 'next-intl/server'
 import { SeitenKopf, Abschnitt, Karte, Offen, Rechnung, Knopf, WeiterLinks, JsonLd, SeitenRahmen, Marke } from '@/components/btmm/Bausteine'
 import { seitenMeta, breadcrumbLd, absUrl, href, ORGANISATION_LD, KONTAKT_MAIL, SEITEN } from '@/lib/seiten'
+import { HERO } from '@/lib/heroBilder'
 
 type P = { params: { locale: string } }
 export function generateMetadata({ params }: P): Metadata { return seitenMeta('wasDuSparst', params.locale) }
@@ -16,14 +17,15 @@ const BEISPIELE = [
   { leute: '100 Leute', betrag: 'rund 490 €', text: 'nach allen Beiträgen' },
 ]
 
-export default function Seite({ params: { locale } }: P) {
+export default async function Seite({ params: { locale } }: P) {
   setRequestLocale(locale)
+  const tHero = await getTranslations('heroBilder')
   return (
     <SeitenRahmen>
       <JsonLd daten={[ORGANISATION_LD, breadcrumbLd(['start', 'wasDuSparst'], locale),
         { '@type': 'WebPage', name: SEITEN.wasDuSparst.titel, url: absUrl('wasDuSparst', locale), description: SEITEN.wasDuSparst.beschreibung }]} />
       <SeitenKopf titel="Was du sparst" unterzeile="Lohnt sich gemeinsames Einkaufen und Autoteilen? Rechenbeispiele – ehrlich als Rechnung gekennzeichnet."
-        bild="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=1920&q=80" bildAlt="Menschen gemeinsam draußen" />
+        bild={HERO.h08} bildAlt={tHero('h08')} />
       <div className="btmm-inhalt">
         <Abschnitt titel="Mehr Geld im Monat, laut Rechnung">
           <div className="btmm-raster">

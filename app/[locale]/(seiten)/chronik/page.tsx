@@ -1,8 +1,10 @@
 import type { Metadata } from 'next'
+import { getTranslations } from 'next-intl/server'
 import Image from 'next/image'
 import { supabase } from '@/lib/supabase'
 import { SectionReveal } from '@/components/AnimatedCounter'
 import { HeroImageLightbox } from '@/components/HeroImageLightbox'
+import { HERO } from '@/lib/heroBilder'
 
 export const dynamic = 'force-dynamic'
 export const revalidate = 0
@@ -42,6 +44,7 @@ function formatDate(iso: string): string {
 }
 
 export default async function ChronikPage() {
+  const tHero = await getTranslations('heroBilder')
   const { data: entries } = supabase
     ? await supabase
     .from('chronicle_entries')
@@ -76,15 +79,15 @@ export default async function ChronikPage() {
         }}
       >
         <Image
-          src="https://images.unsplash.com/photo-1457369804613-52c61a468e7d?w=1920&q=80"
-          alt="Altes Buch - unsere Geschichte"
+          src={HERO.h12}
+          alt={tHero('h12')}
           fill
           style={{ objectFit: 'cover' }}
           priority
         />
         <HeroImageLightbox
-          src="https://images.unsplash.com/photo-1457369804613-52c61a468e7d?w=1920&q=80"
-          alt="Altes Buch - unsere Geschichte"
+          src={HERO.h12}
+          alt={tHero('h12')}
         />
         <div
           className="hero-text"

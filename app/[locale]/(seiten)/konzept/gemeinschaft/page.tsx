@@ -5,6 +5,7 @@ import { getTranslations } from 'next-intl/server'
 import Link from 'next/link'
 import { SectionReveal } from '@/components/AnimatedCounter'
 import { HeroImageLightbox } from '@/components/HeroImageLightbox'
+import { HERO } from '@/lib/heroBilder'
 
 export const dynamic = 'force-dynamic'
 
@@ -14,6 +15,7 @@ export const metadata: Metadata = {
 }
 
 export default async function GemeinschaftPage({ params: { locale } }: { params: { locale: string } }) {
+  const tHero = await getTranslations('heroBilder')
   const t = await getTranslations('konzept')
 
   return (
@@ -25,15 +27,15 @@ export default async function GemeinschaftPage({ params: { locale } }: { params:
         padding: '5rem 1.5rem 4rem', textAlign: 'center',
       }}>
         <Image
-          src="https://images.unsplash.com/photo-1511497584788-876760111969?w=1920&q=80"
-          alt="Waldlichtung – Gemeinschaft im Licht"
+          src={HERO.h03}
+          alt={tHero('h03')}
           fill
           style={{ objectFit: 'cover' }}
           priority
         />
         <HeroImageLightbox
-          src="https://images.unsplash.com/photo-1511497584788-876760111969?w=1920&q=80"
-          alt="Waldlichtung – Gemeinschaft im Licht"
+          src={HERO.h03}
+          alt={tHero('h03')}
         />
         <div className="hero-text" style={{ maxWidth: 640, position: 'relative', zIndex: 2 }}>
           <p style={{ color: 'var(--btb-creme)', opacity: 0.6, marginBottom: '0.5rem', fontSize: '0.9rem' }}>

@@ -4,7 +4,8 @@ import { LernVideoBlock } from '@/components/btmm/LernVideo'
 import { AktuellerDokumentenstand } from '@/components/btmm/AktuellerDokumentenstand'
 // BTMM-ADD-SO-FUNKTIONIERTS-IMPORT-END
 import type { Metadata } from 'next'
-import { setRequestLocale } from 'next-intl/server'
+import { HERO } from '@/lib/heroBilder'
+import { setRequestLocale, getTranslations } from 'next-intl/server'
 import { SeitenKopf, Abschnitt, Karte, Offen, Rechnung, Knopf, WeiterLinks, JsonLd, SeitenRahmen, Marke } from '@/components/btmm/Bausteine'
 import { seitenMeta, breadcrumbLd, absUrl, href, ORGANISATION_LD, KONTAKT_MAIL, SEITEN } from '@/lib/seiten'
 
@@ -17,8 +18,9 @@ const STUFEN = [
   { name: 'Gründen, sobald es geht', text: 'Wenn es trägt, gründen wir die Genossenschaft, also einen gemeinsamen Betrieb, der allen gehört. Vorher lassen wir uns kostenlos von Fachleuten beraten.' },
 ]
 
-export default function Seite({ params: { locale } }: P) {
+export default async function Seite({ params: { locale } }: P) {
   setRequestLocale(locale)
+  const tHero = await getTranslations('heroBilder')
   return (
     <SeitenRahmen>
       <JsonLd daten={[
@@ -28,7 +30,7 @@ export default function Seite({ params: { locale } }: P) {
           step: STUFEN.map((s, i) => ({ '@type': 'HowToStep', position: i + 1, name: s.name, text: s.text })) },
       ]} />
       <SeitenKopf titel="So funktioniert's" unterzeile="In drei Stufen von drei Leuten zur Genossenschaft – klein anfangen, teilen, gründen."
-        bild="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1920&q=80" bildAlt="Weites Feld im Licht" />
+        bild={HERO.h06} bildAlt={tHero('h06')} />
       <div className="btmm-inhalt">
 {/* BTMM-ADD-SO-FUNKTIONIERTS-STAND-START */}
 <AktuellerDokumentenstand locale={locale} thema="grundlagen" />

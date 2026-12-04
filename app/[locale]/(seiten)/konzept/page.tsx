@@ -5,6 +5,7 @@ import Link from 'next/link'
 import { TrendingUp, Users, Globe, ArrowRight, Scale, Leaf, Heart, Shield } from 'lucide-react'
 import { SectionReveal } from '@/components/AnimatedCounter'
 import { HeroImageLightbox } from '@/components/HeroImageLightbox'
+import { HERO } from '@/lib/heroBilder'
 
 export const dynamic = 'force-dynamic'
 
@@ -14,6 +15,7 @@ export const metadata: Metadata = {
 }
 
 export default async function KonzeptPage() {
+  const tHero = await getTranslations('heroBilder')
   const t = await getTranslations('konzept')
   const tc = await getTranslations('common')
 
@@ -28,15 +30,15 @@ export default async function KonzeptPage() {
         textAlign: 'center',
       }}>
         <Image
-          src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?w=1920&q=80"
-          alt="Baumkrone – das Konzept von unten nach oben"
+          src={HERO.h02}
+          alt={tHero('h02')}
           fill
           style={{ objectFit: 'cover' }}
           priority
         />
         <HeroImageLightbox
-          src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?w=1920&q=80"
-          alt="Baumkrone – das Konzept von unten nach oben"
+          src={HERO.h02}
+          alt={tHero('h02')}
         />
         <div className="hero-text" style={{ maxWidth: 720, position: 'relative', zIndex: 2 }}>
           <SectionReveal>

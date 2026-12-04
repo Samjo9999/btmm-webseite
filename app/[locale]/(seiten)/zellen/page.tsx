@@ -7,12 +7,13 @@ import { getTranslations, setRequestLocale } from 'next-intl/server'
 import { SectionReveal } from '@/components/AnimatedCounter'
 import { HeroImageLightbox } from '@/components/HeroImageLightbox'
 import { href } from '@/lib/seiten'
+import { HERO } from '@/lib/heroBilder'
 
 export const dynamic = 'force-dynamic'
 
 type P = { params: { locale: string } }
 
-const HERO_BILD = 'https://images.unsplash.com/photo-1552664730-d307ca884978?w=1920&q=80'
+const HERO_BILD = HERO.h15
 
 export async function generateMetadata({ params: { locale } }: P): Promise<Metadata> {
   const t = await getTranslations({ locale, namespace: 'zellen' })

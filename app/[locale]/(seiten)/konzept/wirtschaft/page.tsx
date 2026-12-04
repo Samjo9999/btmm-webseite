@@ -6,6 +6,7 @@ import Link from 'next/link'
 import { SectionReveal } from '@/components/AnimatedCounter'
 import { HeroImageLightbox } from '@/components/HeroImageLightbox'
 import { HandwerkNutzen } from '@/components/btmm/HandwerkNutzen'
+import { HERO } from '@/lib/heroBilder'
 
 export const dynamic = 'force-dynamic'
 
@@ -15,6 +16,7 @@ export const metadata: Metadata = {
 }
 
 export default async function WirtschaftPage({ params: { locale } }: { params: { locale: string } }) {
+  const tHero = await getTranslations('heroBilder')
   const t = await getTranslations('konzept')
 
   return (
@@ -26,15 +28,15 @@ export default async function WirtschaftPage({ params: { locale } }: { params: {
         padding: '5rem 1.5rem 4rem', textAlign: 'center',
       }}>
         <Image
-          src="https://images.unsplash.com/photo-1473773508845-188df298d2d1?w=1920&q=80"
-          alt="Weizenfeld – Wirtschaft die nährt"
+          src={HERO.h04}
+          alt={tHero('h04')}
           fill
           style={{ objectFit: 'cover' }}
           priority
         />
         <HeroImageLightbox
-          src="https://images.unsplash.com/photo-1473773508845-188df298d2d1?w=1920&q=80"
-          alt="Weizenfeld – Wirtschaft die nährt"
+          src={HERO.h04}
+          alt={tHero('h04')}
         />
         <div className="hero-text" style={{ maxWidth: 640, position: 'relative', zIndex: 2 }}>
           <p style={{ color: 'var(--btb-creme)', opacity: 0.6, marginBottom: '0.5rem', fontSize: '0.9rem' }}>

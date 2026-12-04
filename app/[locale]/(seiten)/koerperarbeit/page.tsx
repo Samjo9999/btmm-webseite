@@ -7,6 +7,7 @@ import { SectionReveal } from '@/components/AnimatedCounter'
 import { HeroImageLightbox } from '@/components/HeroImageLightbox'
 import { NextAvailabilityFloat } from '@/components/NextAvailabilityFloat'
 import contactData from '@/data/contact.json'
+import { HERO } from '@/lib/heroBilder'
 
 export const dynamic = 'force-dynamic'
 
@@ -17,6 +18,7 @@ export const metadata: Metadata = {
 }
 
 export default async function KoerperarbeitPage() {
+  const tHero = await getTranslations('heroBilder')
   const t = await getTranslations('koerperarbeit')
   const tc = await getTranslations('common')
 
@@ -38,15 +40,15 @@ export default async function KoerperarbeitPage() {
         padding: '5rem 1.5rem 4rem', textAlign: 'center',
       }}>
         <Image
-          src="https://images.unsplash.com/photo-1518241353330-0f7941c2d9b5?w=1920&q=80"
-          alt="Balance und Ruhe"
+          src={HERO.h09}
+          alt={tHero('h09')}
           fill
           style={{ objectFit: 'cover' }}
           priority
         />
         <HeroImageLightbox
-          src="https://images.unsplash.com/photo-1518241353330-0f7941c2d9b5?w=1920&q=80"
-          alt="Balance und Ruhe"
+          src={HERO.h09}
+          alt={tHero('h09')}
         />
         <div className="hero-text" style={{ maxWidth: 680, position: 'relative', zIndex: 2 }}>
           <h1 style={{

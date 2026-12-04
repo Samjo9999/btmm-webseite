@@ -4,6 +4,7 @@ import { ThemenUeberblick } from '@/components/btmm/ThemenUeberblick'
 import { AktuellerDokumentenstand } from '@/components/btmm/AktuellerDokumentenstand'
 // BTMM-ADD-HOME-IMPORT-END
 import type { Metadata } from 'next'
+import { HERO } from '@/lib/heroBilder'
 import { getTranslations } from 'next-intl/server'
 import { setRequestLocale } from 'next-intl/server'
 import Link from 'next/link'
@@ -26,6 +27,7 @@ export async function generateMetadata({ params }: { params: { locale: string } 
 }
 
 export default async function HomePage({ params: { locale } }: { params: { locale: string } }) {
+  const tHero = await getTranslations('heroBilder')
   const t = await getTranslations('home')
   const tc = await getTranslations('common')
 
@@ -35,15 +37,15 @@ export default async function HomePage({ params: { locale } }: { params: { local
       <section className="klar-hero">
         {/* Forest background image */}
         <Image
-          src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=1920&q=80"
-          alt="Wald – ein hoch vernetztes Ökosystem"
+          src={HERO.h01}
+          alt={tHero('h01')}
           fill
           style={{ objectFit: 'cover' }}
           priority
         />
         <HeroImageLightbox
-          src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=1920&q=80"
-          alt="Wald – ein hoch vernetztes Ökosystem"
+          src={HERO.h01}
+          alt={tHero('h01')}
         />
         <div className="klar-hero-inhalt">
           <LogoLightbox
