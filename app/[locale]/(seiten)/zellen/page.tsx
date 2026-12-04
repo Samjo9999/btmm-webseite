@@ -1,3 +1,4 @@
+import { LernVideoBlock } from '@/components/btmm/LernVideo'
 import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
@@ -255,6 +256,7 @@ export default async function ZellenPage({ params: { locale } }: P) {
           </SectionReveal>
         </div>
       </section>
+      <LernVideoBlock nr={7} locale={locale} />
     </>
   )
 }

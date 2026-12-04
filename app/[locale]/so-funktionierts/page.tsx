@@ -1,5 +1,6 @@
 /* eslint-disable @typescript-eslint/no-unused-vars */
 // BTMM-ADD-SO-FUNKTIONIERTS-IMPORT-START
+import { LernVideoBlock } from '@/components/btmm/LernVideo'
 import { AktuellerDokumentenstand } from '@/components/btmm/AktuellerDokumentenstand'
 // BTMM-ADD-SO-FUNKTIONIERTS-IMPORT-END
 import type { Metadata } from 'next'
@@ -49,6 +50,7 @@ export default async function Seite({ params: { locale } }: P) {
           <Offen>Wie wir vor der Gründung zusammenarbeiten, ohne aus Versehen gemeinsam für Schulden zu haften, klären wir mit Fachleuten. Die Satzung der geplanten BtMM eG (Entwurf v9.1.4) ist noch nicht beschlossen und kann sich ändern. BtMM ist noch nicht gegründet, eine Mitgliedschaft ist derzeit nicht möglich.</Offen>
         </Abschnitt>
         <p style={{ marginTop: '2rem' }}><Knopf link={href(locale, 'mitmachen')}>Mitmachen</Knopf></p>
+        <LernVideoBlock nr={4} locale={locale} />
         <WeiterLinks locale={locale} seiten={['wasDuSparst', 'kosten', 'offeneFragen', 'glossar']} />
       </div>
     </SeitenRahmen>

@@ -1,4 +1,5 @@
 // BTMM-ADD-HOME-IMPORT-START
+import { LernVideoBlock } from '@/components/btmm/LernVideo'
 import { ThemenUeberblick } from '@/components/btmm/ThemenUeberblick'
 import { AktuellerDokumentenstand } from '@/components/btmm/AktuellerDokumentenstand'
 // BTMM-ADD-HOME-IMPORT-END
@@ -125,6 +126,9 @@ export default async function HomePage({ params: { locale } }: { params: { local
           </SectionReveal>
         </div>
       </section>
+
+      {/* Lernpfad, Video 1 */}
+      <LernVideoBlock nr={1} locale={locale} />
 
       {/* ── Sinnmaximierung: was wir damit meinen (Konzept Kapitel 16, ab v22.105.0) ── */}
       <section id="sinnmaximierung" className="btmm-sinn" aria-labelledby="sinn-titel">

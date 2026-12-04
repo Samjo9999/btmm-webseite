@@ -1,3 +1,4 @@
+import { LernVideoBlock } from '@/components/btmm/LernVideo'
 import type { Metadata } from 'next'
 import { setRequestLocale } from 'next-intl/server'
 import { SeitenKopf, SeitenRahmen, WeiterLinks } from '@/components/btmm/Bausteine'
@@ -25,6 +26,7 @@ export default function GeldflussSeite({ params: { locale } }: P) {
     <SeitenKopf titel="Der BtMM-Geldfluss" unterzeile="Wohin fließt das Geld? Die wichtigsten Schritte, Prozente und Töpfe auf einen Blick." />
     <div className="btmm-inhalt">
       <GeldflussDiagramm />
+      <LernVideoBlock nr={5} locale={locale} />
       <WeiterLinks locale={locale} seiten={['wissen', 'soFunktionierts', 'wasDuSparst', 'kosten', 'mitmachen']} />
     </div>
   </div></SeitenRahmen>

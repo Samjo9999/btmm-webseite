@@ -1,4 +1,5 @@
 /* eslint-disable @typescript-eslint/no-unused-vars */
+import { LernVideoBlock } from '@/components/btmm/LernVideo'
 import type { Metadata } from 'next'
 import { setRequestLocale, getTranslations } from 'next-intl/server'
 import { SeitenKopf, Abschnitt, Karte, Offen, Rechnung, Knopf, WeiterLinks, JsonLd, SeitenRahmen, Marke } from '@/components/btmm/Bausteine'
@@ -47,6 +48,7 @@ export default async function Seite({ params: { locale } }: P) {
             <li>Echte Erfahrungen haben wir noch nicht. Die Zahlen sind Rechnungen.</li>
           </ul>
         </Abschnitt>
+        <LernVideoBlock nr={2} locale={locale} />
         <WeiterLinks locale={locale} seiten={['kosten', 'soFunktionierts', 'offeneFragen', 'mitmachen']} />
       </div>
     </SeitenRahmen>

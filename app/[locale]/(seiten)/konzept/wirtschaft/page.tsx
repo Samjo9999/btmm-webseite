@@ -1,3 +1,4 @@
+import { LernVideoBlock } from '@/components/btmm/LernVideo'
 import type { Metadata } from 'next'
 import Image from 'next/image'
 import { getTranslations } from 'next-intl/server'
@@ -185,6 +186,8 @@ export default async function WirtschaftPage({ params: { locale } }: { params: {
             <p style={{ lineHeight: 1.8, marginBottom: '1rem' }}>{t('wirtschaft.megafirma_text')}</p>
             <p style={{ lineHeight: 1.8, marginBottom: '2rem', fontStyle: 'italic' }}>{t('wirtschaft.megafirma_unesco')}</p>
           </SectionReveal>
+
+          <LernVideoBlock nr={6} locale={locale} />
 
           {/* Navigation */}
           <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', marginTop: '2rem' }}>

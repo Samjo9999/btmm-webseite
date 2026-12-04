@@ -5,6 +5,7 @@ import Link from 'next/link'
 import { SectionReveal } from '@/components/AnimatedCounter'
 import { HeroImageLightbox } from '@/components/HeroImageLightbox'
 import { HERO } from '@/lib/heroBilder'
+import styles from './page.module.css'
 
 export const dynamic = 'force-dynamic'
 
@@ -201,25 +202,7 @@ export default async function NachhaltigkeitPage() {
       {/* Back Link */}
       <section className="section" style={{ background: 'transparent', paddingTop: '2rem', paddingBottom: '4rem' }}>
         <div className="container-btb" style={{ maxWidth: 800, textAlign: 'center' }}>
-          <Link href="/konzept" style={{
-            display: 'inline-block',
-            padding: '0.75rem 1.5rem',
-            border: '1px solid var(--btb-rot)',
-            color: 'var(--btb-rot)',
-            textDecoration: 'none',
-            borderRadius: '4px',
-            fontWeight: '600',
-            transition: 'all 0.3s ease',
-          }}
-            onMouseEnter={(e) => {
-              e.currentTarget.style.background = 'var(--btb-rot)'
-              e.currentTarget.style.color = 'var(--btb-creme)'
-            }}
-            onMouseLeave={(e) => {
-              e.currentTarget.style.background = 'transparent'
-              e.currentTarget.style.color = 'var(--btb-rot)'
-            }}
-          >
+          <Link href="/konzept" className={styles.backLink}>
             ← Zurück zum Konzept
           </Link>
         </div>

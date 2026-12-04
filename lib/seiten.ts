@@ -5,7 +5,7 @@ import type { Metadata } from 'next'
 import { BRAND_FULL } from '@/lib/brand'
 
 export const SITE_URL = 'https://b-t-m-m.com'
-export const KONTAKT_MAIL = 'office@b-t-m-m.com'
+export const KONTAKT_MAIL = 'office.btmm@gmail.com'
 
 export const OG_BILD_URL = `${SITE_URL}/og-image.png`
 export const OG_BILD = { url: OG_BILD_URL, width: 1200, height: 630 }
@@ -127,6 +127,14 @@ export const SEITEN = {
     beschreibung:
       'Zelle, Geschäftsanteil, geplante eG und BtMM-Coin: die wichtigsten Begriffe von BtMM kurz erklärt, nach der Satzung der geplanten BtMM eG (Entwurf v9.1.4).',
     kurz: 'Glossar',
+    bereich: 'wissen',
+  },
+  lernpfad: {
+    pfad: '/lernpfad',
+    titel: 'Lernpfad – BtMM in neun Schritten verstehen',
+    beschreibung:
+      'Neun kurze Videos mit Beispielen: Teilen, Gründung, gleicher Stundenlohn, Überschuss, Coins, Mitentscheiden, Konsequenzen und Ausfall. BtMM ist noch nicht gegründet.',
+    kurz: 'Lernpfad',
     bereich: 'wissen',
   },
   rechner: {

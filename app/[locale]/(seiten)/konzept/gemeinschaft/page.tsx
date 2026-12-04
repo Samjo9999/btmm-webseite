@@ -1,3 +1,4 @@
+import { LernVideoBlock } from '@/components/btmm/LernVideo'
 import type { Metadata } from 'next'
 import Image from 'next/image'
 import { getTranslations } from 'next-intl/server'
@@ -13,7 +14,7 @@ export const metadata: Metadata = {
   description: 'Zellen, Solidarfonds, Gleichwürdigkeit, Konsequenzsystem und Mitgliedschaft: Die gemeinschaftlichen Grundlagen von Back to Meaning Maximization.',
 }
 
-export default async function GemeinschaftPage() {
+export default async function GemeinschaftPage({ params: { locale } }: { params: { locale: string } }) {
   const tHero = await getTranslations('heroBilder')
   const t = await getTranslations('konzept')
 
@@ -242,6 +243,8 @@ export default async function GemeinschaftPage() {
           </div>
         </div>
       </section>
+      <LernVideoBlock nr={8} locale={locale} />
+      <LernVideoBlock nr={9} locale={locale} />
     </>
   )
 }
