@@ -1,5 +1,7 @@
 'use client'
 
+import { useTranslations } from 'next-intl'
+import { HERO } from '@/lib/heroBilder'
 import Image from 'next/image'
 import Link from 'next/link'
 import { SectionReveal } from '@/components/AnimatedCounter'
@@ -9,6 +11,7 @@ import { NextAvailabilityFloat } from '@/components/NextAvailabilityFloat'
 import contactData from '@/data/contact.json'
 
 export default function BewertungenPage() {
+  const tHero = useTranslations('heroBilder')
   return (
     <>
       <NextAvailabilityFloat companyId={contactData.company_id ?? ''} />
@@ -19,15 +22,15 @@ export default function BewertungenPage() {
         padding: '5rem 1.5rem 4rem', textAlign: 'center',
       }}>
         <Image
-          src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=1920&q=80"
-          alt="Gemeinschaft und Vertrauen"
+          src={HERO.h11}
+          alt={tHero('h11')}
           fill
           style={{ objectFit: 'cover' }}
           priority
         />
         <HeroImageLightbox
-          src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=1920&q=80"
-          alt="Gemeinschaft und Vertrauen"
+          src={HERO.h11}
+          alt={tHero('h11')}
         />
         <div className="hero-text" style={{ maxWidth: 640, position: 'relative', zIndex: 2 }}>
           <p style={{ color: 'var(--btb-creme)', opacity: 0.6, marginBottom: '0.5rem', fontSize: '0.9rem' }}>

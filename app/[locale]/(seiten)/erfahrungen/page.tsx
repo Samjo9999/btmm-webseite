@@ -1,8 +1,11 @@
 'use client'
 
+import { useTranslations } from 'next-intl'
+import { HERO } from '@/lib/heroBilder'
 import { CommunityExperiencesSection } from '@/components/CommunityExperiencesSection'
 
 export default function ErfahrungenPage() {
+  const tHero = useTranslations('heroBilder')
   return (
     <main style={{ minHeight: '100vh', background: 'var(--btb-creme, #f0e9b6)' }}>
       {/* Hero */}
@@ -16,8 +19,8 @@ export default function ErfahrungenPage() {
         overflow: 'hidden',
       }}>
         <img
-          src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=1920&q=80"
-          alt="Gemeinschaft"
+          src={HERO.h03}
+          alt={tHero('h03')}
           style={{
             position: 'absolute',
             inset: 0,

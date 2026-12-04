@@ -1,5 +1,7 @@
 'use client'
 
+import { useTranslations } from 'next-intl'
+import { HERO } from '@/lib/heroBilder'
 import { useState, useEffect } from 'react'
 import Image from 'next/image'
 import Link from 'next/link'
@@ -53,6 +55,7 @@ interface ServiceData {
 }
 
 export default function PreisePage() {
+  const tHero = useTranslations('heroBilder')
   const [services, setServices] = useState<ServiceData[]>([])
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState(false)
@@ -95,15 +98,15 @@ export default function PreisePage() {
         padding: '5rem 1.5rem 4rem', textAlign: 'center',
       }}>
         <Image
-          src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1920&q=80"
-          alt="Waldweg — Ruhe und Klarheit"
+          src={HERO.h11}
+          alt={tHero('h11')}
           fill
           style={{ objectFit: 'cover' }}
           priority
         />
         <HeroImageLightbox
-          src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1920&q=80"
-          alt="Waldweg — Ruhe und Klarheit"
+          src={HERO.h11}
+          alt={tHero('h11')}
         />
         <div className="hero-text" style={{ maxWidth: 640, position: 'relative', zIndex: 2 }}>
           <p style={{ color: 'var(--btb-creme)', opacity: 0.6, marginBottom: '0.5rem', fontSize: '0.9rem' }}>

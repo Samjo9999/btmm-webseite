@@ -1,4 +1,4 @@
-// Bildnachweise: jedes Bild hat einen Eintrag. Unsplash-Fotos (Social und Kosten-Bild): Fotograf, Quelle-URL, Lizenz, Abrufdatum, ohne KI-Marker. Weg-Motive, Körperarbeit-Inhaltsbilder und die Holztür sind als KI ausgewiesen.
+// Bildnachweise: jedes Bild hat einen Eintrag. Unsplash-Fotos (nur Social-Bilder): Fotograf, Quelle-URL, Lizenz, Abrufdatum, ohne KI-Marker. Weg-Motive, Seiten-Kopfbilder, Körperarbeit-Inhaltsbilder und die Holztür sind als KI ausgewiesen.
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs'
@@ -48,7 +48,7 @@ test('jedes Foto: Fotograf, Unsplash-Fotoseite als Quelle, Lizenz, Abrufdatum', 
   assert.equal(new Set(quellen).size, quellen.length, 'dasselbe Foto doppelt belegt')
 })
 
-test('alle 12 Weg-Motive und die 4 Körperarbeit-Inhaltsbilder sind als KI-Bilder nachgewiesen, das Kosten-Bild und die Social-Bilder als Unsplash-Fotos, die Holztür als KI-Grafik', () => {
+test('alle 12 Weg-Motive und die 4 Körperarbeit-Inhaltsbilder sind als KI-Bilder nachgewiesen, die Social-Bilder als Unsplash-Fotos, die Holztür als KI-Grafik', () => {
   const weg = ['arbeiten', 'grundlagen', 'sparen', 'wohnen', 'skeptisch', 'dokumente', 'sinn', 'gruenden', 'freiburg', 'vorbei', 'anpacken', 'folgen']
   for (const m of weg) {
     assert.ok(erfasst.has(`public/tuer/bilder/weg/${m}.jpg`) && erfasst.has(`public/tuer/bilder/weg/${m}.webp`), m)
@@ -64,8 +64,7 @@ test('alle 12 Weg-Motive und die 4 Körperarbeit-Inhaltsbilder sind als KI-Bilde
     assert.match(k.hinweis, /KI-Bild/)
   }
   for (const n of ['desktop-links', 'desktop-rechts', 'mobil-links', 'mobil-rechts']) assert.ok(erfasst.has(`public/tuer/bilder/holz/${n}.jpg`) && erfasst.has(`public/tuer/bilder/holz/${n}.webp`), n)
-  assert.ok(erfasst.has('public/images/kosten-feld.jpg'))
-  assert.ok(d.fotos.some((f) => f.id === 'kosten-feld'))
+  assert.ok(!erfasst.has('public/images/kosten-feld.jpg'), 'kosten-feld.jpg ist entfernt')
   for (const tag of ['tag02', 'tag04', 'tag05', 'tag06', 'tag08', 'tag09']) {
     assert.ok(d.fotos.some((f) => (f.dateien || []).includes(`public/social/${tag}.jpg`)), tag)
   }
@@ -103,10 +102,37 @@ test('Unsplash-Fotos ohne KI-Credit; Holztür als KI-Grafik ausgewiesen, ohne Gr
   assert.doesNotMatch(impressum, /Grok|KI-generiert oder KI-bearbeitet/)
 })
 
-test('kosten-feld: Pfad in der Seite ist heil und die Datei existiert', () => {
-  const s = readFileSync(join(root, 'app/[locale]/kosten/page.tsx'), 'utf8')
-  assert.match(s, /\/images\/kosten-feld\.jpg/)
-  assert.doesNotMatch(s, /\/images\/\.jpg/)
+test('16 KI-Kopfbilder: Nachweis „KI-Bild“, Dateien da, jede Seite nutzt sie über HERO, keine Unsplash-Kopfbilder mehr', () => {
+  const namen = readdirSync(join(root, 'public/images/hero')).filter((n) => n.endsWith('.webp')).map((n) => n.replace(/\.webp$/, ''))
+  assert.equal(namen.length, 16)
+  for (const n of namen) {
+    const k = d.ki.find((x) => x.id === 'hero-' + n.slice(0, 3))
+    assert.ok(k, 'KI-Eintrag fehlt: ' + n)
+    assert.match(k.hinweis, /^KI-Bild$/)
+    assert.deepEqual(k.dateien, [`public/images/hero/${n}.jpg`, `public/images/hero/${n}.webp`])
+    assert.ok(!d.fotos.some((f) => f.dateien.some((x) => x.includes('/hero/'))), 'Hero unter Unsplash: ' + n)
+  }
+  assert.ok(!existsSync(join(root, 'public/images/kosten-feld.jpg')))
+  assert.equal(d.extern.length, 0, 'keine per Link eingebundenen Unsplash-Bilder mehr')
+  const seiten = []
+  const gehe = (dir) => { for (const n of readdirSync(dir)) { const p = join(dir, n); if (statSync(p).isDirectory()) gehe(p); else if (/\.(tsx|ts)$/.test(n)) seiten.push(p) } }
+  gehe(join(root, 'app'))
+  for (const p of seiten) assert.doesNotMatch(readFileSync(p, 'utf8'), /images\.unsplash\.com|kosten-feld/, relative(root, p))
+  assert.doesNotMatch(readFileSync(join(root, 'next.config.mjs'), 'utf8'), /unsplash/)
+})
+
+test('Hero-Alt-Texte: h01 bis h16 in allen 11 Sprachen, nicht leer, nicht identisch zur deutschen Fassung (außer de)', () => {
+  const de = JSON.parse(readFileSync(join(root, 'messages/de/heroBilder.json'), 'utf8'))
+  assert.equal(Object.keys(de).length, 16)
+  for (const l of ['de', 'en', 'zh', 'es', 'hi', 'ar', 'bn', 'pt', 'ru', 'ja', 'fr']) {
+    const j = JSON.parse(readFileSync(join(root, `messages/${l}/heroBilder.json`), 'utf8'))
+    assert.deepEqual(Object.keys(j), Object.keys(de), l)
+    for (const [k, v] of Object.entries(j)) {
+      assert.ok(typeof v === 'string' && v.length > 10, `${l}.${k}`)
+      assert.doesNotMatch(v, /KI|AI-/, `${l}.${k}: kein KI-Präfix im Alt-Text`)
+      if (l !== 'de') assert.notEqual(v, de[k], `${l}.${k} unübersetzt`)
+    }
+  }
 })
 
 test('Hymne-Videos und Hymne-MP3 sind als KI-Inhalte nachgewiesen', () => {

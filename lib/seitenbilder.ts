@@ -1,4 +1,4 @@
-// Vorhandene, nachgewiesene Unsplash-Fotos (data/bildnachweise.json) als Kartenbilder.
+// KI-Bilder aus dem Kennenlern-Weg (data/bildnachweise.json) als Kartenbilder.
 const b = (name: string) => `/tuer/bilder/weg/${name}.webp`
 
 export const SEITENBILDER: Record<string, string> = {

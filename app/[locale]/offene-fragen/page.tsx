@@ -3,7 +3,8 @@
 import { AktuellerDokumentenstand } from '@/components/btmm/AktuellerDokumentenstand'
 // BTMM-ADD-OFFENE-FRAGEN-IMPORT-END
 import type { Metadata } from 'next'
-import { setRequestLocale } from 'next-intl/server'
+import { HERO } from '@/lib/heroBilder'
+import { setRequestLocale, getTranslations } from 'next-intl/server'
 import { SeitenKopf, Abschnitt, Karte, Offen, Rechnung, Knopf, WeiterLinks, JsonLd, SeitenRahmen, Marke } from '@/components/btmm/Bausteine'
 import { seitenMeta, breadcrumbLd, absUrl, href, ORGANISATION_LD, KONTAKT_MAIL, SEITEN } from '@/lib/seiten'
 
@@ -19,14 +20,15 @@ const OFFEN = [
   { titel: 'Zahlen', text: 'Alle Zahlen sind Rechnungen. Echte Erfahrungen haben wir noch nicht.' },
 ]
 
-export default function Seite({ params: { locale } }: P) {
+export default async function Seite({ params: { locale } }: P) {
   setRequestLocale(locale)
+  const tHero = await getTranslations('heroBilder')
   return (
     <SeitenRahmen>
       <JsonLd daten={[ORGANISATION_LD, breadcrumbLd(['start', 'offeneFragen'], locale),
         { '@type': 'WebPage', name: SEITEN.offeneFragen.titel, url: absUrl('offeneFragen', locale), description: SEITEN.offeneFragen.beschreibung }]} />
       <SeitenKopf titel="Was noch offen ist" unterzeile="Wir sagen ehrlich, was noch nicht geklärt ist. Das klären wir mit Fachleuten, bevor mehr Menschen dazukommen."
-        bild="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1920&q=80" bildAlt="Lichtung im Wald" />
+        bild={HERO.h13} bildAlt={tHero('h13')} />
       <div className="btmm-inhalt">
 {/* BTMM-ADD-OFFENE-FRAGEN-STAND-START */}
 <AktuellerDokumentenstand locale={locale} thema="grundlagen" />

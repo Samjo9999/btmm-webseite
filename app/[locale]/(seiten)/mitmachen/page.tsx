@@ -1,21 +1,23 @@
 /* eslint-disable @typescript-eslint/no-unused-vars */
 import type { Metadata } from 'next'
-import { setRequestLocale } from 'next-intl/server'
+import { setRequestLocale, getTranslations } from 'next-intl/server'
 import { Foto, SeitenKopf, Abschnitt, Karte, Offen, Rechnung, Knopf, WeiterLinks, JsonLd, SeitenRahmen, Marke } from '@/components/btmm/Bausteine'
 import { HymnePlayer } from '@/components/btmm/HymnePlayer'
 import { seitenMeta, breadcrumbLd, absUrl, href, ORGANISATION_LD, KONTAKT_MAIL, SEITEN } from '@/lib/seiten'
+import { HERO } from '@/lib/heroBilder'
 
 type P = { params: { locale: string } }
 export function generateMetadata({ params }: P): Metadata { return seitenMeta('mitmachen', params.locale) }
 
-export default function Seite({ params: { locale } }: P) {
+export default async function Seite({ params: { locale } }: P) {
   setRequestLocale(locale)
+  const tHero = await getTranslations('heroBilder')
   return (
     <SeitenRahmen>
       <JsonLd daten={[ORGANISATION_LD, breadcrumbLd(['start', 'mitmachen'], locale),
         { '@type': 'ContactPage', name: SEITEN.mitmachen.titel, url: absUrl('mitmachen', locale), description: SEITEN.mitmachen.beschreibung }]} />
       <SeitenKopf titel="Mitmachen" unterzeile="Start in Freiburg: Wir suchen die ersten drei. Kein Investment, keine Vorkasse."
-        bild="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=1920&q=80" bildAlt="Hände halten Pflanze – gemeinsam wachsen" />
+        bild={HERO.h14} bildAlt={tHero('h14')} />
       <div className="btmm-inhalt">
         <Abschnitt titel="Hör rein"><HymnePlayer /></Abschnitt>
         <Abschnitt titel="Dein nächster Schritt">

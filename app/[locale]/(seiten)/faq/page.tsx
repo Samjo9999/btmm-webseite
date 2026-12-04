@@ -2,7 +2,8 @@
 import { AktuellerDokumentenstand } from '@/components/btmm/AktuellerDokumentenstand'
 // BTMM-ADD-FAQ-IMPORT-END
 import type { Metadata } from 'next'
-import { setRequestLocale } from 'next-intl/server'
+import { HERO } from '@/lib/heroBilder'
+import { setRequestLocale, getTranslations } from 'next-intl/server'
 import { SeitenKopf, Abschnitt, Karte, Offen, Rechnung, Knopf, WeiterLinks, JsonLd, SeitenRahmen, Marke } from '@/components/btmm/Bausteine'
 import { seitenMeta, breadcrumbLd, absUrl, href, ORGANISATION_LD, KONTAKT_MAIL, SEITEN } from '@/lib/seiten'
 
@@ -12,8 +13,9 @@ import { lueckenTexte } from '@/lib/inhalte/tuer-luecken'
 type P = { params: { locale: string } }
 export function generateMetadata({ params }: P): Metadata { return seitenMeta('faq', params.locale) }
 
-export default function Seite({ params: { locale } }: P) {
+export default async function Seite({ params: { locale } }: P) {
   setRequestLocale(locale)
+  const tHero = await getTranslations('heroBilder')
   // PR #38 r4: „Wie wird Arbeit bezahlt?“ (FaqLohn) steht zuerst, auch im FAQPage-JSON-LD
   const { lohn } = lueckenTexte(locale)
   return (
@@ -22,7 +24,7 @@ export default function Seite({ params: { locale } }: P) {
         { '@type': 'FAQPage', url: absUrl('faq', locale),
           mainEntity: [lohn, ...FAQ].map((f) => ({ '@type': 'Question', name: f.frage, acceptedAnswer: { '@type': 'Answer', text: f.antwort } })) }]} />
       <SeitenKopf titel="Häufige Fragen" unterzeile="Kurze Antworten – und ehrlich, wo etwas noch offen ist."
-        bild="https://images.unsplash.com/photo-1501854140801-50d01698950b?w=1920&q=80" bildAlt="Grüne Hügellandschaft" />
+        bild={HERO.h13} bildAlt={tHero('h13')} />
       <div className="btmm-inhalt">
 {/* BTMM-ADD-FAQ-STAND-START */}
 <AktuellerDokumentenstand locale={locale} thema="kosten" />

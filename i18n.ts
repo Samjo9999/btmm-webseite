@@ -23,7 +23,7 @@ export default getRequestConfig(async ({ requestLocale }) => {
     }
   }
 
-  const [common, home, konzept, koerperarbeit, faq, presse, angebote, app, zellen, rechner] = await Promise.all([
+  const [common, home, konzept, koerperarbeit, faq, presse, angebote, app, zellen, rechner, heroBilder] = await Promise.all([
     loadMessages('common'),
     loadMessages('home'),
     loadMessages('konzept'),
@@ -34,6 +34,7 @@ export default getRequestConfig(async ({ requestLocale }) => {
     loadMessages('app'),
     loadMessages('zellen'),
     loadMessages('rechner'),
+    loadMessages('heroBilder'),
   ])
 
   // Interessenliste: alle Sprachen in einer Datei (messages/interesse.json), Fallback Englisch
@@ -42,6 +43,6 @@ export default getRequestConfig(async ({ requestLocale }) => {
 
   return {
     locale,
-    messages: { common, home, konzept, koerperarbeit, faq, presse, angebote, app, interesse, zellen, rechner },
+    messages: { common, home, konzept, koerperarbeit, faq, presse, angebote, app, interesse, zellen, rechner, heroBilder },
   }
 })

@@ -1,14 +1,16 @@
 /* eslint-disable @typescript-eslint/no-unused-vars */
 import type { Metadata } from 'next'
-import { setRequestLocale } from 'next-intl/server'
+import { setRequestLocale, getTranslations } from 'next-intl/server'
 import { SeitenKopf, Abschnitt, Karte, Offen, Rechnung, Knopf, WeiterLinks, JsonLd, SeitenRahmen, Marke } from '@/components/btmm/Bausteine'
 import { seitenMeta, breadcrumbLd, absUrl, href, ORGANISATION_LD, KONTAKT_MAIL, SEITEN } from '@/lib/seiten'
+import { HERO } from '@/lib/heroBilder'
 
 type P = { params: { locale: string } }
 export function generateMetadata({ params }: P): Metadata { return seitenMeta('backToBalance', params.locale) }
 
-export default function Seite({ params: { locale } }: P) {
+export default async function Seite({ params: { locale } }: P) {
   setRequestLocale(locale)
+  const tHero = await getTranslations('heroBilder')
   return (
     <SeitenRahmen>
       <JsonLd daten={[ORGANISATION_LD, breadcrumbLd(['start', 'backToBalance'], locale),
@@ -17,7 +19,7 @@ export default function Seite({ params: { locale } }: P) {
           address: { '@type': 'PostalAddress', addressLocality: 'Freiburg im Breisgau', addressCountry: 'DE' },
           parentOrganization: { '@id': ORGANISATION_LD['@id'] } }]} />
       <SeitenKopf titel="Back to Balance – Körperarbeit in Freiburg" unterzeile="Ein Angebot unter dem Dach von BtMM."
-        bild="https://images.unsplash.com/photo-1518241353330-0f7941c2d9b5?w=1920&q=80" bildAlt="Ruhige Körperarbeit" />
+        bild={HERO.h09} bildAlt={tHero('h09')} />
       <div className="btmm-inhalt">
         <Abschnitt titel="Was ist das?">
           <p>Back to Balance bietet Körperarbeit in Freiburg an. Es geht um Zeit für den eigenen Körper, um Wahrnehmung und Entspannung.</p>

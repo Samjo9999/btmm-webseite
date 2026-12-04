@@ -77,18 +77,17 @@
   ],
   "fotos": [
     {
-      "id": "kosten-feld",
+      "id": "social-tag05",
       "dateien": [
-        "public/images/kosten-feld.jpg",
         "public/social/tag05.jpg"
       ],
-      "verwendung": "Seite „Kosten“, Kopfbild",
+      "verwendung": "Social-Bild tag05, nicht auf der Website eingebunden",
       "fotograf": "Jill Dimond",
       "quelle": "https://unsplash.com/photos/the-sun-is-shining-over-a-field-of-tall-grass-DzD5N4sghlc",
       "lizenz": "Unsplash-Lizenz",
       "veroeffentlicht": "30.08.2024",
       "abruf": "27.11.2026",
-      "bearbeitung": "Zuschnitt auf 16:9, auf 1920×1080 verkleinert, komprimiert"
+      "bearbeitung": "Zuschnitt auf 1080×1350 (Hochformat), komprimiert"
     },
     {
       "id": "social-tag02",
@@ -156,141 +155,7 @@
       "bearbeitung": "Zuschnitt auf 16:9, auf 1280×720 verkleinert, komprimiert"
     }
   ],
-  "extern": [
-    {
-      "url": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e",
-      "seiten": [
-        "app/[locale]/(seiten)/koerperarbeit/preise/page.tsx",
-        "app/[locale]/(seiten)/konzept/nachhaltigkeit/page.tsx",
-        "app/[locale]/(seiten)/nachhaltigkeit/page.tsx",
-        "app/[locale]/offene-fragen/page.tsx"
-      ]
-    },
-    {
-      "url": "https://images.unsplash.com/photo-1448375240586-882707db888b",
-      "seiten": [
-        "app/[locale]/(seiten)/page.tsx"
-      ]
-    },
-    {
-      "url": "https://images.unsplash.com/photo-1457369804613-52c61a468e7d",
-      "seiten": [
-        "app/[locale]/(seiten)/chronik/page.tsx"
-      ]
-    },
-    {
-      "url": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b",
-      "seiten": [
-        "app/[locale]/(seiten)/presse/page.tsx"
-      ]
-    },
-    {
-      "url": "https://images.unsplash.com/photo-1469474968028-56623f02e42e",
-      "seiten": [
-        "app/[locale]/(seiten)/konzept/international/page.tsx"
-      ]
-    },
-    {
-      "url": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05",
-      "seiten": [
-        "app/[locale]/(seiten)/app/page.tsx"
-      ]
-    },
-    {
-      "url": "https://images.unsplash.com/photo-1473773508845-188df298d2d1",
-      "seiten": [
-        "app/[locale]/(seiten)/konzept/wirtschaft/page.tsx"
-      ]
-    },
-    {
-      "url": "https://images.unsplash.com/photo-1490750967868-88aa4f44baee",
-      "seiten": [
-        "app/[locale]/(seiten)/koerperarbeit/ueber/page.tsx"
-      ]
-    },
-    {
-      "url": "https://images.unsplash.com/photo-1500382017468-9049fed747ef",
-      "seiten": [
-        "app/[locale]/(seiten)/gruendung/page.tsx",
-        "app/[locale]/so-funktionierts/page.tsx"
-      ]
-    },
-    {
-      "url": "https://images.unsplash.com/photo-1501854140801-50d01698950b",
-      "seiten": [
-        "app/[locale]/(seiten)/faq/page.tsx"
-      ]
-    },
-    {
-      "url": "https://images.unsplash.com/photo-1502082553048-f009c37129b9",
-      "seiten": [
-        "app/[locale]/(seiten)/konzept/page.tsx"
-      ]
-    },
-    {
-      "url": "https://images.unsplash.com/photo-1506126613408-eca07ce68773",
-      "seiten": [
-        "app/[locale]/(seiten)/koerperarbeit/methode/page.tsx"
-      ]
-    },
-    {
-      "url": "https://images.unsplash.com/photo-1506744038136-46273834b3fb",
-      "seiten": [
-        "app/[locale]/(seiten)/angebote/page.tsx"
-      ]
-    },
-    {
-      "url": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4",
-      "seiten": [
-        "app/[locale]/wissen/page.tsx"
-      ]
-    },
-    {
-      "url": "https://images.unsplash.com/photo-1511497584788-876760111969",
-      "seiten": [
-        "app/[locale]/(seiten)/konzept/gemeinschaft/page.tsx"
-      ]
-    },
-    {
-      "url": "https://images.unsplash.com/photo-1518241353330-0f7941c2d9b5",
-      "seiten": [
-        "app/[locale]/(seiten)/koerperarbeit/page.tsx",
-        "app/[locale]/angebote/back-to-balance/page.tsx"
-      ]
-    },
-    {
-      "url": "https://images.unsplash.com/photo-1529156069898-49953e39b3ac",
-      "seiten": [
-        "app/[locale]/(seiten)/erfahrungen/page.tsx",
-        "app/[locale]/(seiten)/koerperarbeit/bewertungen/page.tsx",
-        "app/[locale]/was-du-sparst/page.tsx"
-      ]
-    },
-    {
-      "url": "https://images.unsplash.com/photo-1542601906990-b4d3fb778b09",
-      "seiten": [
-        "app/[locale]/(seiten)/mitmachen/page.tsx"
-      ]
-    },
-    {
-      "url": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b",
-      "seiten": [
-        "app/[locale]/(seiten)/koerperarbeit/fuer-wen/page.tsx"
-      ]
-    },
-    {
-      "url": "https://images.unsplash.com/photo-1552664730-d307ca884978",
-      "seiten": [
-        "app/[locale]/(seiten)/zellen/page.tsx"
-      ]
-    },
-    {
-      "url": "https://images.unsplash.com/photo-1600618528240-fb9fc964b853",
-      "seiten": [
-        "app/[locale]/(seiten)/koerperarbeit/ablauf/page.tsx"
-      ]
-    }
-  ],
+  "extern": [],
   "ki": [
     {
       "id": "tuer-holz",
@@ -449,6 +314,150 @@
         "public/images/koerperarbeit/ablauf.webp"
       ],
       "verwendung": "Körperarbeit, Seite „Ablauf“: Inhaltsbild",
+      "hinweis": "KI-Bild"
+    },
+    {
+      "id": "hero-h01",
+      "dateien": [
+        "public/images/hero/h01-start-wald.jpg",
+        "public/images/hero/h01-start-wald.webp"
+      ],
+      "verwendung": "Kopfbild: Startseite",
+      "hinweis": "KI-Bild"
+    },
+    {
+      "id": "hero-h02",
+      "dateien": [
+        "public/images/hero/h02-landschaft-schwarzwald.jpg",
+        "public/images/hero/h02-landschaft-schwarzwald.webp"
+      ],
+      "verwendung": "Kopfbild: Konzept, Konzept international, Presse",
+      "hinweis": "KI-Bild"
+    },
+    {
+      "id": "hero-h03",
+      "dateien": [
+        "public/images/hero/h03-gemeinschaft-garten.jpg",
+        "public/images/hero/h03-gemeinschaft-garten.webp"
+      ],
+      "verwendung": "Kopfbild: Konzept Gemeinschaft, Erfahrungen",
+      "hinweis": "KI-Bild"
+    },
+    {
+      "id": "hero-h04",
+      "dateien": [
+        "public/images/hero/h04-wirtschaft-werkstatt.jpg",
+        "public/images/hero/h04-wirtschaft-werkstatt.webp"
+      ],
+      "verwendung": "Kopfbild: Konzept Wirtschaft",
+      "hinweis": "KI-Bild"
+    },
+    {
+      "id": "hero-h05",
+      "dateien": [
+        "public/images/hero/h05-nachhaltigkeit-garten.jpg",
+        "public/images/hero/h05-nachhaltigkeit-garten.webp"
+      ],
+      "verwendung": "Kopfbild: Konzept Nachhaltigkeit, Nachhaltigkeit",
+      "hinweis": "KI-Bild"
+    },
+    {
+      "id": "hero-h06",
+      "dateien": [
+        "public/images/hero/h06-gruendung-anfang.jpg",
+        "public/images/hero/h06-gruendung-anfang.webp"
+      ],
+      "verwendung": "Kopfbild: Gründung, So funktioniert’s",
+      "hinweis": "KI-Bild"
+    },
+    {
+      "id": "hero-h07",
+      "dateien": [
+        "public/images/hero/h07-angebote-hof.jpg",
+        "public/images/hero/h07-angebote-hof.webp"
+      ],
+      "verwendung": "Kopfbild: Angebote",
+      "hinweis": "KI-Bild"
+    },
+    {
+      "id": "hero-h08",
+      "dateien": [
+        "public/images/hero/h08-sparen-teilen.jpg",
+        "public/images/hero/h08-sparen-teilen.webp"
+      ],
+      "verwendung": "Kopfbild: Was du sparst, Kosten",
+      "hinweis": "KI-Bild"
+    },
+    {
+      "id": "hero-h09",
+      "dateien": [
+        "public/images/hero/h09-koerperarbeit-raum.jpg",
+        "public/images/hero/h09-koerperarbeit-raum.webp"
+      ],
+      "verwendung": "Kopfbild: Körperarbeit, Back to Balance, Körperarbeit Ablauf",
+      "hinweis": "KI-Bild"
+    },
+    {
+      "id": "hero-h10",
+      "dateien": [
+        "public/images/hero/h10-koerperarbeit-begleitung.jpg",
+        "public/images/hero/h10-koerperarbeit-begleitung.webp"
+      ],
+      "verwendung": "Kopfbild: Körperarbeit Methode, Körperarbeit Für wen",
+      "hinweis": "KI-Bild"
+    },
+    {
+      "id": "hero-h11",
+      "dateien": [
+        "public/images/hero/h11-koerperarbeit-natur.jpg",
+        "public/images/hero/h11-koerperarbeit-natur.webp"
+      ],
+      "verwendung": "Kopfbild: Körperarbeit Über, Preise, Bewertungen",
+      "hinweis": "KI-Bild"
+    },
+    {
+      "id": "hero-h12",
+      "dateien": [
+        "public/images/hero/h12-chronik.jpg",
+        "public/images/hero/h12-chronik.webp"
+      ],
+      "verwendung": "Kopfbild: Chronik",
+      "hinweis": "KI-Bild"
+    },
+    {
+      "id": "hero-h13",
+      "dateien": [
+        "public/images/hero/h13-fragen-dreisam.jpg",
+        "public/images/hero/h13-fragen-dreisam.webp"
+      ],
+      "verwendung": "Kopfbild: FAQ, Offene Fragen",
+      "hinweis": "KI-Bild"
+    },
+    {
+      "id": "hero-h14",
+      "dateien": [
+        "public/images/hero/h14-mitmachen.jpg",
+        "public/images/hero/h14-mitmachen.webp"
+      ],
+      "verwendung": "Kopfbild: Mitmachen",
+      "hinweis": "KI-Bild"
+    },
+    {
+      "id": "hero-h15",
+      "dateien": [
+        "public/images/hero/h15-zellen.jpg",
+        "public/images/hero/h15-zellen.webp"
+      ],
+      "verwendung": "Kopfbild: Zellen",
+      "hinweis": "KI-Bild"
+    },
+    {
+      "id": "hero-h16",
+      "dateien": [
+        "public/images/hero/h16-wissen.jpg",
+        "public/images/hero/h16-wissen.webp"
+      ],
+      "verwendung": "Kopfbild: Wissen",
       "hinweis": "KI-Bild"
     },
     {

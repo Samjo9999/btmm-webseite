@@ -5,6 +5,7 @@ import { setRequestLocale } from 'next-intl/server'
 import { Download, Mail, Clock, Users, Globe, Scale } from 'lucide-react'
 import { SectionReveal } from '@/components/AnimatedCounter'
 import { HeroImageLightbox } from '@/components/HeroImageLightbox'
+import { HERO } from '@/lib/heroBilder'
 
 export const dynamic = 'force-dynamic'
 
@@ -40,6 +41,7 @@ const downloads = [
 ]
 
 export default async function PressePage() {
+  const tHero = await getTranslations('heroBilder')
   const t = await getTranslations('presse')
 
   return (
@@ -53,15 +55,15 @@ export default async function PressePage() {
         textAlign: 'center',
       }}>
         <Image
-          src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1920&q=80"
-          alt="Berggipfel – Weitblick"
+          src={HERO.h02}
+          alt={tHero('h02')}
           fill
           style={{ objectFit: 'cover' }}
           priority
         />
         <HeroImageLightbox
-          src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1920&q=80"
-          alt="Berggipfel – Weitblick"
+          src={HERO.h02}
+          alt={tHero('h02')}
         />
         <div className="hero-text" style={{ maxWidth: 680, position: 'relative', zIndex: 2 }}>
           <SectionReveal>

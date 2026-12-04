@@ -3,21 +3,23 @@
 import { AktuellerDokumentenstand } from '@/components/btmm/AktuellerDokumentenstand'
 // BTMM-ADD-KOSTEN-IMPORT-END
 import type { Metadata } from 'next'
-import { setRequestLocale } from 'next-intl/server'
+import { HERO } from '@/lib/heroBilder'
+import { setRequestLocale, getTranslations } from 'next-intl/server'
 import { SeitenKopf, Abschnitt, Karte, Offen, Rechnung, Knopf, WeiterLinks, JsonLd, SeitenRahmen, Marke } from '@/components/btmm/Bausteine'
 import { seitenMeta, breadcrumbLd, absUrl, href, ORGANISATION_LD, KONTAKT_MAIL, SEITEN } from '@/lib/seiten'
 
 type P = { params: { locale: string } }
 export function generateMetadata({ params }: P): Metadata { return seitenMeta('kosten', params.locale) }
 
-export default function Seite({ params: { locale } }: P) {
+export default async function Seite({ params: { locale } }: P) {
   setRequestLocale(locale)
+  const tHero = await getTranslations('heroBilder')
   return (
     <SeitenRahmen>
       <JsonLd daten={[ORGANISATION_LD, breadcrumbLd(['start', 'kosten'], locale),
         { '@type': 'WebPage', name: SEITEN.kosten.titel, url: absUrl('kosten', locale), description: SEITEN.kosten.beschreibung }]} />
       <SeitenKopf titel="Was kostet es dich – und was nicht?" unterzeile="Kein Investment, keine Vorkasse. Der Anteil kommt erst mit der Genossenschaft."
-        bild="/images/kosten-feld.jpg" bildAlt="Weites Feld im Licht" />
+        bild={HERO.h08} bildAlt={tHero('h08')} />
       <div className="btmm-inhalt">
 {/* BTMM-ADD-KOSTEN-STAND-START */}
 <AktuellerDokumentenstand locale={locale} thema="kosten" />

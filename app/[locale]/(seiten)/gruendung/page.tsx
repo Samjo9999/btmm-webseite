@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { getTranslations } from 'next-intl/server'
 import Image from 'next/image'
 import Link from 'next/link'
 import { Users, ArrowRight } from 'lucide-react'
@@ -7,6 +8,7 @@ import { HeroImageLightbox } from '@/components/HeroImageLightbox'
 import { Foto } from '@/components/btmm/Bausteine'
 import { ContactForm } from '@/components/ContactForm'
 import { interessenlisteAktiv } from '@/lib/interessenliste.mjs'
+import { HERO } from '@/lib/heroBilder'
 
 export const dynamic = 'force-dynamic'
 
@@ -24,6 +26,7 @@ const schritte = [
 ]
 
 export default async function GruendungPage({ params: { locale } }: { params: { locale: string } }) {
+  const tHero = await getTranslations('heroBilder')
   return (
     <>
       <section style={{
@@ -33,15 +36,15 @@ export default async function GruendungPage({ params: { locale } }: { params: { 
         padding: '5rem 1.5rem 4rem',
       }}>
         <Image
-          src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1920&q=80"
-          alt="Sonnenaufgang über Feld – ein neuer Anfang"
+          src={HERO.h06}
+          alt={tHero('h06')}
           fill
           style={{ objectFit: 'cover' }}
           priority
         />
         <HeroImageLightbox
-          src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1920&q=80"
-          alt="Sonnenaufgang über Feld – ein neuer Anfang"
+          src={HERO.h06}
+          alt={tHero('h06')}
         />
         <div className="hero-text" style={{ maxWidth: 760, position: 'relative', zIndex: 2 }}>
           <h1 style={{
