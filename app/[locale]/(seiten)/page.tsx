@@ -29,15 +29,9 @@ export default async function HomePage({ params: { locale } }: { params: { local
   const tc = await getTranslations('common')
 
   return (
-    <>
+    <div className="btmm-klar">
       {/* ── 1. HERO ── */}
-      <section style={{
-        minHeight: '85vh',
-        background: 'var(--btb-creme)',
-        display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center',
-        textAlign: 'center', padding: '3rem 1.5rem',
-        position: 'relative', overflow: 'hidden',
-      }}>
+      <section className="klar-hero">
         {/* Forest background image */}
         <Image
           src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=1920&q=80"
@@ -50,80 +44,21 @@ export default async function HomePage({ params: { locale } }: { params: { local
           src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=1920&q=80"
           alt="Wald – ein hoch vernetztes Ökosystem"
         />
-        <div className="hero-text btmm-start-hero" style={{ position: 'relative', maxWidth: 740, zIndex: 2 }}>
-          <div className="btmm-logo-nebel" style={{ marginBottom: '1rem', isolation: 'isolate' }}>
-            <LogoLightbox
-              src="/logo-glow-schrift-weiss.png"
-              alt={`${BRAND_FULL} Logo`}
-              width={320}
-              height={320}
-              className="btmm-hero-logo"
-              style={{ margin: '0 auto', filter: 'drop-shadow(0 0 28px rgba(158, 87, 164, 0.95)) drop-shadow(0 0 48px rgba(176, 88, 179, 0.7)) drop-shadow(0 4px 18px rgba(0, 0, 0, 0.4))' }}
-              priority
-            />
-          </div>
-
+        <div className="klar-hero-inhalt">
+          <LogoLightbox
+            src="/logo-glow-schrift-weiss.png"
+            alt={`${BRAND_FULL} Logo`}
+            width={320}
+            height={320}
+            className="klar-logo"
+            priority
+          />
           {/* Hero beantwortet zuerst: Was ist das? Für wen ist das? (Feedback 30.11.2026) */}
-          <p style={{
-            fontSize: 'clamp(0.85rem, 1.6vw, 1rem)',
-            fontWeight: 600,
-            letterSpacing: '.08em',
-            textTransform: 'uppercase',
-            color: '#ffffff',
-            marginBottom: '0.75rem',
-            textShadow: '0 1px 6px rgba(0,0,0,0.7)',
-          }}>
-            {BRAND_LONG} · Genossenschaft im Aufbau
-          </p>
-
-          <h1 style={{
-            fontFamily: 'var(--font-garamond)',
-            fontSize: 'clamp(2.2rem, 5.5vw, 3.6rem)',
-            fontWeight: 700,
-            color: 'var(--btmm-logo-text-glow, #faf9f9)',
-            marginBottom: '0.4rem',
-            lineHeight: 1.1,
-            textShadow: '0 2px 16px rgba(0,0,0,0.7), 0 1px 4px rgba(0,0,0,0.5)',
-          }}>
-            Wirtschaften auf Augenhöhe
-          </h1>
-
-          <p style={{
-            fontFamily: 'var(--font-garamond)',
-            fontStyle: 'italic',
-            fontSize: 'clamp(1.35rem, 3vw, 1.9rem)',
-            fontWeight: 600,
-            color: '#ffffff',
-            marginBottom: '0.9rem',
-            lineHeight: 1.25,
-            textShadow: '0 2px 12px rgba(0,0,0,0.7)',
-          }}>
-            {t('hero.slogan')}
-          </p>
-
-          <p style={{
-            fontSize: 'clamp(1.05rem, 2vw, 1.3rem)',
-            color: '#ffffff',
-            lineHeight: 1.6,
-            maxWidth: 620,
-            margin: '0 auto 0.75rem',
-            textShadow: '0 1px 6px rgba(0,0,0,0.6)',
-          }}>
-            Wir teilen Einkauf, Auto, Raum und Werkzeug und wirtschaften gemeinsam, achtsam statt kopflos.
-          </p>
-
-          <p style={{
-            fontSize: 'clamp(1.05rem, 2vw, 1.3rem)',
-            color: '#ffffff',
-            lineHeight: 1.6,
-            maxWidth: 620,
-            margin: '0 auto 2.25rem',
-            textShadow: '0 1px 6px rgba(0,0,0,0.6)',
-          }}>
-            Für alle, die mit weniger Geld besser leben und ihrer Arbeit wieder Sinn geben wollen: ab drei Leuten, Start in Freiburg, Ziel weltweit.
-          </p>
-
-          <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
+          <p className="klar-dach">{BRAND_LONG} · Genossenschaft im Aufbau</p>
+          <h1>Wirtschaften auf Augenhöhe</h1>
+          <p className="klar-slogan">{t('hero.slogan')}</p>
+          <p className="klar-satz">Wir teilen Einkauf, Auto, Raum und Werkzeug und wirtschaften gemeinsam, achtsam statt kopflos.</p>
+          <div className="klar-knoepfe">
             <Link href={href(locale, 'soFunktionierts')} className="btn-primary">
               So funktioniert&apos;s
             </Link>
@@ -131,13 +66,10 @@ export default async function HomePage({ params: { locale } }: { params: { local
               Mitmachen
             </Link>
           </div>
-
-          <p style={{ marginTop: '1.25rem', fontSize: '0.95rem', textShadow: '0 1px 6px rgba(0,0,0,0.7)' }}>
-            <a href={`/tuer/index.html?lang=${locale}`} style={{ color: '#ffffff', textDecoration: 'underline' }}>
-              Lieber erst Fragen stellen? Unsere KI erklärt dir BtMM.
-            </a>
+          <p className="klar-fuerwen">Für alle, die mit weniger Geld besser leben und ihrer Arbeit wieder Sinn geben wollen: ab drei Leuten, Start in Freiburg, Ziel weltweit.</p>
+          <p className="klar-ki">
+            <a href={`/tuer/index.html?lang=${locale}`}>Lieber erst Fragen stellen? Unsere KI erklärt dir BtMM.</a>
           </p>
-
         </div>
       </section>
 
@@ -426,6 +358,6 @@ export default async function HomePage({ params: { locale } }: { params: { local
           </div>
         </div>
       </section>
-    </>
+    </div>
   )
 }

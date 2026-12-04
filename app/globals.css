@@ -461,3 +461,44 @@ main#inhalt:focus { outline: none; }
 /* Start-Hero (30.11.2026): Was ist das? Für wen? muss auf den ersten Bildschirm passen – Logo kleiner, weniger Innenabstand. */
 .hero-text.btmm-start-hero { padding: 1.75rem 2rem 2rem; }
 .btmm-start-hero .btmm-hero-logo { width: clamp(110px, 17vh, 180px) !important; }
+
+/* Startseite „klar“. Werte aus dem Astryx-Theme „btmm“ (Basis matcha, Akzent #780268, Neutral #9e57a4):
+   Pillen-Knöpfe, große Karten-Ecken, flache Karten, 4px-Abstandsraster. */
+.btmm-klar {
+  --ax-accent: #780268; --ax-accent-muted: #fbbeec; --ax-body: #f8edf8; --ax-card: #fff;
+  --ax-text: #000; --ax-text-2: #642d69; --ax-border: #e6cae7; --ax-radius-element: 12px; --ax-radius-page: 42px;
+  background: var(--ax-card);
+}
+.btmm-klar .klar-hero {
+  position: relative; overflow: hidden; display: flex; align-items: flex-end;
+  min-height: 85vh; padding: 3rem clamp(1.25rem, 6vw, 5rem);
+}
+.btmm-klar .klar-hero::after {
+  content: ''; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+  background: linear-gradient(90deg, rgba(36, 8, 40, .88) 0%, rgba(60, 14, 66, .66) 48%, rgba(60, 14, 66, .18) 100%);
+}
+.btmm-klar .klar-hero-inhalt { position: relative; z-index: 2; max-width: 660px; color: #fff; text-align: left; }
+.btmm-klar .klar-logo { width: clamp(96px, 14vh, 140px) !important; height: auto !important; margin: 0 0 1.25rem; }
+.btmm-klar .klar-dach { font-size: .85rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #ecd3ee; }
+.btmm-klar .klar-hero h1 {
+  font-family: var(--font-garamond); font-size: clamp(2.5rem, 6vw, 4.4rem); line-height: 1.05;
+  margin: .6rem 0 .8rem; color: #fff !important;
+}
+.btmm-klar .klar-slogan { font-family: var(--font-garamond); font-style: italic; font-size: clamp(1.3rem, 2.4vw, 1.7rem); line-height: 1.3; margin-bottom: .9rem; }
+.btmm-klar .klar-satz { font-size: 1.15rem; line-height: 1.6; max-width: 34em; }
+.btmm-klar .klar-knoepfe { display: flex; gap: .75rem; flex-wrap: wrap; margin: 1.75rem 0 1.5rem; }
+.btmm-klar .klar-fuerwen { font-size: 1rem; line-height: 1.6; max-width: 34em; color: #ecd3ee; }
+.btmm-klar .klar-ki { margin-top: .75rem; font-size: .95rem; }
+.btmm-klar .klar-ki a { color: #fff; text-decoration: underline; }
+.btmm-klar .btn-primary, .btmm-klar .btn-secondary, .btmm-klar .btn-oliv { border-radius: 9999px; box-shadow: none; }
+.btmm-klar .btn-primary { background: var(--ax-accent); border-color: var(--ax-accent); }
+.btmm-klar .klar-knoepfe .btn-secondary { background: #fff; border-color: #fff; color: var(--ax-accent); }
+.btmm-klar .klar-knoepfe .btn-secondary:hover { background: var(--ax-body); color: var(--ax-accent); }
+.btmm-klar .card-btb, .btmm-klar .btmm-karte {
+  background: var(--ax-card); border: 1px solid var(--ax-border); border-radius: var(--ax-radius-page); box-shadow: none; overflow: hidden;
+}
+/* Nur Überschriften auf hellem Grund einfärben; dunkle Abschnitte behalten ihre helle Schrift. */
+.btmm-klar .btmm-kopf h2, .btmm-klar .section:not([style*="blau"]) .container-btb h2 { color: var(--ax-accent) !important; }
+@media (max-width: 600px) {
+  .btmm-klar .klar-hero::after { background: linear-gradient(180deg, rgba(36, 8, 40, .55), rgba(36, 8, 40, .9)); }
+}
