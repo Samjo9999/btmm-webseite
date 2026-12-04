@@ -15,7 +15,7 @@ export function LernVideo({ nr }: { nr: number }) {
 }
 
 /** Video samt Weg in den ganzen Lernpfad, zum Einbau auf passenden Seiten. */
-export function LernVideoBlock({ nr, locale }: { nr: number; locale: string }) {
+export function LernVideoBlock({ nr, locale, ohneWeiter = false }: { nr: number; locale: string; ohneWeiter?: boolean }) {
   const s = STATIONEN[nr - 1]
   const de = locale === 'de'
   const naechste = STATIONEN[nr]
@@ -28,9 +28,9 @@ export function LernVideoBlock({ nr, locale }: { nr: number; locale: string }) {
       <LernVideo nr={nr} />
       <p className="lb-wege">
         <Link href={`${pfad}#station-${nr}`}>{de ? 'Beispiel nachlesen' : 'Read the example (German)'}</Link>
-        {naechste
+        {!ohneWeiter && (naechste
           ? <Link href={`${pfad}#station-${nr + 1}`}>{de ? `Weiter: ${naechste.titel}` : 'Next step'}</Link>
-          : <Link href={pfad}>{de ? 'Alle Stationen' : 'All steps'}</Link>}
+          : <Link href={pfad}>{de ? 'Alle Stationen' : 'All steps'}</Link>)}
       </p>
     </section>
   )

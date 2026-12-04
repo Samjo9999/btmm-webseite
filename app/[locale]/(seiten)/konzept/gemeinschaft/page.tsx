@@ -243,7 +243,7 @@ export default async function GemeinschaftPage({ params: { locale } }: { params:
           </div>
         </div>
       </section>
-      <LernVideoBlock nr={8} locale={locale} />
+      <LernVideoBlock nr={8} locale={locale} ohneWeiter />
       <LernVideoBlock nr={9} locale={locale} />
     </>
   )
