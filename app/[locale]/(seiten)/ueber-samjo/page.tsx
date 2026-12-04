@@ -1,7 +1,6 @@
 import Image from 'next/image'
 import { setRequestLocale } from 'next-intl/server'
-import { BildKopf } from '@/components/btmm/BildKopf'
-import { Abschnitt, Knopf, JsonLd, SeitenRahmen, WeiterLinks } from '@/components/btmm/Bausteine'
+import { Abschnitt, Knopf, SeitenKopf, JsonLd, SeitenRahmen, WeiterLinks } from '@/components/btmm/Bausteine'
 import { seitenMeta, breadcrumbLd, ORGANISATION_LD, KONTAKT_MAIL } from '@/lib/seiten'
 
 export const dynamic = 'force-static'
@@ -18,7 +17,7 @@ export default function UeberSamjoSeite({ params: { locale } }: P) {
   return (
     <SeitenRahmen>
       <JsonLd daten={[ORGANISATION_LD, breadcrumbLd(['start', 'ueberSamjo'], locale)]} />
-      <BildKopf h="h02" titel="Über Samjo" unterzeile="Initiator von Back to Meaning Maximization" />
+      <SeitenKopf titel="Über Samjo" unterzeile="Initiator von Back to Meaning Maximization" bild="/images/hero/happyfarm-tal.webp" bildAlt="Blick über eine Wiese mit Hund auf die Happy Farm im Tal, Nebel über dem Schwarzwald" />
       <div className="btmm-inhalt">
         {locale !== 'de' && (
           <div className="btmm-hinweis btmm-hinweis--offen" role="note">This page is in German.</div>
