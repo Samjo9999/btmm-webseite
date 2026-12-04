@@ -11,7 +11,7 @@ export function generateMetadata({ params }: P) {
   return seitenMeta('ueberSamjo', params.locale)
 }
 
-// Text von Samjo (4.12.2026), nur Tippfehler korrigiert und leicht gegliedert. Offen mit der Diagnose: ausdrücklich so gewünscht.
+// Text von Samjo (4.12.2026) im Wortlaut und mit seinen Absätzen; nur offensichtliche Tippfehler korrigiert. NICHT umschreiben. Offen mit der Diagnose: ausdrücklich so gewünscht.
 export default function UeberSamjoSeite({ params: { locale } }: P) {
   setRequestLocale(locale)
   return (
@@ -34,34 +34,37 @@ export default function UeberSamjoSeite({ params: { locale } }: P) {
           />
         </div>
         <Abschnitt>
-          <p>Hallo zusammen, ich bin Samjo, der Initiator von BtMM.</p>
+          <p>Hallo zusammen, ich bin Samjo.<br />Ich bin der Initiator von BtMM.</p>
         </Abschnitt>
         <Abschnitt titel="Wie kam ich zu der Idee?">
-          <p>Das ist wahrscheinlich die spannendste Frage, die du dir gerade stellst.</p>
-          <p>Ich lebe mit einem seltenen Gendefekt, einer Stoffwechselerkrankung namens Morbus Tay-Sachs. Diese Erkrankung bringt bei mir psychotische Phasen und eine bipolare Störung mit sich.</p>
-          <p>In so einer psychotischen Phase war mein Geist sehr weit. Ich habe viele Verbindungen gezogen und ein Buch gelesen, das mich inspiriert hat, Back to Meaning Maximization anzustreben. Damals hieß es für mich noch „Living Utopia“, weil es keine Utopie ist, sondern ein lebendes Konzept und ein lebender Organismus.</p>
-          <p>Der zweite Gedanke hinter BtMM: das Lebensgefühl, das Zusammenleben und das Arbeitsgefühl der Happy Farm in die Welt zu tragen. Denn ich denke: So, wie wir dort leben, sollten alle leben dürfen. Leben statt funktionieren. Die Idee hinter BtMM ist, wie ihr wisst, ein alternatives Wirtschaftssystem.</p>
-        </Abschnitt>
-        <Abschnitt titel="Die Happy Farm">
-          <p>Ich bin auf einer kleinen Farm im Vorgebirge des Schwarzwalds aufgewachsen, an der Grenze zur Rheinebene. Sie heißt Happy Farm, falls ihr euch die Webseite anschauen wollt: <a href="https://happyfarm.eu" target="_blank" rel="noopener">happyfarm.eu</a>. Dort habe ich vieles gelernt, zum Beispiel:</p>
+          <p>Das ist wahrscheinlich die spannendste Frage, die du gerade stellst.</p>
+          <p>Ich leide an einem seltenen Gendefekt, einer Stoffwechselerkrankung namens Morbus Tay-Sachs. Diese Erkrankung bringt psychotische Phasen und eine bipolare Störung mit sich.</p>
+          <p>In so einer psychotischen Phase war mein Geist sehr weit, und ich habe viele Verbindungen gezogen und ein Buch gelesen, das mich inspiriert hat, Back to Meaning Maximization anzustreben. Damals hieß sie für mich noch: Living Utopia, weil es keine Utopie ist, sondern ein lebendes Konzept und ein lebender Organismus.</p>
+          <p>Der zweite Gedanke, der Anspruch, der hinter BtMM steht, war irgendwie, das Lebensgefühl, das Zusammenleben und das Arbeitsgefühl der Happy Farm in die Welt zu tragen. Denn ich denke, so, wie wir leben, sollten alle leben dürfen.</p>
+          <p>Die Idee hinter BtMM ist, wie ihr wisst, ein alternatives Wirtschaftssystem.</p>
+          <p>Ich bin aufgewachsen auf einer kleinen Farm im Vorgebirge vom Schwarzwald, an der Grenze zur Rheinebene. Sie heißt <a href="https://happyfarm.eu" target="_blank" rel="noopener">happyfarm.eu</a>, falls ihr euch mal die Webseite anschauen wollt. Dort habe ich vieles gelernt.</p>
+          <p>zum Beispiel:</p>
           <ul>
-            <li>Zimmern und Schreinern</li>
-            <li>Fliesen legen und Estrich machen</li>
+            <li>Zimmerer</li>
+            <li>Schreiner</li>
+            <li>Fliesen legen</li>
+            <li>Estrich machen</li>
             <li>Elektroinstallationen</li>
-            <li>Natursteinmauern bauen</li>
-            <li>Bagger fahren, Kanäle und Rohre verlegen</li>
+            <li>Natursteinmauer bauen</li>
+            <li>Bagger fahren</li>
+            <li>Kanal verlegen</li>
+            <li>Rohre verlegen</li>
             <li>und, und, und</li>
           </ul>
-          <p>Auf der Happy Farm machen wir alles, soweit es geht, selbst und sind vom ökologischen Bauen überzeugt. Wir bauen gern mit Holz, Holzfaser, Hanf oder Stroh. Eine der neuesten Ideen sind kleine Tiny Houses auf dem Hof, gebaut aus Strohballen mit einer tragenden Holzkonstruktion.</p>
-          <p>Dort habe ich bis jetzt die meiste Zeit verbracht, und ich bin immer noch oft da und helfe mit. Gerade laufen wieder verschiedene Bauprojekte, im Winter treiben wir sie verstärkt voran.</p>
+          <p>Wir machen auf der Happy Farm alles, soweit es geht, selbst und sind total vom ökologischen Bauen überzeugt. Wir bauen gerne mit Holz, Holzfaser, Hanf oder Stroh.<br />Eine neueste Idee sind kleine Tiny Houses auf dem Hof, die aus Strohballen gebaut werden und eine tragende Holzkonstruktion haben.</p>
+          <p>Das ist so der Ort, an dem ich die meiste Zeit verbracht habe bis jetzt. Ich bin auch jetzt noch immer wieder auf der Happy Farm und helfe mit. Gerade haben wir auch wieder verschiedenste Bauprojekte am Laufen, und in der Winterzeit werden die vermehrt vorangetrieben.</p>
         </Abschnitt>
-        <Abschnitt titel="Mein Werdegang">
-          <p>Nach dem Abitur war ich ein halbes Jahr am International People’s College (IPC) in Dänemark. Das ist eine Folk High School, ein skandinavisches Bildungskonzept nach der Schule, ohne Abschluss. Es geht um Selbstentwicklung und darum, sich intensiv mit einem Themenbereich zu beschäftigen. Das IPC ist die internationale Version davon, es geht vor allem um kulturellen Austausch. Morgens wurde gearbeitet, nachmittags gab es Kurse, etwa Sport, Musik, Video, Fotografie oder Kunsthandwerk. Es war eine sehr prägende Zeit.</p>
-          <p>Eins habe ich dort gelernt: Egal, woher wir kommen, ob aus Ghana oder aus Japan, im Kern sind alle Menschen gleich. Das ist auch der Grundstein des IPC. Es entstand nach dem Ersten Weltkrieg aus der Idee: Wenn sich die Menschen kennen würden, würden sie sich nicht bekriegen.</p>
-          <p>Danach habe ich zwei Jahre auf dem Hof gearbeitet und an der Hochschule Rosenheim Holzbau und Ausbau studiert. Mich hat interessiert, wie Querschnitte berechnet werden und wie ein Haus im Holzbau technisch geplant und gebaut wird. Nach dem Grundstudium habe ich abgebrochen, weil ich damals in depressiven Phasen war. Dass sie zu meiner Erkrankung gehören, wusste ich da noch nicht.</p>
-          <p>Dann ging ich nach Freiburg. In der Nähe habe ich meine ersten Kindheitsjahre verbracht, und ich wusste immer: Wenn ich in einer Stadt lebe, dann in Freiburg. Mit ihrem besonderen Flair ist sie mir ans Herz gewachsen. An der Gewerbeschule Freiburg habe ich die Schreinerausbildung begonnen und den schulischen Teil abgeschlossen. Einen Betrieb, um die Ausbildung zu beenden, fand ich leider nicht. Zweieinhalb Jahre habe ich in Schreinerbetrieben gearbeitet, vor gut zwei Jahren wurde mir gekündigt.</p>
-          <p>Seitdem beschäftige ich mich viel mit meiner Diagnose und mit dem Aufbau von BtMM. BtMM begleitet mich nun schon viele Jahre. Wann genau ich damals in der Klinik war, ist eigentlich nicht wichtig. Ich denke, es ist ein komplexes, großartiges Konzept. Wenn ihr hineinwachsen wollt, meldet euch gern.</p>
-          <p>Liebe Grüße<br />euer Samjo</p>
+        <Abschnitt titel="Was mein Werdegang?">
+          <p>Ich habe Abitur gemacht und war danach auf dem IPC.dk in Dänemark. Dort war ich ein halbes Jahr lang und habe in einer sogenannten Folk High School gelebt. Das ist ein skandinavisches Bildungskonzept nach dem Schulabschluss, ohne Abschluss. Es geht einfach um die Selbstentwicklung, und man beschäftigt sich zu einem bestimmten Themenbereich intensiv.<br />IPC ist die internationale Version davon, und es geht hauptsächlich um kulturellen Austausch. Natürlich gab es nebenbei noch andere Kurse wie Sport, Musik, Videomaking, Photography, Arts and Crafts und und und. Es war eine sehr prägende und ereignisreiche Zeit.<br />Eins habe ich dabei gelernt: Egal, woher wir kommen, eigentlich sind alle Menschen im Nenner gleich, egal ob aus Ghana oder aus Japan.<br />Im Kern sind alle Menschen gleich, und das ist auch der Grundstein, auf dem die IPC gegründet wurde, damals von einem Soldaten, der aus dem Ersten Weltkrieg zurückkam und sich dachte: Wenn sich die Menschen kennen würden, würden sie sich nicht bekriegen. Daraus entstand IPC. Morgens arbeitete man – nachmittags gab es Kurse.</p>
+          <p>Nach der IPC arbeitete ich erstmal 2 Jahre auf dem Hof und ging dann an die FH Rosenheim, um Holzbau und Ausbau zu studieren. Mich interessierte sehr, wie die Querschnitte berechnet werden und wie ein Haus technisch gebaut und geplant wird. Aber im Holzbau-Stil. Ich habe mein Studium abgebrochen. Ich habe gerade mal das Grundstudium abgeschlossen, weil ich damals aufgrund meiner Krankheit in depressiven Phasen war, von der ich damals noch nichts wusste.</p>
+          <p>Nach Rosenheim ging ich nach Freiburg. In der Nähe von Freiburg lebte ich meine ersten Kindheitsjahre und wusste schon immer, dass, wenn ich in einer Stadt leben sollte, es Freiburg ist. Durch ihren besonderen Flair ist sie mir ans Herz gewachsen.<br />Ich fing die Schreinerausbildung an der Gewerbeschule in Freiburg an und absolvierte diese. Leider fand ich keinen Betrieb, um die Ausbildung fertig zu machen. Vor mittlerweile gut zwei Jahren wurde ich leider gekündigt. Ich arbeitete zweieinhalb Jahre in Schreinerbetrieben.</p>
+          <p>Seitdem bin ich viel mit meiner Diagnose beschäftigt und mit dem Aufbau von BtMM, BtMM begleitet mich nun mehr seit vielen Jahren. Ich kann genau nachschauen, wann ich damals in der Klinik war und die Psychose hatte, aber ich glaube, der Zeitpunkt ist eigentlich nicht wichtig. Ich denke, es ist ein komplexes, großartiges Konzept, und wenn ihr hineinwachsen wollt, meldet euch gerne.</p>
+          <p>Liebe Grüße<br />euer SamJo</p>
           <p><Knopf link={`mailto:${KONTAKT_MAIL}`}>Schreib mir: {KONTAKT_MAIL}</Knopf></p>
         </Abschnitt>
         <WeiterLinks locale={locale} seiten={['mitmachen', 'lernpfad', 'faq']} />
