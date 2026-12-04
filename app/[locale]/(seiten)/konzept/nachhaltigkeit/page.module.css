@@ -1,0 +1,16 @@
+.backLink {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  border: 1px solid var(--btb-rot);
+  color: var(--btb-rot);
+  text-decoration: none;
+  border-radius: 4px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  background: transparent;
+}
+
+.backLink:hover {
+  background: var(--btb-rot);
+  color: var(--btb-creme);
+}
