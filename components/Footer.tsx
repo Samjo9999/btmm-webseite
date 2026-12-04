@@ -120,6 +120,7 @@ export function Footer() {
             <nav style={{ display: 'flex', flexDirection: 'column', gap: '0.4rem' }}>
               {[
                 { href: '/mitmachen', label: 'BtMM kennenlernen' },
+                { href: '/ueber-samjo', label: 'Über Samjo' },
                 { href: '/erfahrungen', label: 'Erfahrungen' },
                 { href: '/gruendung', label: 'Gründung' },
                 { href: '/offene-fragen', label: 'Offene Fragen' },

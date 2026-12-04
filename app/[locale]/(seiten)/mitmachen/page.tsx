@@ -35,6 +35,7 @@ export default async function Seite({ params: { locale } }: P) {
             <Karte titel="Einfach melden" bild="/tuer/bilder/weg/vorbei.webp"><p>Sag uns, dass du mitmachen willst – mehr braucht es am Anfang nicht.</p></Karte>
           </div>
           <p style={{ marginTop: '1.5rem' }}><Knopf link={`mailto:${KONTAKT_MAIL}`}>Schreib uns: {KONTAKT_MAIL}</Knopf></p>
+          <p>Wer steckt dahinter? <a href={`/${locale}/ueber-samjo`}>Über Samjo, den Initiator von BtMM →</a></p>
         </Abschnitt>
         <Abschnitt titel="Was dich erwartet">
           <Foto src="/tuer/bilder/weg/sparen.webp" alt="Gemüse beim gemeinsamen Einkauf" />
