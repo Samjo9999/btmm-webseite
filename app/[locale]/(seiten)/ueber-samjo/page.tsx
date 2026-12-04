@@ -17,7 +17,7 @@ export default function UeberSamjoSeite({ params: { locale } }: P) {
   return (
     <SeitenRahmen>
       <JsonLd daten={[ORGANISATION_LD, breadcrumbLd(['start', 'ueberSamjo'], locale)]} />
-      <SeitenKopf titel="Über Samjo" unterzeile="Initiator von Back to Meaning Maximization" bild="/images/hero/happyfarm-tal.webp" bildAlt="Blick über eine Wiese mit Hund auf die Happy Farm im Tal, Nebel über dem Schwarzwald" />
+      <SeitenKopf titel="Über Samjo" unterzeile="Initiator von Back to Meaning Maximization" bild="/images/happyfarm-tal.webp" bildAlt="Blick über eine Wiese mit Hund auf die Happy Farm im Tal, Nebel über dem Schwarzwald" />
       <div className="btmm-inhalt">
         {locale !== 'de' && (
           <div className="btmm-hinweis btmm-hinweis--offen" role="note">This page is in German.</div>
