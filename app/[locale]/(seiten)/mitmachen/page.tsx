@@ -1,4 +1,5 @@
 /* eslint-disable @typescript-eslint/no-unused-vars */
+import { LernVideoBlock } from '@/components/btmm/LernVideo'
 import type { Metadata } from 'next'
 import { setRequestLocale } from 'next-intl/server'
 import { Foto, SeitenKopf, Abschnitt, Karte, Offen, Rechnung, Knopf, WeiterLinks, JsonLd, SeitenRahmen, Marke } from '@/components/btmm/Bausteine'
@@ -34,6 +35,7 @@ export default function Seite({ params: { locale } }: P) {
           </ul>
           <Offen>Haftung am Anfang, Rückzahlung des Anteils, Rente und Lohn – siehe <a href={href(locale, 'offeneFragen')}>Offene Fragen</a>.</Offen>
         </Abschnitt>
+        <LernVideoBlock nr={3} locale={locale} />
         <WeiterLinks locale={locale} seiten={['soFunktionierts', 'wasDuSparst', 'kosten', 'faq']} />
       </div>
     </SeitenRahmen>

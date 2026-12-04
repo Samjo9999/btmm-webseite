@@ -129,6 +129,14 @@ export const SEITEN = {
     kurz: 'Glossar',
     bereich: 'wissen',
   },
+  lernpfad: {
+    pfad: '/lernpfad',
+    titel: 'Lernpfad – BtMM in neun Schritten verstehen',
+    beschreibung:
+      'Neun kurze Videos mit Beispielen: Teilen, Gründung, gleicher Stundenlohn, Überschuss, Coins, Mitentscheiden, Konsequenzen und Ausfall. BtMM ist noch nicht gegründet.',
+    kurz: 'Lernpfad',
+    bereich: 'wissen',
+  },
   rechner: {
     pfad: '/rechner',
     titel: 'Rechner – BtMM-Excel-Tabellen zum Herunterladen und Ausprobieren',
