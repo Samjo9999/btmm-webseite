@@ -40,6 +40,8 @@ export function bildnachweiseMd(d) {
   z.push('')
   z.push('Die Hymne-Videos (Bild und Ton) und die Hymne-Datei (Musik) wurden mit KI erstellt. Die Social-Videos sind nicht auf der Website eingebunden; die Musik läuft auf der Seite Mitmachen.')
   z.push('')
+  z.push('Die Lernpfad-Videos zeigen einen mit KI erstellten Avatar mit KI-Stimme; die eingeblendeten Szenenfotos sind Unsplash-Fotos.')
+  z.push('')
   z.push('| Datei | Hinweis |')
   z.push('| --- | --- |')
   for (const k of d.ki) {

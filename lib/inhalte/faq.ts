@@ -46,7 +46,7 @@ export const FAQ: FaqEintrag[] = [
   {
     frage: 'Wie kann ich mitmachen?',
     antwort:
-      'BtMM ist noch nicht gegründet, eine Mitgliedschaft ist derzeit nicht möglich. Du kannst uns trotzdem kennenlernen: Schreib an office@b-t-m-m.com.',
+      'BtMM ist noch nicht gegründet, eine Mitgliedschaft ist derzeit nicht möglich. Du kannst uns trotzdem kennenlernen: Schreib an office.btmm@gmail.com.',
   },
   {
     frage: 'Wie komme ich zur BtMM-App?',
