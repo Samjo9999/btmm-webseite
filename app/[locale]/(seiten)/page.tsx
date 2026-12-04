@@ -1,6 +1,5 @@
 // BTMM-ADD-HOME-IMPORT-START
 import { LernVideoBlock } from '@/components/btmm/LernVideo'
-import { ThemenUeberblick } from '@/components/btmm/ThemenUeberblick'
 import { AktuellerDokumentenstand } from '@/components/btmm/AktuellerDokumentenstand'
 // BTMM-ADD-HOME-IMPORT-END
 import type { Metadata } from 'next'
@@ -62,8 +61,8 @@ export default async function HomePage({ params: { locale } }: { params: { local
           <p className="klar-slogan">{t('hero.slogan')}</p>
           <p className="klar-satz">Wir teilen Einkauf, Auto, Raum und Werkzeug und wirtschaften gemeinsam, achtsam statt kopflos.</p>
           <div className="klar-knoepfe">
-            <Link href={href(locale, 'soFunktionierts')} className="btn-primary">
-              So funktioniert&apos;s
+            <Link href={href(locale, 'lernpfad')} className="btn-primary">
+              Lernpfad starten
             </Link>
             <Link href="/mitmachen" className="btn-secondary">
               Mitmachen
@@ -130,30 +129,11 @@ export default async function HomePage({ params: { locale } }: { params: { local
       {/* Lernpfad, Video 1 */}
       <LernVideoBlock nr={1} locale={locale} />
 
-      {/* ── Sinnmaximierung: was wir damit meinen (Konzept Kapitel 16, ab v22.105.0) ── */}
-      <section id="sinnmaximierung" className="btmm-sinn" aria-labelledby="sinn-titel">
-        <div className="btmm-sinn-innen">
-          <h2 id="sinn-titel">Was wir mit Sinnmaximierung meinen</h2>
-          <p>
-            Das Wort „maximieren“ kann nach Optimieren klingen. Gemeint ist das Gegenteil: achtsam und bewusst
-            wirtschaften. Bei jeder Entscheidung fragen wir, was sie für Mensch und Natur bedeutet, und suchen den
-            Sinn im Tun selbst.
-          </p>
-          <p className="btmm-sinn-schluss">
-            Heute wird oft kopflos drauflos gewirtschaftet, ohne Rücksicht auf Natur und Mensch. Wir wollen es
-            bewusst anders machen.
-          </p>
-          <Link href="/konzept/international#sinnmaximierung" className="btn-secondary">
-            Mehr dazu im Konzept
-          </Link>
-        </div>
-      </section>
-
       {/* ── Kernseiten (Seitenstruktur SEO, modular aus lib/seiten.ts) ── */}
       <JsonLd daten={[ORGANISATION_LD, { '@type': 'WebSite', name: BRAND_FULL, url: SITE_URL, inLanguage: 'de-DE', publisher: { '@id': ORGANISATION_LD['@id'] } }]} />
       <section className="btmm-kopf" style={{ paddingTop: '3rem' }}>
         <h2 style={{ color: 'var(--btmm-dunkel)', fontSize: 'clamp(1.8rem,3.5vw,2.6rem)', maxWidth: 820, margin: '0 auto .75rem' }}>Wo willst du anfangen?</h2>
-        <p className="btmm-unterzeile">Die wichtigsten Seiten im Überblick: wie es funktioniert, was du sparst, was es kostet und was noch offen ist.</p>
+        <p className="btmm-unterzeile">Die wichtigsten Seiten im Überblick: der Lernpfad, was du sparst, was es kostet und was noch offen ist.</p>
         <div className="btmm-raster" style={{ maxWidth: 1100, margin: '2rem auto 0', textAlign: 'left' }}>
           {KERNSEITEN.map((k) => (
             <Karte key={k} titel={SEITEN[k].kurz} link={href(locale, k)} bild={SEITENBILDER[k]}>
@@ -163,9 +143,7 @@ export default async function HomePage({ params: { locale } }: { params: { local
         </div>
       </section>
 
-{/* BTMM-ADD-HOME-THEMEN-START */}
-<section className="btmm-seite"><div className="btmm-inhalt"><ThemenUeberblick locale={locale} /><AktuellerDokumentenstand locale={locale} /></div></section>
-{/* BTMM-ADD-HOME-THEMEN-END */}
+<section className="btmm-seite"><div className="btmm-inhalt"><AktuellerDokumentenstand locale={locale} /></div></section>
       {/* ── 2. WAS IST BTMM ── */}
       <section className="section" style={{ background: 'var(--btb-weiss)' }}>
         <div className="container-btb">

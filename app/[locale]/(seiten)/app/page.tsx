@@ -115,7 +115,7 @@ export default async function Seite({ params: { locale } }: P) {
             <Knopf link={href(locale, 'mitmachen')}>{t('knopfInteresse')}</Knopf>
           </p>
         </Abschnitt>
-        <WeiterLinks locale={locale} seiten={['mitmachen', 'faq', 'soFunktionierts']} />
+        <WeiterLinks locale={locale} seiten={['mitmachen', 'faq', 'lernpfad']} />
       </div>
     </SeitenRahmen>
   )

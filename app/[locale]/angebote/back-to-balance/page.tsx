@@ -34,7 +34,7 @@ export default async function Seite({ params: { locale } }: P) {
         <Abschnitt titel="Teil von BtMM">
           <p>Back to Balance gehört zu BtMM, einer geplanten Genossenschaft. Eine Wirtschaft, in der Sinn mehr zählt als Gewinn. Start in Freiburg, Ziel weltweit. <a href={href(locale, 'start')}>Mehr über BtMM</a>.</p>
         </Abschnitt>
-        <WeiterLinks locale={locale} seiten={['start', 'soFunktionierts', 'mitmachen']} />
+        <WeiterLinks locale={locale} seiten={['start', 'lernpfad', 'mitmachen']} />
       </div>
     </SeitenRahmen>
   )

@@ -65,7 +65,7 @@ export default function LernpfadSeite({ params: { locale } }: P) {
           </section>
         ))}
 
-        <WeiterLinks locale={locale} seiten={['soFunktionierts', 'mitmachen', 'faq']} />
+        <WeiterLinks locale={locale} seiten={['wasDuSparst', 'mitmachen', 'faq']} />
       </div>
     </SeitenRahmen>
   )

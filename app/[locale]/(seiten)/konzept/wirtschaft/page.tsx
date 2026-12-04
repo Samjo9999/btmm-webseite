@@ -187,6 +187,7 @@ export default async function WirtschaftPage({ params: { locale } }: { params: {
             <p style={{ lineHeight: 1.8, marginBottom: '2rem', fontStyle: 'italic' }}>{t('wirtschaft.megafirma_unesco')}</p>
           </SectionReveal>
 
+          <LernVideoBlock nr={4} locale={locale} />
           <LernVideoBlock nr={6} locale={locale} />
 
           {/* Navigation */}

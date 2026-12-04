@@ -35,7 +35,7 @@ export default async function Seite({ params: { locale } }: P) {
             ))}
           </div>
         </Abschnitt>
-        <WeiterLinks locale={locale} seiten={['soFunktionierts', 'mitmachen']} />
+        <WeiterLinks locale={locale} seiten={['lernpfad', 'mitmachen']} />
       </div>
     </SeitenRahmen>
   )

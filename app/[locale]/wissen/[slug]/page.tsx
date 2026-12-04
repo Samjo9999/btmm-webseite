@@ -45,7 +45,7 @@ export default function WissensSeite({ params: { locale, slug } }: P) {
       <Abschnitt titel="Grundlage">
         <p style={{ fontSize: '0.9rem', opacity: 0.75 }}>Die wichtigsten Gedanken aus den aktuellen BtMM-Entwürfen, für die Webseite zusammengefasst: {artikel.quellen.join('; ')}. Die Genossenschaft ist im Aufbau; diese Entwürfe sind keine bereits verfügbaren Leistungen oder rechtlich geprüften Zusagen.</p>
       </Abschnitt>
-      <WeiterLinks locale={locale} seiten={['wissen', 'soFunktionierts', 'offeneFragen', 'mitmachen']} />
+      <WeiterLinks locale={locale} seiten={['wissen', 'lernpfad', 'offeneFragen', 'mitmachen']} />
     </div>
   </div></SeitenRahmen>
 }

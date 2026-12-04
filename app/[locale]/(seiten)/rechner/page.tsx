@@ -92,7 +92,7 @@ export default async function RechnerSeite({ params: { locale } }: P) {
           </ul>
         </Abschnitt>
 
-        <WeiterLinks locale={locale} seiten={['wasDuSparst', 'soFunktionierts', 'mitmachen']} />
+        <WeiterLinks locale={locale} seiten={['wasDuSparst', 'lernpfad', 'mitmachen']} />
       </div>
     </SeitenRahmen>
   )

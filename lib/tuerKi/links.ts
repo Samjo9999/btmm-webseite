@@ -11,7 +11,7 @@ export const SEITEN_TITEL: Record<string, string> = {
   '/dokumente': 'Dokumente',
   '/mitmachen': 'Mitmachen',
   '/wissen': 'Wissen',
-  '/so-funktionierts': 'So funktioniert es',
+  '/lernpfad': 'Lernpfad',
   '/was-du-sparst': 'Was Sie sparen',
   '/konzept': 'Konzept',
   '/konzept/wirtschaft': 'Wirtschaft',

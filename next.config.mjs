@@ -28,7 +28,12 @@ const nextConfig = {
         { source, destination: `/pdf/${slug}.pdf`, permanent: false }
       ))
     )
-    return [...datenschutz, ...alt, ...nurPdf]
+    // So funktioniert's ist im Lernpfad aufgegangen (4.12.2026).
+    const lernpfad = [
+      { source: '/so-funktionierts', destination: '/de/lernpfad', permanent: false },
+      { source: '/:locale/so-funktionierts', destination: '/:locale/lernpfad', permanent: false },
+    ]
+    return [...datenschutz, ...alt, ...nurPdf, ...lernpfad]
   },
   async rewrites() {
     return [

@@ -49,7 +49,7 @@ export default async function Seite({ params: { locale } }: P) {
           </ul>
         </Abschnitt>
         <LernVideoBlock nr={2} locale={locale} />
-        <WeiterLinks locale={locale} seiten={['kosten', 'soFunktionierts', 'offeneFragen', 'mitmachen']} />
+        <WeiterLinks locale={locale} seiten={['kosten', 'lernpfad', 'offeneFragen', 'mitmachen']} />
       </div>
     </SeitenRahmen>
   )

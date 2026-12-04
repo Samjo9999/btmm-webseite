@@ -92,7 +92,6 @@ export function Footer() {
             <nav style={{ display: 'flex', flexDirection: 'column', gap: '0.4rem' }}>
               {[
                 { href: '/angebote', label: 'Überblick' },
-                { href: '/so-funktionierts', label: "So funktioniert's" },
                 { href: '/was-du-sparst', label: 'Was du sparst' },
                 { href: '/kosten', label: 'Kosten' },
               ].map((item) => (

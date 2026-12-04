@@ -11,7 +11,7 @@
   /* Schritte: Pfad ohne Locale. Jeder Schritt hat sein eigenes Bild im Fotostil (Nutzer 21.11.2026 10:07:
    * realistischer Fotostil statt comichaft; Herkunft: Design-Bot, docs/tuer-weg-bilder-HERKUNFT.md). */
   var SCHRITTE = {
-    grundlagen: { href: '/so-funktionierts', bild: 'grundlagen' },
+    grundlagen: { href: '/lernpfad', bild: 'grundlagen' },
     sparen:     { href: '/was-du-sparst', bild: 'sparen' },
     arbeiten:   { href: '/konzept/wirtschaft', bild: 'arbeiten' },
     wohnen:     { href: '/konzept', bild: 'wohnen' },

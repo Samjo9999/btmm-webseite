@@ -27,7 +27,7 @@ export default function GeldflussSeite({ params: { locale } }: P) {
     <div className="btmm-inhalt">
       <GeldflussDiagramm />
       <LernVideoBlock nr={5} locale={locale} />
-      <WeiterLinks locale={locale} seiten={['wissen', 'soFunktionierts', 'wasDuSparst', 'kosten', 'mitmachen']} />
+      <WeiterLinks locale={locale} seiten={['wissen', 'lernpfad', 'wasDuSparst', 'kosten', 'mitmachen']} />
     </div>
   </div></SeitenRahmen>
 }

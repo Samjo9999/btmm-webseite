@@ -49,14 +49,6 @@ export const SEITEN = {
     kurz: 'Start',
     bereich: 'kern',
   },
-  soFunktionierts: {
-    pfad: '/so-funktionierts',
-    titel: "So funktioniert's – in drei Stufen zur Genossenschaft",
-    beschreibung:
-      'Wie gründet man eine kleine Genossenschaft? Bei BtMM in drei Stufen: selbstständig ab 3 Leuten, gemeinsam einkaufen und teilen, dann die eG gründen.',
-    kurz: "So funktioniert's",
-    bereich: 'kern',
-  },
   wasDuSparst: {
     pfad: '/was-du-sparst',
     titel: 'Was du sparst – Rechenbeispiele für gemeinsames Einkaufen und Teilen',
@@ -151,7 +143,7 @@ export type SeitenSchluessel = keyof typeof SEITEN
 
 /** Die acht Kernseiten in Navigationsreihenfolge */
 export const KERNSEITEN: SeitenSchluessel[] = [
-  'soFunktionierts',
+  'lernpfad',
   'wasDuSparst',
   'kosten',
   'offeneFragen',

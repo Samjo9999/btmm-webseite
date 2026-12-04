@@ -16,12 +16,11 @@ export function Header({ locale }: { locale: Locale }) {
   const pathname = usePathname()
 
   const navItems = [
+    { href: '/lernpfad', label: t('nav.lernpfad') },
     { href: '/konzept', label: t('nav.konzept') },
     { href: '/nachhaltigkeit', label: t('nav.nachhaltigkeit') },
     { href: '/angebote', label: t('nav.angebote') },
     { href: '/mitmachen', label: t('nav.mitmachen') },
-    { href: '/so-funktionierts', label: "So funktioniert's" },
-    { href: '/lernpfad', label: t('nav.lernpfad') },
     { href: '/wissen', label: 'Wissen' },
     { href: '/dokumente', label: t('nav.dokumente') },
     { href: '/rechner', label: t('nav.rechner') },

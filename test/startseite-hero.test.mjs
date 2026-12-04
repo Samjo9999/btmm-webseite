@@ -24,8 +24,8 @@ test('Hero beantwortet: Was ist das? Für wen ist das?', () => {
 })
 
 test('Infinity Loop steht direkt unter dem Hero', () => {
-  const hero = start.indexOf('1. HERO'), loop = start.indexOf('INFINITY LOOP'), sinn = start.indexOf('Sinnmaximierung: was wir damit meinen')
-  assert.ok(hero < loop && loop < sinn)
+  const hero = start.indexOf('1. HERO'), loop = start.indexOf('INFINITY LOOP'), video = start.indexOf('LernVideoBlock nr={1}')
+  assert.ok(hero < loop && loop < video)
 })
 
 test('neuer Slogan in allen 11 Sprachen; alter Slogan nicht mehr in messages, app und lib', () => {

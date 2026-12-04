@@ -43,7 +43,7 @@ export default async function Seite({ params: { locale } }: P) {
         <Abschnitt titel="Was heißt das für dich?">
           <p>Nichts auf dieser Webseite ist eine Rechts-, Steuer- oder Finanzberatung. Wenn sich etwas klärt, schreiben wir es hier dazu.</p>
         </Abschnitt>
-        <WeiterLinks locale={locale} seiten={['faq', 'kosten', 'soFunktionierts', 'mitmachen']} />
+        <WeiterLinks locale={locale} seiten={['faq', 'kosten', 'lernpfad', 'mitmachen']} />
       </div>
     </SeitenRahmen>
   )

@@ -33,7 +33,7 @@ export default function Seite({ params: { locale } }: P) {
             ))}
           </dl>
         </Abschnitt>
-        <WeiterLinks locale={locale} seiten={['soFunktionierts', 'faq', 'mitmachen']} />
+        <WeiterLinks locale={locale} seiten={['lernpfad', 'faq', 'mitmachen']} />
       </div>
     </SeitenRahmen>
   )

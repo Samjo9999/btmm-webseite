@@ -38,7 +38,7 @@ export default async function Seite({ params: { locale } }: P) {
           <Offen>Haftung am Anfang, Rückzahlung des Anteils, Rente und Lohn – siehe <a href={href(locale, 'offeneFragen')}>Offene Fragen</a>.</Offen>
         </Abschnitt>
         <LernVideoBlock nr={3} locale={locale} />
-        <WeiterLinks locale={locale} seiten={['soFunktionierts', 'wasDuSparst', 'kosten', 'faq']} />
+        <WeiterLinks locale={locale} seiten={['lernpfad', 'wasDuSparst', 'kosten', 'faq']} />
       </div>
     </SeitenRahmen>
   )
