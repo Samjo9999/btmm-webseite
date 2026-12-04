@@ -114,10 +114,10 @@ export default async function UeberPage() {
                   marginBottom: '2rem',
                 }}>
                   <Image
-                    src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=800&q=80"
-                    alt="Körperarbeiter bei einer achtsamen Begleitung — Hände und Präsenz"
-                    width={800}
-                    height={533}
+                    src="/images/koerperarbeit/ueber.webp"
+                    alt="Begleitung: Hände halten den Kopf einer liegenden Klientin"
+                    width={1200}
+                    height={800}
                     style={{ width: '100%', height: 'auto', display: 'block' }}
                   />
                 </div>

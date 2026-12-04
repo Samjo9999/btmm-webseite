@@ -79,10 +79,10 @@ export default async function AblaufPage() {
                 width: '100%',
               }}>
                 <Image
-                  src="https://images.unsplash.com/photo-1540555700478-4be289fbec6d?w=800&q=80"
-                  alt="Ruhiger Raum für Körperarbeit mit warmem Licht — Raum für Körperarbeit"
-                  width={800}
-                  height={533}
+                  src="/images/koerperarbeit/ablauf.webp"
+                  alt="Ruhiger leerer Behandlungsraum mit Holzboden im Tageslicht"
+                  width={1200}
+                  height={800}
                   style={{ width: '100%', height: 'auto', display: 'block' }}
                 />
               </div>

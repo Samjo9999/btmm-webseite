@@ -86,10 +86,10 @@ export default async function FuerWenPage() {
                 width: '100%',
               }}>
                 <Image
-                  src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=800&q=80"
-                  alt="Rücken und Körperhaltung — wo Spannungsmuster entstehen"
-                  width={800}
-                  height={533}
+                  src="/images/koerperarbeit/fuer-wen.webp"
+                  alt="Praktikerin liest die Haltung am Rücken eines Mannes"
+                  width={1200}
+                  height={800}
                   style={{ width: '100%', height: 'auto', display: 'block' }}
                 />
               </div>

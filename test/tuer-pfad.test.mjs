@@ -51,7 +51,7 @@ test('dritte Persona (en) weicht von beiden ab, Reihenfolge folgt der Gewichtung
   assert.ok(x.indexOf('sparen') < x.indexOf('wohnen') && y.indexOf('wohnen') < y.indexOf('sparen'))
 })
 
-test('eigenes Bild je Schritt: jpg/webp als echtes Stockfoto (kein KI-Marker), mit Fotografen-Namen, keine Silhouetten/Logos, keine Fotos von Johannes', () => {
+test('eigenes Bild je Schritt: jpg/webp vorhanden, als KI-Bild ausgewiesen, kein Grok-Credit in der Datei', () => {
   for (const [k, d] of Object.entries(PF.SCHRITTE)) {
     const b = PF.BILDER[d.bild]; assert.ok(b, k)
     assert.match(b.src, /^\/tuer\/bilder\/weg\/[a-z]+\.jpg$/, b.src)
@@ -65,7 +65,7 @@ test('eigenes Bild je Schritt: jpg/webp als echtes Stockfoto (kein KI-Marker), m
       assert.ok(!s.includes('trainedAlgorithmicMedia'), `KI-Marker in ${label} ${b.src}`)
       assert.ok(!s.includes('Grok'), `Grok-Credit in ${label} ${b.src}`)
     }
-    assert.ok(b.foto && b.foto.length > 2, `Fotograf fehlt für ${d.bild}`)
+    assert.equal(b.foto, 'KI-Bild', `Bildnachweis fehlt oder ist nicht KI-Bild für ${d.bild}`)
   }
 })
 
@@ -154,7 +154,8 @@ test('jede Sprache: Texte vollständig, Bezug und Alt-Texte für alle Schlüssel
     for (const k of keys) assert.ok(T.schritte[k]?.[0] && T.schritte[k]?.[1], `${l} schritt ${k}`)
     assert.ok(T.fotoLabel, `${l} fotoLabel`)
     assert.ok(!('kiLabel' in T), `${l} kiLabel ist entfernt`)
-    assert.match(T.bildCredit, /Unsplash/, `${l} bildCredit`)
+    assert.doesNotMatch(T.bildCredit, /Unsplash/, `${l} bildCredit ohne Unsplash`)
+    assert.match(T.bildCredit, /KI-Bild|AI images|images créées par IA|imágenes de IA|imagens de IA|изображения ИИ|صور بالذكاء الاصطناعي|एआई-चित्र|এআই-ছবি|AI画像|人工智能图像/, `${l} bildCredit nennt KI-Bilder`)
     assert.doesNotMatch(T.bildCredit, /Grok|KI-generiert|AI-generated/i, `${l} bildCredit ohne Grok/KI-generiert`)
     assert.doesNotMatch(T.bildCredit, /Illustration/i, `${l} alter Illustrationen-Credit`)
     for (const id of Object.keys(PF.BILDER)) {
@@ -167,7 +168,7 @@ test('jede Sprache: Texte vollständig, Bezug und Alt-Texte für alle Schlüssel
   }
   assert.equal(Object.keys(TEXTE).length, 11)
   assert.equal(TEXTE.de.fotoLabel, 'Foto')
-  assert.equal(TEXTE.de.bildCredit, 'Tür: KI-Grafik; Fotos: Unsplash, freie Lizenz (Nachweise im Impressum)')
+  assert.equal(TEXTE.de.bildCredit, 'Tür: KI-Grafik; Fotos: KI-Bilder (Nachweise im Impressum)')
   assert.match(TEXTE.de.alt.grundlagen, /^Hände mehrerer Menschen/)
   assert.match(TEXTE.de.alt.sparen, /Marktstand mit frischem Gemüse/)
   assert.match(TEXTE.de.alt.sinn, /Lichterketten/)

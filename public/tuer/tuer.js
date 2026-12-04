@@ -200,7 +200,7 @@
         img.alt = T.alt[bildId] || '';
         source.srcset = bild.webp;
         img.src = bild.src;
-        li.querySelector('.foto-label').textContent = (T.fotoLabel || 'Foto') + ': ' + (bild.foto || '') + ' / Unsplash';
+        li.querySelector('.foto-label').textContent = (T.fotoLabel || 'Foto') + ': ' + (bild.foto || '');
         img.onerror = function () { img.onerror = null; li.querySelector('.bild-rahmen').hidden = true; };
       }
       li.querySelector('.bezug').textContent = d.bezug + T.dp;

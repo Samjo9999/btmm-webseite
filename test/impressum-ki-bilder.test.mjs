@@ -15,7 +15,7 @@ test('Impressum: Bildnachweis mit Unsplash-Hinweis, Fotografen-Liste und Hinweis
   const koerper = src.indexOf('<h3>Hinweis zur Körperarbeit</h3>')
   assert.ok(urheber > 0 && hinweis > urheber && hinweis < koerper)
   assert.match(src, /id="bildnachweise"/)
-  assert.match(src, /Fotos: Unsplash, freie Lizenz\. Fotografinnen und Fotografen siehe Bildnachweise unten\. Die Grafik der Eingangstür wurde mit KI erstellt\. Mit KI erstellt sind außerdem Bilder, Videos und Musik: Video und Musik der Hymne\./)
+  assert.match(src, /Fotos: Unsplash, freie Lizenz\. Fotografinnen und Fotografen siehe Bildnachweise unten\. Die Grafik der Eingangstür wurde mit KI erstellt\. Die Fotos im Kennenlern-Weg und die Inhaltsbilder der Körperarbeit-Seiten sind KI-Bilder\. Mit KI erstellt sind außerdem Bilder, Videos und Musik: Video und Musik der Hymne\./)
   assert.match(src, /BILD_HINWEIS\[locale\]/)
   assert.match(src, /bildnachweise\.fotos\.map/)
   assert.match(src, /bildnachweise\.ki\.map/)
@@ -48,7 +48,8 @@ test('Impressum: in allen 11 Sprachen Unsplash-Fotos und Hinweis, dass die Einga
 })
 
 test('Impressum zeigt jeden Unsplash-Nachweis: Fotograf, Quelle-URL (Unsplash-Fotoseite), Lizenz; Holztür nicht als Unsplash-Foto', () => {
-  assert.ok(nachweise.fotos.length >= 13)
+  assert.ok(nachweise.fotos.length >= 6)
+  assert.ok(nachweise.ki?.some((k) => k.id === 'weg-freiburg' && /KI-Bild/.test(k.hinweis)))
   assert.ok(!nachweise.fotos.some((f) => f.id === 'tuer-holz'))
   assert.ok(nachweise.ki?.some((k) => k.id === 'tuer-holz'))
   for (const f of nachweise.fotos) {
