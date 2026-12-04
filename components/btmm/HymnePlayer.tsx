@@ -15,6 +15,10 @@ export function HymnePlayer({ titel = 'Die Hymne', hinweis = 'Back to Balance �
     const a = ref.current
     if (!a) return
     a.play().then(() => setLaeuft(true)).catch(() => setBlockiert(true))
+    // Startet ein Video auf der Seite, hält die Hymne an – nie zwei Tonspuren gleichzeitig.
+    const beiVideo = (e: Event) => { if (e.target instanceof HTMLVideoElement) a.pause() }
+    document.addEventListener('play', beiVideo, true)
+    return () => document.removeEventListener('play', beiVideo, true)
   }, [])
 
   function umschalten() {

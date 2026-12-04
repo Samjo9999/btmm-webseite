@@ -20,7 +20,15 @@ export default async function Seite({ params: { locale } }: P) {
       <SeitenKopf titel="Mitmachen" unterzeile="Start in Freiburg: Wir suchen die ersten drei. Kein Investment, keine Vorkasse."
         bild={HERO.h14} bildAlt={tHero('h14')} />
       <div className="btmm-inhalt">
-        <Abschnitt titel="Hör rein"><HymnePlayer /></Abschnitt>
+        <Abschnitt titel="Hör rein">
+          <figure className="btmm-lernvideo">
+            <video controls preload="none" playsInline poster="/video/hymne/refrain.jpg" aria-label="Video: Refrain der Hymne, gesungen vom Avatar">
+              <source src="/video/hymne/refrain.mp4" type="video/mp4" />
+            </video>
+            <figcaption>Der Refrain als Video (27 Sekunden). Avatar von Johannes-Samuel Gartzke und Musik mit KI erstellt, englische Untertitel.</figcaption>
+          </figure>
+          <HymnePlayer />
+        </Abschnitt>
         <Abschnitt titel="Dein nächster Schritt">
           <div className="btmm-raster">
             <Karte titel="Offener Abend" bild="/tuer/bilder/weg/sinn.webp"><p>Komm zu einem offenen Abend und lern uns kennen. Den nächsten Termin schicken wir dir auf Nachfrage.</p></Karte>

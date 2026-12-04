@@ -76,6 +76,7 @@ Die Lernpfad-Videos zeigen einen mit KI erstellten Avatar mit KI-Stimme; die ein
 | `public/social/video/hymne4.mp4` | Video und Musik mit KI erstellt. |
 | `public/audio/hymne.mp3` | Musik mit KI erstellt. |
 | `public/video/lernpfad/1.mp4`<br>`public/video/lernpfad/1.jpg`<br>`public/video/lernpfad/2.mp4`<br>`public/video/lernpfad/2.jpg`<br>`public/video/lernpfad/3.mp4`<br>`public/video/lernpfad/3.jpg`<br>`public/video/lernpfad/4.mp4`<br>`public/video/lernpfad/4.jpg`<br>`public/video/lernpfad/5.mp4`<br>`public/video/lernpfad/5.jpg`<br>`public/video/lernpfad/6.mp4`<br>`public/video/lernpfad/6.jpg`<br>`public/video/lernpfad/7.mp4`<br>`public/video/lernpfad/7.jpg`<br>`public/video/lernpfad/8.mp4`<br>`public/video/lernpfad/8.jpg`<br>`public/video/lernpfad/9.mp4`<br>`public/video/lernpfad/9.jpg` | Avatar von Johannes-Samuel Gartzke und gesprochene Stimme mit KI erstellt. Eingeblendete Szenenfotos (Symbolbilder) von Unsplash: Barn Images, Land O'Lakes, Lucas Gallone, Annie Spratt, Douglas Fehr, Christer Lässman, Dylan Gillis, Owen Hartley, Leonie Clough, Apartment Life, Anton Savinov, Bohdan Kadun, Beth Macdonald, Zhen Yao, Priscilla Du Preez, Merih Tasli, Erwin Bosman, Evija Martina, Sixteen Miles Out. |
+| `public/video/hymne/refrain.mp4`<br>`public/video/hymne/refrain.jpg` | Avatar von Johannes-Samuel Gartzke, Lippenbewegung und Musik mit KI erstellt. |
 
 ## Eigene Bilder und Marke
 
