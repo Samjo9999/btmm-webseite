@@ -18,11 +18,20 @@ export function LernVideo({ nr }: { nr: number }) {
 export function LernVideoBlock({ nr, locale }: { nr: number; locale: string }) {
   const s = STATIONEN[nr - 1]
   const de = locale === 'de'
+  const naechste = STATIONEN[nr]
+  const pfad = `/${locale}/lernpfad`
   return (
     <section className="btmm-lernblock" aria-labelledby={`lernvideo-${nr}`}>
-      <h2 id={`lernvideo-${nr}`}>{de ? `In einer Minute: ${s.titel}` : 'In one minute (German, English subtitles)'}</h2>
+      <p className="lb-dach">{de ? `Lernpfad · Station ${nr} von ${STATIONEN.length}` : `Learning path · step ${nr} of ${STATIONEN.length}`}</p>
+      <h2 id={`lernvideo-${nr}`}>{de ? s.titel : 'In one minute (German, English subtitles)'}</h2>
+      {de && <p className="lb-satz">{s.satz}</p>}
       <LernVideo nr={nr} />
-      <p><Link href={`/${locale}/lernpfad#station-${nr}`}>{de ? 'Mit Beispiel nachlesen im Lernpfad' : 'Open the learning path (German)'}</Link></p>
+      <p className="lb-wege">
+        <Link href={`${pfad}#station-${nr}`}>{de ? 'Beispiel nachlesen' : 'Read the example (German)'}</Link>
+        {naechste
+          ? <Link href={`${pfad}#station-${nr + 1}`}>{de ? `Weiter: ${naechste.titel}` : 'Next step'}</Link>
+          : <Link href={pfad}>{de ? 'Alle Stationen' : 'All steps'}</Link>}
+      </p>
     </section>
   )
 }

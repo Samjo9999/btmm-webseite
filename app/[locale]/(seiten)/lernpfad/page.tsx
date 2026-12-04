@@ -55,6 +55,7 @@ export default function LernpfadSeite({ params: { locale } }: P) {
               <p>{s.pferd[1]}</p>
             </div>
             {s.offen && <div className="btmm-hinweis btmm-hinweis--offen"><strong>Noch offen:</strong> {s.offen}</div>}
+            <p className="lp-seite"><Link href={`/${locale}${s.seite[0]}`}>Auf der Webseite vertiefen: {s.seite[1]}</Link></p>
             <p className="lp-nachlesen">
               Genau nachlesen:{' '}
               {s.nachlesen.map(([slug, name], i) => (

@@ -524,6 +524,12 @@ main#inhalt:focus { outline: none; }
 .btmm-lernvideo video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #1d0a1f; border-radius: 12px; }
 .btmm-lernvideo figcaption { font-size: .85rem; color: #642d69; margin-top: .4rem; }
 .btmm-lernblock { max-width: 760px; margin: 0 auto; padding: 3rem 1.5rem; }
+.btmm-lernblock .lb-dach { font-size: .85rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #642d69; margin: 0; }
+.btmm-lernblock h2 { font-family: var(--font-garamond); font-size: clamp(1.6rem, 3.5vw, 2.2rem); color: #780268; margin: .35rem 0 .5rem; }
+.btmm-lernblock .lb-satz { font-size: 1.1rem; line-height: 1.6; margin: 0; }
+.btmm-lernblock .lb-wege { display: flex; flex-wrap: wrap; gap: .25rem 1.5rem; justify-content: space-between; margin: 0; }
+.btmm-lernblock .lb-wege a, .btmm-lernpfad .lp-seite a { display: inline-flex; align-items: center; min-height: 44px; color: #780268; font-weight: 600; text-decoration: underline; }
+.btmm-lernpfad .lp-seite { margin: 1rem 0 0; }
 .btmm-lernpfad { max-width: 760px; }
 .btmm-lernpfad .lp-uebersicht { list-style: none; padding: 0; margin: 1.5rem 0 0; display: grid; gap: .25rem; }
 .btmm-lernpfad .lp-uebersicht a { display: flex; align-items: center; min-height: 44px; text-decoration: none; }
