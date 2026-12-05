@@ -114,6 +114,40 @@ export const SENSIBEL_WOERTER: readonly RegExp[] = [
   unicodeWortRegex('সমকামী'),
 ]
 
+/**
+ * Berufe als ganze Wörter erlaubt (DS-Auflage 1 zu #89, 30.11.2026): Wer seinen Beruf nennt,
+ * macht keine Gesundheitsangabe. Diese Wörter werden nach der Normalisierung aus dem Prüftext
+ * entfernt, bevor Stämme wie „krank“ oder „therapeut“ greifen. Gilt nur für ganze Wörter,
+ * „Arztbrief“ oder „Arztpraxis“ bleiben gesperrt.
+ */
+export const BERUF_AUSNAHMEN: RegExp = unicodeWortRegex(
+  [
+    'krankenpfleger(?:in(?:nen)?)?',
+    'krankenschwester(?:n)?',
+    'physiotherapeut(?:in(?:nen)?|en)?',
+    'therapeut(?:in(?:nen)?|en)?',
+    'arzt',
+    'aerztin(?:nen)?',
+    'heilpraktiker(?:in(?:nen)?)?',
+    'psycholog(?:e|en|in|innen)',
+    'pflegekraft',
+    'pflegekraefte',
+  ].join('|'),
+  'gu',
+)
+
+/**
+ * Bleibt trotz Berufsausnahme gesperrt (eigene Behandlung oder Krankheit), wird vor dem Entfernen
+ * der Berufe geprüft: „bin krank“, „in Therapie“, „beim/zum Arzt“ und verwandte Wendungen.
+ */
+export const SENSIBEL_KONTEXT: readonly RegExp[] = [
+  unicodeWortRegex('bin\\s+(?:\\p{L}+\\s+)?krank(?!enpfleg|enschwest)\\p{L}*'),
+  unicodeWortRegex('in\\s+(?:therapie|behandlung)'),
+  unicodeWortRegex(
+    '(?:beim|zum|vom|bei\\s+der|zur|von\\s+der|bei\\s+meine[mr]|zu\\s+meine[mr])\\s+(?:haus)?(?:arzt|aerztin|therapeut\\p{L}*|psycholog\\p{L}*|heilpraktiker\\p{L}*)',
+  ),
+]
+
 /** Muster für Kontaktdaten und Kontodaten (auf dem Originaltext, nicht normalisiert). */
 export const SENSIBEL_MUSTER: readonly RegExp[] = [
   // E-Mail

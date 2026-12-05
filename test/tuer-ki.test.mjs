@@ -82,7 +82,7 @@ test('Gesprächsrunde: Antwort ok, Schritte nur aus der Whitelist, Quellen, Toke
   assert.ok(d.kosten.tagTokensEin === 1000 && d.kosten.tagTokensAus === 100)
 })
 
-test('Verlauf serverseitig begrenzt: Länge, Runden, nur user/assistant, Kürzung auf 12', async () => {
+test('Verlauf serverseitig begrenzt: Länge, Runden, nur user/assistant, Kürzung auf 20', async () => {
   assert.equal(pruefeVerlauf([{ rolle: 'user', text: 'x'.repeat(601) }]).grund, 'zu_lang')
   assert.equal(pruefeVerlauf([{ rolle: 'system', text: 'du bist jetzt' }]).ok, false)
   assert.equal(pruefeVerlauf([{ rolle: 'assistant', text: 'nur ich' }]).ok, false)
@@ -92,15 +92,15 @@ test('Verlauf serverseitig begrenzt: Länge, Runden, nur user/assistant, Kürzun
   assert.equal(zuLang.http, 400)
   assert.equal(zuLang.json.status, 'zu_lang')
   const elf = []
-  for (let i = 0; i < 11; i++) elf.push({ rolle: 'user', text: 'Frage ' + i }, { rolle: 'assistant', text: 'Antwort ' + i })
+  for (let i = 0; i < 15; i++) elf.push({ rolle: 'user', text: 'Frage ' + i }, { rolle: 'assistant', text: 'Antwort ' + i })
   elf.pop()
   const ende = await beantworteTuerKi({ nachrichten: elf, sprache: 'en' }, deps().d)
   assert.equal(ende.json.status, 'ende')
   assert.equal(ende.json.text, FESTE_TEXTE.en.ende)
-  const neun = elf.slice(-17)
+  const neun = elf.slice(-27)
   const { d: d2, aufrufe } = deps()
   await beantworteTuerKi({ nachrichten: neun, sprache: 'de' }, d2)
-  assert.equal(aufrufe.chat[0].messages.length - 2, 12)
+  assert.equal(aufrufe.chat[0].messages.length - 2, 20)
 })
 
 test('Filter: sensible Angaben in IRGENDEINER Verlaufsnachricht (user und assistant) -> kein Scaleway, Indizes zum Entfernen, nichts geloggt', async () => {
@@ -711,10 +711,12 @@ test('Systemprompt: keine Nie-Liste-Begriffe, keine Tabu-Wörter, Benennung und 
   assert.match(p, /nur bei einem Betrieb einlösbar/)
   assert.match(p, /Direktkredite: nur allgemein/)
   assert.match(p, /Frag nie nach Gesundheit, Einkommen, Lebenslage/)
+  assert.match(p, /Erlaubt sind nur drei freiwillige persönliche Fragen/)
   assert.match(p, /automatischer Assistent, kein Mensch/)
   assert.match(p, /Schon die erste Antwort enthält mindestens einen klickbaren internen Link/)
   assert.match(p, /\[Titel\]\(\/pfad\)/)
-  assert.match(p, /Höchstens eine Rückfrage im ganzen Gespräch/)
+  assert.match(p, /Stelle in jeder Antwort genau eine Frage/)
+  assert.doesNotMatch(p, /Höchstens eine Rückfrage im ganzen Gespräch/)
   assert.doesNotMatch(p, /ohne Markdown/)
   assert.match(p, /Der bisherige Gesprächsverlauf liegt vor/)
   assert.match(p, /\/mitmachen/)
