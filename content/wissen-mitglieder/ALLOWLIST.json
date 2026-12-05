@@ -79,7 +79,7 @@
       "root": "btmm"
     },
     {
-      "rel": "DRIVE/MDs/03-konzept/BtMM_13-ideen-horizonte_v3.4.2_2026-11-08.md",
+      "rel": "DRIVE/MDs/03-konzept/BtMM_13-ideen-horizonte_v3.9.0_2026-12-05.md",
       "entwurf": false,
       "root": "btmm"
     },
@@ -145,11 +145,6 @@
     },
     {
       "rel": "content/dokumente/handwerk.md",
-      "entwurf": false,
-      "root": "web"
-    },
-    {
-      "rel": "content/dokumente/ideen-horizont.md",
       "entwurf": false,
       "root": "web"
     },
@@ -205,7 +200,7 @@
       "entwurf": false
     },
     {
-      "rel": "DRIVE/MDs/03-konzept/BtMM_13-ideen-horizonte_v3.4.2_2026-11-08.md",
+      "rel": "DRIVE/MDs/03-konzept/BtMM_13-ideen-horizonte_v3.9.0_2026-12-05.md",
       "entwurf": false
     },
     {
@@ -260,11 +255,6 @@
     },
     {
       "rel": "content/dokumente/handwerk.md",
-      "entwurf": false,
-      "root": "web"
-    },
-    {
-      "rel": "content/dokumente/ideen-horizont.md",
       "entwurf": false,
       "root": "web"
     },
