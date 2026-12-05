@@ -527,7 +527,8 @@
     {
       "id": "hymne-audio",
       "dateien": [
-        "public/audio/hymne.mp3"
+        "public/audio/hymne.mp3",
+        "public/audio/hymne.wav"
       ],
       "verwendung": "Hymne, Abspieler auf der Seite Mitmachen; die Social-Videos nutzen Ausschnitte derselben Musik",
       "hinweis": "Musik mit KI erstellt."
@@ -556,15 +557,6 @@
       ],
       "verwendung": "Lernpfad: neun Videos mit Vorschaubildern (Seite Lernpfad und Themenseiten)",
       "hinweis": "Avatar von Johannes-Samuel Gartzke und gesprochene Stimme mit KI erstellt. Eingeblendete Szenenfotos (Symbolbilder) von Unsplash: Barn Images, Land O'Lakes, Lucas Gallone, Annie Spratt, Douglas Fehr, Christer Lässman, Dylan Gillis, Owen Hartley, Leonie Clough, Apartment Life, Anton Savinov, Bohdan Kadun, Beth Macdonald, Zhen Yao, Priscilla Du Preez, Merih Tasli, Erwin Bosman, Evija Martina, Sixteen Miles Out."
-    },
-    {
-      "id": "hymne-video",
-      "dateien": [
-        "public/video/hymne/refrain.mp4",
-        "public/video/hymne/refrain.jpg"
-      ],
-      "verwendung": "Seite Mitmachen: Refrain der Hymne als Video",
-      "hinweis": "Avatar von Johannes-Samuel Gartzke, Lippenbewegung und Musik mit KI erstellt."
     }
   ]
 }

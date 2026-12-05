@@ -144,7 +144,7 @@ test('Hymne-Videos und Hymne-MP3 sind als KI-Inhalte nachgewiesen', () => {
   }
   const audio = d.ki.find((x) => x.id === 'hymne-audio')
   assert.ok(audio)
-  assert.deepEqual(audio.dateien, ['public/audio/hymne.mp3'])
+  assert.deepEqual(audio.dateien, ['public/audio/hymne.mp3', 'public/audio/hymne.wav'])
   assert.match(audio.hinweis, /Musik mit KI erstellt/)
 })
 

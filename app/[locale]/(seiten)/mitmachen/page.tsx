@@ -22,12 +22,6 @@ export default async function Seite({ params: { locale } }: P) {
         bild={HERO.h14} bildAlt={tHero('h14')} />
       <div className="btmm-inhalt">
         <Abschnitt titel="Hör rein">
-          <figure className="btmm-lernvideo">
-            <video controls preload="none" playsInline poster="/video/hymne/refrain.jpg" aria-label="Video: Refrain der Hymne, gesungen vom Avatar">
-              <source src="/video/hymne/refrain.mp4" type="video/mp4" />
-            </video>
-            <figcaption>Der Refrain als Video (27 Sekunden). Avatar von Johannes-Samuel Gartzke und Musik mit KI erstellt, englische Untertitel.</figcaption>
-          </figure>
           <HymnePlayer />
         </Abschnitt>
         <Abschnitt titel="Dein nächster Schritt">

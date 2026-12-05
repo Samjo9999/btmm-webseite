@@ -5,7 +5,7 @@ import { useTranslations } from 'next-intl'
 
 /** Hymne auf der Mitmachen-Seite. Browser blockieren Ton ohne Klick meist (Autoplay-Regel):
  *  Wir versuchen es beim Aufruf, bei Blockierung bleibt ein gut sichtbarer Abspielen-Knopf. */
-export function HymnePlayer({ titel = 'Die Hymne', hinweis = 'Back to Balance â€“ das Lied zum Mitmachen' }: { titel?: string; hinweis?: string }) {
+export function HymnePlayer({ titel = 'Die Hymne', hinweis = 'Die Hymne von Back to Meaning Maximization' }: { titel?: string; hinweis?: string }) {
   const ref = useRef<HTMLAudioElement>(null)
   const [laeuft, setLaeuft] = useState(false)
   const [blockiert, setBlockiert] = useState(false)
@@ -41,7 +41,10 @@ export function HymnePlayer({ titel = 'Die Hymne', hinweis = 'Back to Balance â€
           <strong>{titel}</strong>
           <div style={{ fontSize: '0.9rem', opacity: 0.75 }}>{blockiert ? 'Dein Browser startet Ton nicht von selbst. Tippe auf Abspielen.' : hinweis}</div>
         </div>
-        <a href="/audio/hymne.mp3" download="BtMM-Hymne.mp3" style={{ fontSize: '0.9rem' }}>Herunterladen (MP3)</a>
+        <span style={{ display: 'flex', gap: '0.9rem', flexWrap: 'wrap', fontSize: '0.9rem' }}>
+          <a href="/audio/hymne.mp3" download="BtMM-Hymne.mp3">Herunterladen (MP3)</a>
+          <a href="/audio/hymne.wav" download="BtMM-Hymne.wav">Herunterladen (WAV)</a>
+        </span>
         <audio ref={ref} src="/audio/hymne.mp3" preload="auto" onEnded={() => setLaeuft(false)} onPause={() => setLaeuft(false)} onPlay={() => setLaeuft(true)} />
       </div>
       <p className="btmm-hymne-ki" style={{ margin: '0.75rem 0 0', fontSize: '0.85rem', opacity: 0.8 }}>{t('hymne.kiHinweisMusik')}</p>
