@@ -191,6 +191,318 @@
       "veroeffentlicht": "23.11.2024",
       "abruf": "05.12.2026",
       "bearbeitung": "Zuschnitt auf 1600×900, komprimiert"
+    },
+    {
+      "id": "social-tag01",
+      "dateien": [
+        "public/social/tag01.jpg"
+      ],
+      "verwendung": "Social-Bild tag01, nicht auf der Website eingebunden",
+      "fotograf": "Rūta Celma",
+      "quelle": "https://unsplash.com/photos/man-in-black-jacket-and-brown-dog-walking-on-forest-during-daytime-t_c6AaJNk4g",
+      "lizenz": "Unsplash-Lizenz",
+      "veroeffentlicht": "29.03.2021",
+      "abruf": "05.12.2026",
+      "bearbeitung": "Zuschnitt auf 1080×1350 (Hochformat), komprimiert"
+    },
+    {
+      "id": "social-tag03",
+      "dateien": [
+        "public/social/tag03.jpg"
+      ],
+      "verwendung": "Social-Bild tag03, nicht auf der Website eingebunden",
+      "fotograf": "G",
+      "quelle": "https://unsplash.com/photos/mushrooms-growing-on-a-mossy-log-in-a-forest-XZFNjI8xCZ8",
+      "lizenz": "Unsplash-Lizenz",
+      "veroeffentlicht": "14.10.2025",
+      "abruf": "05.12.2026",
+      "bearbeitung": "Zuschnitt auf 1080×1350 (Hochformat), komprimiert"
+    },
+    {
+      "id": "social-tag07",
+      "dateien": [
+        "public/social/tag07.jpg"
+      ],
+      "verwendung": "Social-Bild tag07, nicht auf der Website eingebunden",
+      "fotograf": "Tusik Only",
+      "quelle": "https://unsplash.com/photos/body-of-water-during-daytime-cXClUhlCKy0",
+      "lizenz": "Unsplash-Lizenz",
+      "veroeffentlicht": "19.06.2021",
+      "abruf": "05.12.2026",
+      "bearbeitung": "Zuschnitt auf 1080×1350 (Hochformat), komprimiert"
+    },
+    {
+      "id": "social-tag10",
+      "dateien": [
+        "public/social/tag10.jpg"
+      ],
+      "verwendung": "Social-Bild tag10, nicht auf der Website eingebunden",
+      "fotograf": "Will Haddock",
+      "quelle": "https://unsplash.com/photos/people-sitting-at-a-checkered-picnic-table-E7bR0p4UblM",
+      "lizenz": "Unsplash-Lizenz",
+      "veroeffentlicht": "04.04.2026",
+      "abruf": "05.12.2026",
+      "bearbeitung": "Zuschnitt auf 1080×1350 (Hochformat), komprimiert"
+    },
+    {
+      "id": "social-tag11",
+      "dateien": [
+        "public/social/tag11.jpg"
+      ],
+      "verwendung": "Social-Bild tag11, nicht auf der Website eingebunden",
+      "fotograf": "Kevin Erdvig",
+      "quelle": "https://unsplash.com/photos/selective-focus-photography-of-fire-on-wood-BdfHZ4LH11A",
+      "lizenz": "Unsplash-Lizenz",
+      "veroeffentlicht": "01.08.2018",
+      "abruf": "05.12.2026",
+      "bearbeitung": "Zuschnitt auf 1080×1350 (Hochformat), komprimiert"
+    },
+    {
+      "id": "social-tag12",
+      "dateien": [
+        "public/social/tag12.jpg"
+      ],
+      "verwendung": "Social-Bild tag12, nicht auf der Website eingebunden",
+      "fotograf": "Kateryna Hliznitsova",
+      "quelle": "https://unsplash.com/photos/woman-in-white-dress-standing-on-green-grass-field-during-daytime-XDh4BBxL7JY",
+      "lizenz": "Unsplash-Lizenz",
+      "veroeffentlicht": "03.07.2020",
+      "abruf": "05.12.2026",
+      "bearbeitung": "Zuschnitt auf 1080×1350 (Hochformat), komprimiert"
+    },
+    {
+      "id": "social-tag13",
+      "dateien": [
+        "public/social/tag13.jpg"
+      ],
+      "verwendung": "Social-Bild tag13, nicht auf der Website eingebunden",
+      "fotograf": "Howard Bouchevereau",
+      "quelle": "https://unsplash.com/photos/silver-macbook-pro-S2r2Ex8jv2o",
+      "lizenz": "Unsplash-Lizenz",
+      "veroeffentlicht": "12.08.2019",
+      "abruf": "05.12.2026",
+      "bearbeitung": "Zuschnitt auf 1080×1350 (Hochformat), komprimiert"
+    },
+    {
+      "id": "social-tag14",
+      "dateien": [
+        "public/social/tag14.jpg"
+      ],
+      "verwendung": "Social-Bild tag14, nicht auf der Website eingebunden",
+      "fotograf": "Clara Dickieson",
+      "quelle": "https://unsplash.com/photos/people-gathered-around-park-bench-iEXcP8if_ps",
+      "lizenz": "Unsplash-Lizenz",
+      "veroeffentlicht": "18.10.2026",
+      "abruf": "05.12.2026",
+      "bearbeitung": "Zuschnitt auf 1080×1350 (Hochformat), komprimiert"
+    },
+    {
+      "id": "social-tag15",
+      "dateien": [
+        "public/social/tag15.jpg"
+      ],
+      "verwendung": "Social-Bild tag15, nicht auf der Website eingebunden",
+      "fotograf": "Jen Theodore",
+      "quelle": "https://unsplash.com/photos/green-leaf-plant-close-up-photography-Tys0QOcdbBA",
+      "lizenz": "Unsplash-Lizenz",
+      "veroeffentlicht": "22.07.2019",
+      "abruf": "05.12.2026",
+      "bearbeitung": "Zuschnitt auf 1080×1350 (Hochformat), komprimiert"
+    },
+    {
+      "id": "social-tag16",
+      "dateien": [
+        "public/social/tag16.jpg"
+      ],
+      "verwendung": "Social-Bild tag16, nicht auf der Website eingebunden",
+      "fotograf": "Christopher Politano",
+      "quelle": "https://unsplash.com/photos/an-aerial-view-of-a-city-with-tall-buildings-U2_By5ZPEFg",
+      "lizenz": "Unsplash-Lizenz",
+      "veroeffentlicht": "07.10.2024",
+      "abruf": "05.12.2026",
+      "bearbeitung": "Zuschnitt auf 1080×1350 (Hochformat), komprimiert"
+    },
+    {
+      "id": "social-tag17",
+      "dateien": [
+        "public/social/tag17.jpg"
+      ],
+      "verwendung": "Social-Bild tag17, nicht auf der Website eingebunden",
+      "fotograf": "McKinzie Millard",
+      "quelle": "https://unsplash.com/photos/person-holding-white-printer-paper-7Xi-ph063vM",
+      "lizenz": "Unsplash-Lizenz",
+      "veroeffentlicht": "26.01.2021",
+      "abruf": "05.12.2026",
+      "bearbeitung": "Zuschnitt auf 1080×1350 (Hochformat), komprimiert"
+    },
+    {
+      "id": "social-tag18",
+      "dateien": [
+        "public/social/tag18.jpg"
+      ],
+      "verwendung": "Social-Bild tag18, nicht auf der Website eingebunden",
+      "fotograf": "Damir Omerović",
+      "quelle": "https://unsplash.com/photos/selective-focus-photo-of-mushroom-UMaGtammiSI",
+      "lizenz": "Unsplash-Lizenz",
+      "veroeffentlicht": "22.11.2018",
+      "abruf": "05.12.2026",
+      "bearbeitung": "Zuschnitt auf 1080×1350 (Hochformat), komprimiert"
+    },
+    {
+      "id": "social-tag19",
+      "dateien": [
+        "public/social/tag19.jpg"
+      ],
+      "verwendung": "Social-Bild tag19, nicht auf der Website eingebunden",
+      "fotograf": "Sami Matias Breilin",
+      "quelle": "https://unsplash.com/photos/white-clouds-over-the-lake-Wtgfn5grR3M",
+      "lizenz": "Unsplash-Lizenz",
+      "veroeffentlicht": "14.02.2020",
+      "abruf": "05.12.2026",
+      "bearbeitung": "Zuschnitt auf 1080×1350 (Hochformat), komprimiert"
+    },
+    {
+      "id": "social-tag20",
+      "dateien": [
+        "public/social/tag20.jpg"
+      ],
+      "verwendung": "Social-Bild tag20, nicht auf der Website eingebunden",
+      "fotograf": "Pedro Ramos",
+      "quelle": "https://unsplash.com/photos/green-plants-beside-brown-wooden-door-tCT032aX0Ds",
+      "lizenz": "Unsplash-Lizenz",
+      "veroeffentlicht": "02.06.2020",
+      "abruf": "05.12.2026",
+      "bearbeitung": "Zuschnitt auf 1080×1350 (Hochformat), komprimiert"
+    },
+    {
+      "id": "social-tag21",
+      "dateien": [
+        "public/social/tag21.jpg"
+      ],
+      "verwendung": "Social-Bild tag21, nicht auf der Website eingebunden",
+      "fotograf": "AllGo - An App For Plus Size People",
+      "quelle": "https://unsplash.com/photos/four-persons-sitting-on-chairs-near-window-during-daytime-1GEsAeUv5dU",
+      "lizenz": "Unsplash-Lizenz",
+      "veroeffentlicht": "16.11.2019",
+      "abruf": "05.12.2026",
+      "bearbeitung": "Zuschnitt auf 1080×1350 (Hochformat), komprimiert"
+    },
+    {
+      "id": "social-tag22",
+      "dateien": [
+        "public/social/tag22.jpg"
+      ],
+      "verwendung": "Social-Bild tag22, nicht auf der Website eingebunden",
+      "fotograf": "Wojciech Celiński",
+      "quelle": "https://unsplash.com/photos/snow-covered-pine-trees-during-daytime-hcjQbdptyJk",
+      "lizenz": "Unsplash-Lizenz",
+      "veroeffentlicht": "20.02.2021",
+      "abruf": "05.12.2026",
+      "bearbeitung": "Zuschnitt auf 1080×1350 (Hochformat), komprimiert"
+    },
+    {
+      "id": "social-tag23",
+      "dateien": [
+        "public/social/tag23.jpg"
+      ],
+      "verwendung": "Social-Bild tag23, nicht auf der Website eingebunden",
+      "fotograf": "Rob Wicks",
+      "quelle": "https://unsplash.com/photos/a-single-candle-is-lit-in-the-dark-J3H-rth8cck",
+      "lizenz": "Unsplash-Lizenz",
+      "veroeffentlicht": "21.12.2021",
+      "abruf": "05.12.2026",
+      "bearbeitung": "Zuschnitt auf 1080×1350 (Hochformat), komprimiert"
+    },
+    {
+      "id": "social-tag24",
+      "dateien": [
+        "public/social/tag24.jpg"
+      ],
+      "verwendung": "Social-Bild tag24, nicht auf der Website eingebunden",
+      "fotograf": "Quilia",
+      "quelle": "https://unsplash.com/photos/woman-holding-garden-fork-QMj47_NSmfs",
+      "lizenz": "Unsplash-Lizenz",
+      "veroeffentlicht": "22.04.2019",
+      "abruf": "05.12.2026",
+      "bearbeitung": "Zuschnitt auf 1080×1350 (Hochformat), komprimiert"
+    },
+    {
+      "id": "social-tag25",
+      "dateien": [
+        "public/social/tag25.jpg"
+      ],
+      "verwendung": "Social-Bild tag25, nicht auf der Website eingebunden",
+      "fotograf": "Priscilla Du Preez 🇨🇦",
+      "quelle": "https://unsplash.com/photos/a-couple-of-people-sitting-at-a-table-with-cups-of-coffee-3gAiajAfjXI",
+      "lizenz": "Unsplash-Lizenz",
+      "veroeffentlicht": "09.11.2020",
+      "abruf": "05.12.2026",
+      "bearbeitung": "Zuschnitt auf 1080×1350 (Hochformat), komprimiert"
+    },
+    {
+      "id": "social-tag26",
+      "dateien": [
+        "public/social/tag26.jpg"
+      ],
+      "verwendung": "Social-Bild tag26, nicht auf der Website eingebunden",
+      "fotograf": "Jisca Lucia",
+      "quelle": "https://unsplash.com/photos/a-christmas-tree-is-seen-through-a-window-GtWoIFdeBrc",
+      "lizenz": "Unsplash-Lizenz",
+      "veroeffentlicht": "18.12.2021",
+      "abruf": "05.12.2026",
+      "bearbeitung": "Zuschnitt auf 1080×1350 (Hochformat), komprimiert"
+    },
+    {
+      "id": "social-tag27",
+      "dateien": [
+        "public/social/tag27.jpg"
+      ],
+      "verwendung": "Social-Bild tag27, nicht auf der Website eingebunden",
+      "fotograf": "Rohan Gupta",
+      "quelle": "https://unsplash.com/photos/birds-flying-over-the-sea-during-sunset-Ch-66-s3ZJ8",
+      "lizenz": "Unsplash-Lizenz",
+      "veroeffentlicht": "02.03.2021",
+      "abruf": "05.12.2026",
+      "bearbeitung": "Zuschnitt auf 1080×1350 (Hochformat), komprimiert"
+    },
+    {
+      "id": "social-tag28",
+      "dateien": [
+        "public/social/tag28.jpg"
+      ],
+      "verwendung": "Social-Bild tag28, nicht auf der Website eingebunden",
+      "fotograf": "Brian Kungu",
+      "quelle": "https://unsplash.com/photos/people-dancing-together-at-an-outdoor-event-rmqQQ-YSiqA",
+      "lizenz": "Unsplash-Lizenz",
+      "veroeffentlicht": "12.01.2026",
+      "abruf": "05.12.2026",
+      "bearbeitung": "Zuschnitt auf 1080×1350 (Hochformat), komprimiert"
+    },
+    {
+      "id": "social-tag29",
+      "dateien": [
+        "public/social/tag29.jpg"
+      ],
+      "verwendung": "Social-Bild tag29, nicht auf der Website eingebunden",
+      "fotograf": "Ksenia Pixelesse",
+      "quelle": "https://unsplash.com/photos/a-young-plant-sprouts-from-the-ground-TBjNbj1sdAE",
+      "lizenz": "Unsplash-Lizenz",
+      "veroeffentlicht": "15.08.2024",
+      "abruf": "05.12.2026",
+      "bearbeitung": "Zuschnitt auf 1080×1350 (Hochformat), komprimiert"
+    },
+    {
+      "id": "social-tag30",
+      "dateien": [
+        "public/social/tag30.jpg"
+      ],
+      "verwendung": "Social-Bild tag30, nicht auf der Website eingebunden",
+      "fotograf": "Dennis Yu",
+      "quelle": "https://unsplash.com/photos/two-people-walk-on-a-forest-path-with-an-umbrella-utO5RulTwqo",
+      "lizenz": "Unsplash-Lizenz",
+      "veroeffentlicht": "08.01.2026",
+      "abruf": "05.12.2026",
+      "bearbeitung": "Zuschnitt auf 1080×1350 (Hochformat), komprimiert"
     }
   ],
   "extern": [],
