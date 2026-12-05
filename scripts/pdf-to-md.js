@@ -22,7 +22,6 @@ const MD_DIR = path.join(ROOT, 'content', 'dokumente')
 const mapping = {
   'BtB_Einfuehrung.pdf': 'einfuehrung.md',
   'BtB_Wirtschaften_Anleitung_v1_1_0.pdf': 'wirtschaften.md',
-  'BTB_Ideen_Horizont_v2_0_0.pdf': 'ideen-horizont.md',
   'BtB_Gemeinschaftskultur.pdf': 'gemeinschaftskultur.md',
   'BtB_Handwerk_Ergaenzung.pdf': 'handwerk.md',
 }

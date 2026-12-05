@@ -20,7 +20,6 @@ const PRESS_DIR = join(process.cwd(), 'public', 'press');
 const pdfMapping = {
   'einfuehrung': 'BtB_Einfuehrung.pdf',
   'wirtschaften': 'BtB_Wirtschaften_Anleitung_v1_1_0.pdf',
-  'ideen-horizont': 'BTB_Ideen_Horizont_v2_0_0.pdf',
   'gemeinschaftskultur': 'BtB_Gemeinschaftskultur.pdf',
   'handwerk': 'BtB_Handwerk_Ergaenzung.pdf',
 };

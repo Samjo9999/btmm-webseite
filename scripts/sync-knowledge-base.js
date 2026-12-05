@@ -22,7 +22,6 @@ const DOKUMENTE_META = {
   satzung: { titel: 'Satzung eG & e.V.', tags: ['recht', 'struktur'] },
   einfuehrung: { titel: 'Einführung', tags: ['einstieg', 'überblick'] },
   wirtschaften: { titel: 'Wirtschaften im System', version: 'v1.1.0', tags: ['wirtschaft', 'pool', 'coins'] },
-  'ideen-horizont': { titel: 'Ideen & Horizonte', version: 'v2.0.0', tags: ['vision', 'zukunft'] },
   gemeinschaftskultur: { titel: 'Gemeinschaftskultur', tags: ['gemeinschaft', 'werte', 'kultur'] },
   handwerk: { titel: 'Handwerk & Zulassungen', tags: ['handwerk', 'recht', 'berufe'] },
 }
