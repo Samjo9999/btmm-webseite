@@ -85,7 +85,7 @@ export default async function PressePage() {
               {t('hero.untertitel')}
             </p>
             <a
-              href="mailto:office.btmm@gmail.com"
+              href="mailto:office@b-t-m-m.com"
               className="btn-primary"
               style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem' }}
             >

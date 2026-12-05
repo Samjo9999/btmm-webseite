@@ -5,7 +5,7 @@ import type { Metadata } from 'next'
 import { BRAND_FULL } from '@/lib/brand'
 
 export const SITE_URL = 'https://b-t-m-m.com'
-export const KONTAKT_MAIL = 'office.btmm@gmail.com'
+export const KONTAKT_MAIL = 'office@b-t-m-m.com'
 
 export const OG_BILD_URL = `${SITE_URL}/og-image.png`
 export const OG_BILD = { url: OG_BILD_URL, width: 1200, height: 630 }

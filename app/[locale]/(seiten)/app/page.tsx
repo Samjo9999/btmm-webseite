@@ -10,7 +10,7 @@ import { seitenMeta, breadcrumbLd, absUrl, href, ORGANISATION_LD } from '@/lib/s
 type P = { params: { locale: string } }
 
 const APP_URL = 'https://app.b-t-m-m.com'
-const APP_MAIL = 'office.btmm@gmail.com'
+const APP_MAIL = 'office@b-t-m-m.com'
 
 const SCREENS: { schluessel: 'werkzeuge' | 'entscheidungen' | 'wissen' | 'aufgaben'; datei: string; breite: number; hoehe: number }[] = [
   { schluessel: 'werkzeuge', datei: '/images/app/werkzeuge.webp', breite: 1280, hoehe: 800 },
