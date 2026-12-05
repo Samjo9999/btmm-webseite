@@ -13,7 +13,7 @@ import { HERO } from '@/lib/heroBilder'
 export const dynamic = 'force-dynamic'
 
 export const metadata: Metadata = {
-  title: 'Methode – Körperarbeit Freiburg | BtMM',
+  title: 'Methode – Körperarbeit Freiburg',
   description: 'Die BtMM-Methode der Körperarbeit: achtsame Präsenz, Begleitung statt Führung, Integration. Ganzheitliche Körperarbeit Freiburg.',
 }
 

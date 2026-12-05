@@ -10,7 +10,7 @@ import { HERO } from '@/lib/heroBilder'
 export const dynamic = 'force-dynamic'
 
 export const metadata: Metadata = {
-  title: 'Nachhaltigkeit – Back to Meaning Maximization',
+  title: 'Nachhaltigkeit',
   description: 'Wie Back to Meaning Maximization echte Nachhaltigkeit verankert: im Geschäftsmodell, in der Governance und in den täglichen Praktiken.',
 }
 

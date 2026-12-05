@@ -14,7 +14,7 @@ export function generateMetadata({ params }: P): Metadata {
   if (!artikel) return {}
   const url = `${SITE_URL}/${params.locale}/wissen/${artikel.slug}`
   return {
-    title: `${artikel.titel} | BtMM`,
+    title: artikel.titel,
     description: artikel.kurz,
     alternates: { canonical: url },
     openGraph: openGraphFuer({ title: artikel.titel, description: artikel.kurz, url }),

@@ -10,7 +10,7 @@ export const dynamic = 'force-dynamic'
 export const revalidate = 0
 
 export const metadata: Metadata = {
-  title: 'Chronik – Back to Meaning Maximization',
+  title: 'Chronik',
   description:
     'Die öffentliche Chronik von Back to Meaning Maximization: Schritte auf dem Weg zur geplanten BtMM eG. BtMM ist noch nicht gegründet.',
 }

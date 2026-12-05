@@ -12,7 +12,7 @@ import { HERO } from '@/lib/heroBilder'
 export const dynamic = 'force-dynamic'
 
 export const metadata: Metadata = {
-  title: 'Ablauf einer Sitzung – Körperarbeit Freiburg | BtMM',
+  title: 'Ablauf einer Sitzung – Körperarbeit Freiburg',
   description: 'Was dich in einer Sitzung BtMM-Körperarbeit erwartet: Ankommen, Prozess, Integration, Nachklingen.',
 }
 

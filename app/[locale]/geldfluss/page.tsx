@@ -10,7 +10,7 @@ import { SITE_URL, openGraphFuer, twitterFuer } from '@/lib/seiten'
 type P = { params: { locale: string } }
 export function generateMetadata({ params }: P): Metadata {
   const url = `${SITE_URL}/${params.locale}/geldfluss`
-  const title = 'Geldfluss – Prozentzahlen einfach erklärt | BtMM'
+  const title = 'Geldfluss – Prozentzahlen einfach erklärt'
   const description = 'Vom Umsatz zu Grundlohn, Rücklagen, Bonus und gemeinsamer Zukunft: der BtMM-Geldfluss als übersichtliches Diagramm mit Prozenten und Beispielrechnung.'
   return {
     title,

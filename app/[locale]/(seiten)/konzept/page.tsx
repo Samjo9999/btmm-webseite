@@ -10,7 +10,7 @@ import { HERO } from '@/lib/heroBilder'
 export const dynamic = 'force-dynamic'
 
 export const metadata: Metadata = {
-  title: 'Das Konzept – Back to Meaning Maximization',
+  title: 'Das Konzept',
   description: 'Das BtMM-Konzept: Gleicher Stundensatz, Pool-Dreiteilung, BtMM-Coins, selbstverwaltete Zellen und internationale Vision.',
 }
 

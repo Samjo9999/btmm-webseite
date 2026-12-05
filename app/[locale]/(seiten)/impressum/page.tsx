@@ -68,7 +68,7 @@ function tuerKiLive(): boolean {
 
 export function generateMetadata({ params }: { params: { locale: string } }): Metadata {
   const url = `${SITE_URL}/${params.locale}/impressum`
-  const title = 'Impressum & Datenschutz – Back to Meaning Maximization'
+  const title = 'Impressum & Datenschutz'
   const description = 'Impressum und Datenschutzerklärung von Back to Meaning Maximization, Freiburg im Breisgau.'
   return {
     title,
