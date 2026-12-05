@@ -1,6 +1,6 @@
 # Ideen & Horizonte
 
-**Dokument 13 · Version 3.7.0 · Stand 13. November 2026**
+**Dokument 13 · Version 3.8.0 · Stand 5. Dezember 2026**
 
 > **BtMM ist noch nicht gegründet.** Entwurf, keine Rechts- oder Steuerberatung.
 
@@ -131,6 +131,14 @@ Die italienische Bank Credito Emiliano nimmt Parmesan-Laibe, die jahrelang reife
 ## Dächer, Energie und Mahdregel
 
 Gemeinschaftsdächer mit Photovoltaik passen zum Erwerbsfeld Elektro und PV (Dokumente 11 und 12); Ökostrom kann von einer Partnerin wie EWS Schönau kommen, die schon im Konzept genannt ist. Überschüssigen Solarstrom über Batteriespeicher oder Energiegemeinschaften zu nutzen empfiehlt im Magazin atmo der Nachhaltigkeitsforscher Schaltegger (Bs); ob Energy Sharing rechtlich schon möglich ist, habe ich nicht geprüft (N). Für Zellen oder Höfe mit Grünland ein Samen: eine **Mahdregel** (Streifen stehen lassen, später mähen, Technik prüfen). Eine Forschungskooperation der Universitäten Hohenheim und Tübingen entwickelt laut atmo eine „Gebläsescheuche“, die Insekten vor dem Mähwerk von der Wiese bläst (Bs).
+
+## Strudelkraftwerke — Wasserkraft im Kleinen
+
+Ein Samen vom 5. Dezember 2026: BtMM könnte in Strudelkraftwerke investieren (E). Gemeint sind kleine Wasserkraftanlagen, bei denen das Wasser eines Bachs oder Flusses in ein rundes Becken geleitet wird, dort einen Wirbel bildet und in dessen Mitte eine langsam drehende Turbine antreibt (Wasserwirbelkraftwerk). Sie kommen mit geringem Gefälle aus und liefern, anders als Photovoltaik, auch nachts und im Winter Strom (N). Zusammen mit den Gemeinschaftsdächern ergäbe das eine Energieversorgung aus mehreren Quellen, die eine Zelle gemeinsam steuert (E).
+
+Als eigene Anlage wäre ein Strudelkraftwerk Gemeinschaftseigentum, bezahlt aus dem Investitionsanteil des Überschusses oder über Direktkredite (E). Als Beteiligung an einer fremden Anlage wäre es eine Geldanlage; ob und wie eine Genossenschaft das darf, klären Prüfungsverband und Rechtsberatung (N).
+
+> **Ehrlich gesagt:** Geprüft ist hier noch nichts (N): weder Ertrag und Kosten noch Standorte, Wasserrecht, Genehmigung und die Wirkung auf Fische und Gewässer. Vor jedem Euro stehen eine Rechnung im Kostenplan, ein Standort mit Wasserrecht und ein Beschluss der Mitglieder.
 
 # 10. Das Linux der Genossenschaftsökonomie
 
