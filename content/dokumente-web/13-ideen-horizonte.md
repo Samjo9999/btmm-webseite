@@ -1,6 +1,6 @@
 # Ideen & Horizonte
 
-**Dokument 13 · Version 3.7.0 · Stand 13. November 2026**
+**Dokument 13 · Version 3.9.0 · Stand 5. Dezember 2026**
 
 > **BtMM ist noch nicht gegründet.** Entwurf, keine Rechts- oder Steuerberatung.
 
@@ -131,6 +131,26 @@ Die italienische Bank Credito Emiliano nimmt Parmesan-Laibe, die jahrelang reife
 ## Dächer, Energie und Mahdregel
 
 Gemeinschaftsdächer mit Photovoltaik passen zum Erwerbsfeld Elektro und PV (Dokumente 11 und 12); Ökostrom kann von einer Partnerin wie EWS Schönau kommen, die schon im Konzept genannt ist. Überschüssigen Solarstrom über Batteriespeicher oder Energiegemeinschaften zu nutzen empfiehlt im Magazin atmo der Nachhaltigkeitsforscher Schaltegger (Bs); ob Energy Sharing rechtlich schon möglich ist, habe ich nicht geprüft (N). Für Zellen oder Höfe mit Grünland ein Samen: eine **Mahdregel** (Streifen stehen lassen, später mähen, Technik prüfen). Eine Forschungskooperation der Universitäten Hohenheim und Tübingen entwickelt laut atmo eine „Gebläsescheuche“, die Insekten vor dem Mähwerk von der Wiese bläst (Bs).
+
+## Strudelkraftwerke — Wasserkraft im Kleinen
+
+Ein Samen vom 5. Dezember 2026: BtMM könnte in Strudelkraftwerke investieren (E). Gemeint sind kleine Wasserkraftanlagen, bei denen das Wasser eines Bachs oder Kanals in ein rundes Becken geleitet wird, dort einen Wirbel bildet und in dessen Mitte eine langsam drehende Turbine antreibt (Wasserwirbelkraftwerk). Sie kommen mit geringem Gefälle aus, nach Herstellerangabe ab etwa 0,7 Metern (Bs), und liefern, anders als Photovoltaik, auch nachts und im Winter Strom, solange der Bach genug Wasser führt (E). Zusammen mit den Gemeinschaftsdächern ergäbe das eine Energieversorgung aus mehreren Quellen, die eine Zelle gemeinsam steuert (E).
+
+Als eigene Anlage wäre ein Strudelkraftwerk Gemeinschaftseigentum, bezahlt aus dem Investitionsanteil des Überschusses oder über Direktkredite (E). Als Beteiligung an einer fremden Anlage wäre es eine Geldanlage; ob und wie eine Genossenschaft das darf, klären Prüfungsverband und Rechtsberatung (N).
+
+**Was eine erste Recherche ergeben hat** (Internetquellen, 5. Dezember 2026; keine eigene Messung, keine Fachplanung):
+
+- **Größe.** Die erste Anlage dieser Art steht seit 2005 in Obergrafendorf in Niederösterreich: 1,5 Meter Fallhöhe, 0,9 Kubikmeter Wasser pro Sekunde, rund 8 Kilowatt, nach Angabe des Herstellers Zotlöterer etwa 55.000 Kilowattstunden im Jahr, Baukosten damals 60.000 Euro (Bs). Das ist Strom für etwa 15 Haushalte, kein Kraftwerk für eine ganze Gemeinde.
+- **Wirkungsgrad.** Der Hersteller nennt bis zu 80 Prozent für die Turbine. Unabhängige Modellversuche an der Technischen Universität München kamen auf 31 bis 48,5 Prozent, eine Machbarkeitsstudie der Bürgerstiftung Lörrach rechnete mit 36 Prozent (Bs). Herkömmliche Kleinwasserkraft liegt deutlich höher.
+- **Kosten und Ertrag.** Eine österreichische Technikplattform nennt 8.000 bis 12.000 Euro je Kilowatt und 12 bis 22 Jahre, bis sich eine Anlage mit 10 Kilowatt bezahlt hat (Bs). Die Lörracher Studie kam auf 170.000 Euro Baukosten für rund 12 Kilowatt und 60.000 Kilowattstunden im Jahr (Bs). Die Einspeisevergütung für neue Wasserkraft bis 100 Kilowatt liegt 2026 bei 11,65 Cent je Kilowattstunde (Bs); 55.000 Kilowattstunden brächten damit rund 6.400 Euro im Jahr, vor Wartung, Versicherung und Pacht (E). Selbst verbrauchter Strom ist mehr wert als eingespeister (E).
+- **Recht.** Jede Anlage braucht eine wasserrechtliche Zulassung der unteren Wasserbehörde. Das Wasserhaushaltsgesetz verlangt in den Paragrafen 33 bis 35 eine Mindestwassermenge im Bach, die Durchgängigkeit des Gewässers und den Schutz der Fische; einen Anspruch auf die Erlaubnis gibt es nicht (Bs).
+- **Fische.** Hersteller bezeichnen die Anlagen als fischdurchgängig. Der WWF Schweiz hält den Nachweis für schwach schwimmende Arten für nicht erbracht und verlangt einen eigenen Fischpass (Bs).
+- **Ein warnendes Beispiel.** In Schöftland im Schweizer Kanton Aargau baute eine Genossenschaft 2009 eine Pilotanlage und warb Anteile und Darlehen mit festen Zinsen ein. Der Wirkungsgrad lag anfangs bei 30 statt der versprochenen 60 Prozent, 2016 meldete die Genossenschaft Konkurs an, Anteilseigner verloren Geld, die Finanzmarktaufsicht ermittelte, und der Kanton ließ die Anlage auf eigene Kosten abreißen (Bs).
+- **Anbieter heute.** Neben Zotlöterer in Österreich baut die belgische Firma Turbulent Wirbelturbinen mit 15 bis 90 Kilowatt, ab 1,5 Metern Fallhöhe und 1,5 Kubikmetern pro Sekunde; eine typische Anlage wurde 2022 mit rund 200.000 Euro beziffert (Bs). Unabhängig gemessene Stromkosten dieser Anlagen habe ich nicht gefunden (N).
+
+Daraus folgt für BtMM (E): Ein Strudelkraftwerk ist kein Geschäft, das Geld abwirft. Denkbar ist es dort, wo ein Mühlkanal oder ein altes Wehr mit bestehendem Wasserrecht schon da ist, wo der Strom vor Ort verbraucht wird und wo die Anlage zugleich zeigt, wie Wasserkraft funktioniert. Wo ein Bach frei fließt, bleibt er frei. Und für eine solche Anlage werden nie Anteile mit Zinsversprechen eingeworben.
+
+> **Ehrlich gesagt:** Die Zahlen oben stammen aus Herstellerangaben, Studien und Presseberichten, nicht aus eigener Prüfung. Offen sind weiterhin ein konkreter Standort, die Wassermenge über ein ganzes Jahr, das Wasserrecht und ein Angebot mit echten Preisen (N). Vor jedem Euro stehen eine Rechnung im Kostenplan, ein Standort mit Wasserrecht und ein Beschluss der Mitglieder.
 
 # 10. Das Linux der Genossenschaftsökonomie
 
