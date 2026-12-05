@@ -1,5 +1,5 @@
 {
-  "stand": "04.12.2026",
+  "stand": "05.12.2026",
   "lizenzUrl": "https://unsplash.com/license",
   "eigene": [
     {
@@ -177,6 +177,20 @@
       "veroeffentlicht": "08.12.2020",
       "abruf": "27.11.2026",
       "bearbeitung": "Zuschnitt auf 16:9, auf 1280×720 verkleinert, komprimiert"
+    },
+    {
+      "id": "oekosystem-wald",
+      "dateien": [
+        "public/images/oekosystem-wald.jpg",
+        "public/images/oekosystem-wald.webp"
+      ],
+      "verwendung": "Kopfbild: Startseite (und „Für dich“: Ruhestand)",
+      "fotograf": "Peter Herrmann",
+      "quelle": "https://unsplash.com/photos/a-lush-green-hillside-covered-in-lots-of-trees-0xlHdDTo0SY",
+      "lizenz": "Unsplash-Lizenz",
+      "veroeffentlicht": "23.11.2024",
+      "abruf": "05.12.2026",
+      "bearbeitung": "Zuschnitt auf 1600×900, komprimiert"
     }
   ],
   "extern": [],
@@ -346,7 +360,7 @@
         "public/images/hero/h01-start-wald.jpg",
         "public/images/hero/h01-start-wald.webp"
       ],
-      "verwendung": "Kopfbild: Startseite",
+      "verwendung": "Früheres Kopfbild der Startseite, nicht mehr eingebunden",
       "hinweis": "KI-Bild"
     },
     {

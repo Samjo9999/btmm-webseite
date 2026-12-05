@@ -1,6 +1,6 @@
 # Bildnachweise
 
-Stand 04.12.2026. Ein Teil der Fotos steht unter der Unsplash-Lizenz (https://unsplash.com/license): kostenlos nutzbar, auch gewerblich, ohne Namensnennungspflicht. Wir nennen die Fotografinnen und Fotografen trotzdem. Diese Einträge sind echte Fotos (Social-Bilder, nicht auf der Website eingebunden). Die Grafik der Eingangstür, die Fotos im Kennenlern-Weg, die Kopfbilder der Seiten und die Inhaltsbilder der Körperarbeit-Seiten sind KI-Bilder. Video und Musik der Hymne wurden ebenfalls mit KI erstellt.
+Stand 05.12.2026. Ein Teil der Fotos steht unter der Unsplash-Lizenz (https://unsplash.com/license): kostenlos nutzbar, auch gewerblich, ohne Namensnennungspflicht. Wir nennen die Fotografinnen und Fotografen trotzdem. Diese Einträge sind echte Fotos (Social-Bilder, nicht auf der Website eingebunden). Die Grafik der Eingangstür, die Fotos im Kennenlern-Weg, die Kopfbilder der Seiten und die Inhaltsbilder der Körperarbeit-Seiten sind KI-Bilder. Video und Musik der Hymne wurden ebenfalls mit KI erstellt.
 
 Diese Datei wird aus `data/bildnachweise.json` erzeugt (`node scripts/bildnachweise-md.mjs`). Nicht von Hand ändern.
 
@@ -14,6 +14,7 @@ Diese Datei wird aus `data/bildnachweise.json` erzeugt (`node scripts/bildnachwe
 | `public/social/tag06.jpg` | Martin Podsiad | https://unsplash.com/photos/a-couple-of-people-that-are-standing-on-some-steps-CqNMyQ_pvQo | Unsplash-Lizenz | 27.11.2026 |
 | `public/social/tag08.jpg` | Nate Johnston | https://unsplash.com/photos/a-group-of-men-working-on-a-project-TltGIe9PK4Y | Unsplash-Lizenz | 27.11.2026 |
 | `public/social/tag09.jpg` | Edmond Ihoeghian | https://unsplash.com/photos/person-in-white-long-sleeve-shirt-holding-green-cucumber-KYVFM4T5WdE | Unsplash-Lizenz | 27.11.2026 |
+| `public/images/oekosystem-wald.jpg`<br>`public/images/oekosystem-wald.webp` | Peter Herrmann | https://unsplash.com/photos/a-lush-green-hillside-covered-in-lots-of-trees-0xlHdDTo0SY | Unsplash-Lizenz | 05.12.2026 |
 
 Verwendung und Bearbeitung:
 
@@ -23,6 +24,7 @@ Verwendung und Bearbeitung:
 - social-tag06: Social-Bild tag06, nicht auf der Website eingebunden. Veröffentlicht auf Unsplash am 14.10.2024. Zuschnitt auf 16:9, auf 1280×720 verkleinert, komprimiert.
 - social-tag08: Social-Bild tag08, nicht auf der Website eingebunden. Veröffentlicht auf Unsplash am 28.09.2021. Zuschnitt auf 16:9, auf 1280×720 verkleinert, komprimiert.
 - social-tag09: Social-Bild tag09, nicht auf der Website eingebunden. Veröffentlicht auf Unsplash am 08.12.2020. Zuschnitt auf 16:9, auf 1280×720 verkleinert, komprimiert.
+- oekosystem-wald: Kopfbild: Startseite (und „Für dich“: Ruhestand). Veröffentlicht auf Unsplash am 23.11.2024. Zuschnitt auf 1600×900, komprimiert.
 
 ## Mit KI erstellt
 

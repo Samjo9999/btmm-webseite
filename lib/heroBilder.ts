@@ -1,7 +1,8 @@
 // KI-Kopfbilder der Seiten (1600x900, webp mit jpg-Datei daneben). Alt-Texte: messages/<sprache>/heroBilder.json (Schlüssel h01 bis h16).
 // Nachweis: data/bildnachweise.json (Abschnitt ki), Impressum.
 export const HERO = {
-  h01: '/images/hero/h01-start-wald.webp',
+  // h01 ist ein echtes Foto (Unsplash, Waldboden als Ökosystem), kein KI-Bild; Samjos Wahl 05.12.2026.
+  h01: '/images/oekosystem-wald.webp',
   h02: '/images/hero/h02-landschaft-schwarzwald.webp',
   h03: '/images/hero/h03-gemeinschaft-garten.webp',
   h04: '/images/hero/h04-wirtschaft-werkstatt.webp',
