@@ -16,7 +16,7 @@ Diese Datei wird aus `data/bildnachweise.json` erzeugt (`node scripts/bildnachwe
 | `public/social/tag09.jpg` | Edmond Ihoeghian | https://unsplash.com/photos/person-in-white-long-sleeve-shirt-holding-green-cucumber-KYVFM4T5WdE | Unsplash-Lizenz | 27.11.2026 |
 | `public/images/oekosystem-wald.jpg`<br>`public/images/oekosystem-wald.webp` | Peter Herrmann | https://unsplash.com/photos/a-lush-green-hillside-covered-in-lots-of-trees-0xlHdDTo0SY | Unsplash-Lizenz | 05.12.2026 |
 | `public/social/tag01.jpg` | Rūta Celma | https://unsplash.com/photos/man-in-black-jacket-and-brown-dog-walking-on-forest-during-daytime-t_c6AaJNk4g | Unsplash-Lizenz | 05.12.2026 |
-| `public/social/tag03.jpg` | G | https://unsplash.com/photos/mushrooms-growing-on-a-mossy-log-in-a-forest-XZFNjI8xCZ8 | Unsplash-Lizenz | 05.12.2026 |
+| `public/social/tag03.jpg` | G (Unsplash-Profilname) | https://unsplash.com/photos/mushrooms-growing-on-a-mossy-log-in-a-forest-XZFNjI8xCZ8 | Unsplash-Lizenz | 05.12.2026 |
 | `public/social/tag07.jpg` | Tusik Only | https://unsplash.com/photos/body-of-water-during-daytime-cXClUhlCKy0 | Unsplash-Lizenz | 05.12.2026 |
 | `public/social/tag10.jpg` | Will Haddock | https://unsplash.com/photos/people-sitting-at-a-checkered-picnic-table-E7bR0p4UblM | Unsplash-Lizenz | 05.12.2026 |
 | `public/social/tag11.jpg` | Kevin Erdvig | https://unsplash.com/photos/selective-focus-photography-of-fire-on-wood-BdfHZ4LH11A | Unsplash-Lizenz | 05.12.2026 |
@@ -33,7 +33,7 @@ Diese Datei wird aus `data/bildnachweise.json` erzeugt (`node scripts/bildnachwe
 | `public/social/tag22.jpg` | Wojciech Celiński | https://unsplash.com/photos/snow-covered-pine-trees-during-daytime-hcjQbdptyJk | Unsplash-Lizenz | 05.12.2026 |
 | `public/social/tag23.jpg` | Rob Wicks | https://unsplash.com/photos/a-single-candle-is-lit-in-the-dark-J3H-rth8cck | Unsplash-Lizenz | 05.12.2026 |
 | `public/social/tag24.jpg` | Quilia | https://unsplash.com/photos/woman-holding-garden-fork-QMj47_NSmfs | Unsplash-Lizenz | 05.12.2026 |
-| `public/social/tag25.jpg` | Priscilla Du Preez 🇨🇦 | https://unsplash.com/photos/a-couple-of-people-sitting-at-a-table-with-cups-of-coffee-3gAiajAfjXI | Unsplash-Lizenz | 05.12.2026 |
+| `public/social/tag25.jpg` | Priscilla Du Preez | https://unsplash.com/photos/a-couple-of-people-sitting-at-a-table-with-cups-of-coffee-3gAiajAfjXI | Unsplash-Lizenz | 05.12.2026 |
 | `public/social/tag26.jpg` | Jisca Lucia | https://unsplash.com/photos/a-christmas-tree-is-seen-through-a-window-GtWoIFdeBrc | Unsplash-Lizenz | 05.12.2026 |
 | `public/social/tag27.jpg` | Rohan Gupta | https://unsplash.com/photos/birds-flying-over-the-sea-during-sunset-Ch-66-s3ZJ8 | Unsplash-Lizenz | 05.12.2026 |
 | `public/social/tag28.jpg` | Brian Kungu | https://unsplash.com/photos/people-dancing-together-at-an-outdoor-event-rmqQQ-YSiqA | Unsplash-Lizenz | 05.12.2026 |
