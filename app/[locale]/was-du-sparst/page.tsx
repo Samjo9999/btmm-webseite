@@ -5,9 +5,12 @@ import { setRequestLocale, getTranslations } from 'next-intl/server'
 import { SeitenKopf, Abschnitt, Karte, Offen, Rechnung, Knopf, WeiterLinks, JsonLd, SeitenRahmen, Marke } from '@/components/btmm/Bausteine'
 import { seitenMeta, breadcrumbLd, absUrl, href, ORGANISATION_LD, KONTAKT_MAIL, SEITEN } from '@/lib/seiten'
 import { HERO } from '@/lib/heroBilder'
+import { seiteMetaText, seiteText } from '@/lib/seitenTexte'
 
 type P = { params: { locale: string } }
-export function generateMetadata({ params }: P): Metadata { return seitenMeta('wasDuSparst', params.locale) }
+export function generateMetadata({ params }: P): Metadata {
+  return seitenMeta('wasDuSparst', params.locale, seiteMetaText(params.locale, 'wasDuSparst'))
+}
 
 // Zahlen: ANGEBOT.md (26.10.2026), Rechner 09 v2.13.0, realistisches Szenario
 const BEISPIELE = [
@@ -21,10 +24,15 @@ export default async function Seite({ params: { locale } }: P) {
   setRequestLocale(locale)
   const tHero = await getTranslations('heroBilder')
   const tk = await getTranslations({ locale, namespace: 'common' })
+  const meta = seiteMetaText(locale, 'wasDuSparst')
+  const kette = (['start', 'wasDuSparst'] as const)
+  const krumen = breadcrumbLd([...kette], locale)
+  // Breadcrumb-Namen in der Seitensprache (Register-Text ist deutsch)
+  const breadcrumb = { ...krumen, itemListElement: krumen.itemListElement.map((e, i) => ({ ...e, name: meta ? seiteText(locale, kette[i]).kurz : e.name as string })) }
   return (
     <SeitenRahmen>
-      <JsonLd daten={[ORGANISATION_LD, breadcrumbLd(['start', 'wasDuSparst'], locale),
-        { '@type': 'WebPage', name: SEITEN.wasDuSparst.titel, url: absUrl('wasDuSparst', locale), description: SEITEN.wasDuSparst.beschreibung }]} />
+      <JsonLd daten={[ORGANISATION_LD, breadcrumb,
+        { '@type': 'WebPage', name: meta?.titel ?? SEITEN.wasDuSparst.titel, url: absUrl('wasDuSparst', locale), description: meta?.beschreibung ?? SEITEN.wasDuSparst.beschreibung, ...(meta ? { inLanguage: locale } : {}) }]} />
       <SeitenKopf titel={tk('kopf.wasDuSparst.titel')} unterzeile={tk('kopf.wasDuSparst.unterzeile')}
         bild={HERO.h08} bildAlt={tHero('h08')} />
       <div className="btmm-inhalt">
