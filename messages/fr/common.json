@@ -108,7 +108,7 @@
     },
     "wasDuSparst": {
       "kurz": "Ce que tu économises",
-      "beschreibung": "Que gagne-t-on à partager loyer, achats, voiture et outils ? Exemples du calculateur BtMM : environ 240 € par personne et par mois quand trois personnes partagent – un calcul, pas une promesse."
+      "beschreibung": "Que gagne-t-on à partager achats, voiture, locaux et outils ? Exemples du calculateur BtMM : environ 240 € par personne et par mois quand trois personnes partagent – un calcul, pas une promesse."
     },
     "kosten": {
       "kurz": "Coûts",
@@ -170,7 +170,7 @@
     },
     "wasDuSparst": {
       "titel": "Ce que tu économises",
-      "unterzeile": "Que gagne-t-on à partager loyer, achats, voiture et outils ? Des exemples chiffrés – honnêtement présentés comme des calculs."
+      "unterzeile": "Que gagne-t-on à partager achats, voiture, locaux et outils ? Des exemples chiffrés – honnêtement présentés comme des calculs."
     },
     "offeneFragen": {
       "titel": "Ce qui reste ouvert",
