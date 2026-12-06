@@ -108,7 +108,7 @@
     },
     "wasDuSparst": {
       "kurz": "What you save",
-      "beschreibung": "What do you gain by sharing rent, groceries, a car and equipment? Examples from the BtMM calculator: about €240 per person per month when three people share – a calculation, not a promise."
+      "beschreibung": "What do you gain by sharing groceries, a car, space and equipment? Examples from the BtMM calculator: about €240 per person per month when three people share – a calculation, not a promise."
     },
     "kosten": {
       "kurz": "Costs",
@@ -170,7 +170,7 @@
     },
     "wasDuSparst": {
       "titel": "What you save",
-      "unterzeile": "What do you gain by sharing rent, groceries, a car and equipment? Worked examples – honestly marked as calculations."
+      "unterzeile": "What do you gain by sharing groceries, a car, space and equipment? Worked examples – honestly marked as calculations."
     },
     "offeneFragen": {
       "titel": "What is still open",
