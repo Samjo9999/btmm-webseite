@@ -53,7 +53,7 @@ export const SEITEN = {
     pfad: '/was-du-sparst',
     titel: 'Was du sparst – Rechenbeispiele für gemeinsames Einkaufen und Teilen',
     beschreibung:
-      'Lohnt sich gemeinsames Einkaufen und Autoteilen? Rechenbeispiele aus dem BtMM-Rechner: rund 240 € pro Person im Monat, wenn drei teilen – als Rechnung, nicht als Zusage.',
+      'Was bringt es, Miete, Einkauf, Auto und Werkzeug zu teilen? Rechenbeispiele aus dem BtMM-Rechner: rund 240 € pro Person im Monat, wenn drei teilen – als Rechnung, nicht als Zusage.',
     kurz: 'Was du sparst',
     bereich: 'kern',
   },
