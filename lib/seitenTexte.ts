@@ -26,6 +26,26 @@ export function seiteText(locale: string, s: SeitenSchluessel): { kurz: string; 
   return { kurz: t?.kurz ?? SEITEN[s].kurz, beschreibung: t?.beschreibung ?? SEITEN[s].beschreibung }
 }
 
+/**
+ * Übersetzte Meta-Titel einzelner Seiten. Nur Sprachen, in denen Titel und Beschreibung (common.json →
+ * seiten.<Schlüssel>.beschreibung) übersetzt sind. Fehlt ein Eintrag, gilt der deutsche Register-Text.
+ */
+const META_TITEL: Partial<Record<string, Partial<Record<SeitenSchluessel, string>>>> = {
+  en: { wasDuSparst: 'What you save – worked examples for shopping and sharing together' },
+  fr: { wasDuSparst: 'Ce que tu économises – exemples de calcul pour acheter et partager ensemble' },
+}
+
+/**
+ * Übersetzter Meta-Titel samt Beschreibung. Gibt es für die Sprache keinen Titel, kommt undefined zurück
+ * und der deutsche Register-Text gilt, damit Titel und Beschreibung nie in zwei Sprachen gemischt werden.
+ */
+export function seiteMetaText(locale: string, s: SeitenSchluessel): { titel: string; beschreibung: string } | undefined {
+  if (locale === 'de') return undefined
+  const titel = META_TITEL[locale]?.[s]
+  const beschreibung = ALLE[locale]?.seiten?.[s]?.beschreibung
+  return titel && beschreibung ? { titel, beschreibung } : undefined
+}
+
 /** Texte des Lernvideo-Blocks (common.json → lernvideo), Platzhalter {nr} und {n} werden ersetzt. */
 export function lernvideoText(locale: string, k: string, werte: Record<string, string | number> = {}): string {
   const roh = (ALLE[locale] ?? ALLE.de).lernvideo?.[k] ?? ALLE.de.lernvideo?.[k] ?? ''

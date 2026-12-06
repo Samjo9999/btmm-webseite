@@ -1,0 +1,35 @@
+name: CI
+
+# Prüft jeden Pull Request und jeden Stand auf master: Abhängigkeiten, Emoji-Test, Tests, Build.
+# Keine Secrets: fremde Forks bekommen sie bei pull_request ohnehin nicht, der Build braucht keine.
+on:
+  pull_request:
+  push:
+    branches: [master]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  pruefen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            packages/wissen-mcp/package-lock.json
+      - run: npm ci
+      - run: npm ci --prefix packages/wissen-mcp
+      # ESLint (npm run lint) steht noch aus: auf master 18 Fehler (react-hooks, wissen-mcp .d.mts), erst bereinigen, dann hier aufnehmen.
+      - run: npm run test:emoji
+      - run: npm test
+      - run: npm run build
