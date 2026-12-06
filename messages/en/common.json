@@ -108,7 +108,7 @@
     },
     "wasDuSparst": {
       "kurz": "What you save",
-      "beschreibung": "Is shopping together and sharing a car worth it? Examples from the BtMM calculator: about €240 a month for three people – a calculation, not a promise."
+      "beschreibung": "What do you gain by sharing rent, groceries, a car and equipment? Examples from the BtMM calculator: about €240 per person per month when three people share – a calculation, not a promise."
     },
     "kosten": {
       "kurz": "Costs",
@@ -132,7 +132,7 @@
     },
     "wissen": {
       "kurz": "Knowledge",
-      "beschreibung": "Guides from BtMM: founding a cooperative, shopping together, sharing cars and tools, living together, and a glossary of terms."
+      "beschreibung": "Guides from BtMM: founding a cooperative, shopping together, sharing cars and equipment, living together, and a glossary of terms."
     },
     "app": {
       "kurz": "App",
@@ -170,7 +170,7 @@
     },
     "wasDuSparst": {
       "titel": "What you save",
-      "unterzeile": "Is shopping together and sharing a car worth it? Worked examples – honestly marked as calculations."
+      "unterzeile": "What do you gain by sharing rent, groceries, a car and equipment? Worked examples – honestly marked as calculations."
     },
     "offeneFragen": {
       "titel": "What is still open",
