@@ -23,7 +23,7 @@ test('Hero beantwortet: Was ist das? Für wen ist das?', () => {
   const de = JSON.parse(readFileSync(join(root, 'messages/de/home.json'), 'utf8')).start
   assert.equal(de.dach, 'Genossenschaft im Aufbau')
   assert.equal(de.h1, 'Wirtschaften auf Augenhöhe')
-  assert.match(de.satz, /^Wir teilen Einkauf, Auto, Raum und Werkzeug/)
+  assert.match(de.satz, /^Wir teilen Miete und Räume, Einkauf, Auto und Werkzeug/)
   assert.match(de.fuerwen, /^Für alle, die/)
   assert.match(de.fuerwen, /Start in Freiburg, Ziel weltweit/)
   for (const v of Object.values(de)) assert.doesNotMatch(String(v), /Genossenschaft in Freiburg/)

@@ -27,8 +27,8 @@
   "items": {
     "einfach": {
       "titel": "BtMM calculated simply (document 00)",
-      "was": "Roughly estimates what you save per month if you share a car, shopping, tools, workspace and housing with others, in a community or just with two or three friends. Result: your monthly saving, minus contribution, service levy and living-standard contribution, then what is left for you each month and how many working hours that equals.",
-      "wie": "Sheet “Gemeinschaft” (community): choose the number of people in cell B4. Sheet “Dein Spar-Rechner” (your savings calculator): enter your own figures in the yellow cells (fixed car costs and kilometres, groceries, living space and rent, workspace, tools, bodywork sessions, net wage per hour); for yes/no cells pick from a list. The column “Wie gerechnet” (how calculated) explains every row; the assumptions are on the sheet “Werte” (values) and can be changed."
+      "was": "Roughly estimates what you save per month if you share a car, shopping, equipment, workspace and housing with others, in a community or just with two or three friends. Result: your monthly saving, minus contribution, service levy and living-standard contribution, then what is left for you each month and how many working hours that equals.",
+      "wie": "Sheet “Gemeinschaft” (community): choose the number of people in cell B4. Sheet “Dein Spar-Rechner” (your savings calculator): enter your own figures in the yellow cells (fixed car costs and kilometres, groceries, living space and rent, workspace, equipment, bodywork sessions, net wage per hour); for yes/no cells pick from a list. The column “Wie gerechnet” (how calculated) explains every row; the assumptions are on the sheet “Werte” (values) and can be changed."
     },
     "rechner09": {
       "titel": "BtMM calculator, three-pillar model (calculator 09)",
