@@ -342,6 +342,19 @@ a.btmm-karte:hover { opacity: 1; transform: translateY(-2px); box-shadow: 0 6px 
 .btmm-faq details { background:#fff; border:1px solid hsl(48 30% 80%); border-radius:.5rem; padding: .9rem 1.2rem; margin-bottom:.6rem; }
 .btmm-faq summary { cursor:pointer; font-size:1.15rem; font-weight:600; color: var(--btmm-dunkel); }
 .btmm-faq details p { margin-top:.6rem; }
+/* BtMM im Kern verstehen (/im-kern) */
+.btmm-inhalt.btmm-im-kern { padding-top: 2rem; }
+.btmm-im-kern ol.btmm-im-kern-saetze { list-style: decimal; }
+.btmm-im-kern ol.btmm-im-kern-saetze li::marker { color: var(--btmm-primary); font-weight: 600; }
+.btmm-im-kern ul.btmm-im-kern-themen { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: .4rem .6rem; margin: .25rem 0 0; }
+.btmm-im-kern-themen a { display: inline-block; padding: .3rem .8rem; border: 1px solid var(--btmm-hell); border-radius: 999px; font-size: 1rem; text-decoration: none; color: var(--btmm-dunkel); }
+.btmm-im-kern-themen a:hover, .btmm-im-kern-themen a:focus-visible { background: var(--btmm-hell); }
+.btmm-im-kern-thema { margin-top: 2.25rem; scroll-margin-top: 6rem; }
+.btmm-im-kern-thema h3 { color: var(--btmm-dunkel); font-size: 1.4rem; margin-bottom: .35rem; }
+.btmm-abschnitt p.btmm-im-kern-satz { font-size: 1.2rem; font-weight: 600; color: var(--btmm-primary); margin-bottom: .75rem; }
+.btmm-im-kern details ol { list-style: decimal; margin-top: .5rem; }
+.btmm-im-kern ul.btmm-im-kern-ehrlich { list-style: disc; }
+.btmm-im-kern-mehr { margin-top: .4rem; }
 .btmm-kopf--bild { padding: 5rem 1.5rem 4rem; background: var(--btb-dunkel); }
 .btmm-kopf-glas {
   position: relative; z-index: 2; max-width: 760px; margin: 0 auto; padding: 2.2rem 2rem;

@@ -2,6 +2,7 @@
 const b = (name: string) => `/tuer/bilder/weg/${name}.webp`
 
 export const SEITENBILDER: Record<string, string> = {
+  imKern: b('sinn'),
   lernpfad: b('grundlagen'),
   wasDuSparst: b('sparen'),
   kosten: b('dokumente'),

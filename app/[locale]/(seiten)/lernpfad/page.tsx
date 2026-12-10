@@ -67,7 +67,7 @@ export default async function LernpfadSeite({ params: { locale } }: P) {
           </section>
         ))}
 
-        <WeiterLinks locale={locale} seiten={['wasDuSparst', 'mitmachen', 'faq']} />
+        <WeiterLinks locale={locale} seiten={['imKern', 'wasDuSparst', 'mitmachen']} />
       </div>
     </SeitenRahmen>
   )

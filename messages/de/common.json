@@ -5,6 +5,7 @@
     "koerperarbeit": "Körperarbeit",
     "angebote": "Angebote",
     "mitmachen": "Mitmachen",
+    "imKern": "Im Kern",
     "lernpfad": "Lernpfad",
     "ueberSamjo": "Über Samjo",
     "rechner": "Rechner",
@@ -146,6 +147,10 @@
       "kurz": "Über Samjo",
       "beschreibung": "Samjo, Initiator von Back to Meaning Maximization: aufgewachsen auf der Happy Farm am Schwarzwald, Handwerker, offen mit seiner Diagnose. Wie die Idee zu BtMM entstand."
     },
+    "imKern": {
+      "kurz": "Im Kern verstehen",
+      "beschreibung": "BtMM auf einer Seite: gleicher Stundenlohn, drei Säulen, wie das Geld verteilt wird, Coin, Mitentscheiden, Gründung ab drei und was noch offen ist. BtMM ist noch nicht gegründet."
+    },
     "lernpfad": {
       "kurz": "Lernpfad",
       "beschreibung": "Neun kurze Videos mit Beispielen: Teilen, Gründung, gleicher Stundenlohn, Überschuss, Coins, Mitentscheiden, Konsequenzen und Ausfall. BtMM ist noch nicht gegründet."
@@ -179,6 +184,10 @@
     "wissen": {
       "titel": "Wissen",
       "unterzeile": "Ratgeber rund um Genossenschaft, Teilen und Gemeinschaft. Der Bereich wächst."
+    },
+    "imKern": {
+      "titel": "BtMM im Kern verstehen",
+      "unterzeile": "Das Wichtigste, einfach und kurz erklärt"
     },
     "lernpfad": {
       "titel": "Lernpfad",

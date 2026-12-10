@@ -5,6 +5,7 @@
     "koerperarbeit": "Trabalho Corporal",
     "angebote": "Ofertas",
     "mitmachen": "Participar",
+    "imKern": "O essencial",
     "lernpfad": "Percurso",
     "ueberSamjo": "Sobre Samjo",
     "rechner": "Calculadoras",
@@ -146,6 +147,10 @@
       "kurz": "Sobre Samjo",
       "beschreibung": "Samjo, idealizador do Back to Meaning Maximization: cresceu na Happy Farm junto à Floresta Negra, artesão, aberto sobre o seu diagnóstico. Como surgiu a ideia do BtMM."
     },
+    "imKern": {
+      "kurz": "O essencial do BtMM",
+      "beschreibung": "O BtMM numa página: o mesmo salário por hora, três pilares, como o dinheiro é repartido, o coin, decidir em conjunto, fundar com três pessoas e o que ainda está em aberto. O BtMM ainda não foi fundado. Página em alemão."
+    },
     "lernpfad": {
       "kurz": "Trilha de aprendizagem",
       "beschreibung": "Nove vídeos curtos com exemplos: partilhar, fundar, mesmo salário por hora, excedente, coins, decidir juntos, consequências e ausência. O BtMM ainda não foi fundado."
@@ -179,6 +184,10 @@
     "wissen": {
       "titel": "Saber",
       "unterzeile": "Guias sobre cooperativa, partilha e comunidade. Esta seção está crescendo."
+    },
+    "imKern": {
+      "titel": "Entender o essencial do BtMM",
+      "unterzeile": "O mais importante, explicado de forma simples e breve"
     },
     "lernpfad": {
       "titel": "Trilha de aprendizagem",

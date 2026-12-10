@@ -40,8 +40,11 @@ export default async function Seite({ params: { locale } }: P) {
               </details>
             ))}
           </div>
+          <p className="btmm-im-kern-mehr">
+            Das ganze Modell einfach und kurz erklärt: <a href={href(locale, 'imKern')}>BtMM im Kern verstehen →</a>
+          </p>
         </Abschnitt>
-        <WeiterLinks locale={locale} seiten={['offeneFragen', 'kosten', 'glossar', 'mitmachen']} />
+        <WeiterLinks locale={locale} seiten={['imKern', 'offeneFragen', 'kosten', 'mitmachen']} />
       </div>
     </SeitenRahmen>
   )

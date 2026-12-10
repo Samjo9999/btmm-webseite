@@ -5,6 +5,7 @@
     "koerperarbeit": "Body Work",
     "angebote": "Offerings",
     "mitmachen": "Join",
+    "imKern": "Core ideas",
     "lernpfad": "Learning path",
     "ueberSamjo": "About Samjo",
     "rechner": "Calculators",
@@ -146,6 +147,10 @@
       "kurz": "About Samjo",
       "beschreibung": "Samjo, initiator of Back to Meaning Maximization: grew up on the Happy Farm at the edge of the Black Forest, craftsman, open about his diagnosis. How the idea for BtMM came about."
     },
+    "imKern": {
+      "kurz": "BtMM at its core",
+      "beschreibung": "BtMM on one page: the same hourly wage, three pillars, how money is shared, the coin, deciding together, founding with three people and what is still open. BtMM has not been founded yet. Page in German."
+    },
     "lernpfad": {
       "kurz": "Learning path",
       "beschreibung": "Nine short videos with examples: sharing, founding, equal hourly pay, surplus, coins, deciding together, consequences and absence. BtMM is not founded yet."
@@ -179,6 +184,10 @@
     "wissen": {
       "titel": "Knowledge",
       "unterzeile": "Guides on cooperatives, sharing and community. This section is growing."
+    },
+    "imKern": {
+      "titel": "Understanding BtMM at its core",
+      "unterzeile": "The essentials, explained simply and briefly"
     },
     "lernpfad": {
       "titel": "Learning path",
