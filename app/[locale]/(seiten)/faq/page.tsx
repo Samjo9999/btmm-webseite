@@ -9,8 +9,6 @@ import { seitenMeta, breadcrumbLd, absUrl, href, ORGANISATION_LD, KONTAKT_MAIL, 
 
 import { FAQ } from '@/lib/inhalte/faq'
 import { FaqLohn } from '@/components/btmm/FaqLohn'
-import { KonzeptFragen } from '@/components/btmm/KonzeptFragen'
-import { KONZEPT_FRAGEN, antwortText } from '@/lib/inhalte/konzept-fragen'
 import { lueckenTexte } from '@/lib/inhalte/tuer-luecken'
 type P = { params: { locale: string } }
 export function generateMetadata({ params }: P): Metadata { return seitenMeta('faq', params.locale) }
@@ -25,10 +23,7 @@ export default async function Seite({ params: { locale } }: P) {
     <SeitenRahmen>
       <JsonLd daten={[ORGANISATION_LD, breadcrumbLd(['start', 'faq'], locale),
         { '@type': 'FAQPage', url: absUrl('faq', locale),
-          mainEntity: [
-            ...[lohn, ...FAQ].map((f) => ({ '@type': 'Question', name: f.frage, acceptedAnswer: { '@type': 'Answer', text: f.antwort } })),
-            ...KONZEPT_FRAGEN.flatMap((t) => t.fragen).map((f) => ({ '@type': 'Question', name: f.frage, acceptedAnswer: { '@type': 'Answer', text: antwortText(f) } })),
-          ] }]} />
+          mainEntity: [lohn, ...FAQ].map((f) => ({ '@type': 'Question', name: f.frage, acceptedAnswer: { '@type': 'Answer', text: f.antwort } })) }]} />
       <SeitenKopf titel={tk('kopf.faq.titel')} unterzeile={tk('kopf.faq.unterzeile')}
         bild={HERO.h13} bildAlt={tHero('h13')} />
       <div className="btmm-inhalt">
@@ -45,10 +40,11 @@ export default async function Seite({ params: { locale } }: P) {
               </details>
             ))}
           </div>
+          <p className="btmm-im-kern-mehr">
+            Das ganze Modell einfach und kurz erklärt: <a href={href(locale, 'imKern')}>BtMM im Kern verstehen →</a>
+          </p>
         </Abschnitt>
-        {/* Fragenkatalog zum Konzept (10.12.2026), Quellen in lib/inhalte/konzept-fragen.ts */}
-        <KonzeptFragen locale={locale} />
-        <WeiterLinks locale={locale} seiten={['offeneFragen', 'kosten', 'glossar', 'mitmachen']} />
+        <WeiterLinks locale={locale} seiten={['imKern', 'offeneFragen', 'kosten', 'mitmachen']} />
       </div>
     </SeitenRahmen>
   )

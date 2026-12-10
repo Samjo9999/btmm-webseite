@@ -128,6 +128,7 @@ export function Footer() {
                 { href: '/faq', label: t('nav.faq') },
                 { href: '/dokumente', label: t('nav.dokumente') },
                 { href: '/rechner', label: t('nav.rechner') },
+                { href: '/im-kern', label: t('nav.imKern') },
                 { href: '/lernpfad', label: t('nav.lernpfad') },
               ].map((item) => (
                 <Link

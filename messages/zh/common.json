@@ -5,6 +5,7 @@
     "koerperarbeit": "身体放松",
     "angebote": "服务",
     "mitmachen": "参与",
+    "imKern": "核心",
     "lernpfad": "学习路径",
     "ueberSamjo": "关于 Samjo",
     "rechner": "计算器",
@@ -146,6 +147,10 @@
       "kurz": "关于 Samjo",
       "beschreibung": "Samjo，Back to Meaning Maximization 的发起人：在黑森林边的 Happy Farm 长大，手艺人，坦然谈及自己的诊断。BtMM 的想法是如何产生的。"
     },
+    "imKern": {
+      "kurz": "BtMM 的核心",
+      "beschreibung": "一页看懂 BtMM：相同的时薪、三大支柱、资金如何分配、代币、共同决定、三人即可创立，以及仍待解决的问题。BtMM 尚未成立。页面为德语。"
+    },
     "lernpfad": {
       "kurz": "学习路径",
       "beschreibung": "九个带示例的短视频：共享、创立、同等时薪、盈余、Coins、共同决策、后果和缺勤。BtMM 尚未成立。"
@@ -179,6 +184,10 @@
     "wissen": {
       "titel": "知识",
       "unterzeile": "关于合作社、共享和共同体的指南。本栏目正在扩充。"
+    },
+    "imKern": {
+      "titel": "理解 BtMM 的核心",
+      "unterzeile": "最重要的内容，简单简短地说明"
     },
     "lernpfad": {
       "titel": "学习路径",
