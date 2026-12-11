@@ -132,7 +132,7 @@ test('Systemprompt verlangt Link schon in der ersten Antwort und festes Markdown
   assert.match(p, /Schon die erste Antwort enthält mindestens einen klickbaren internen Link/)
   assert.match(p, /\[Titel\]\(\/pfad\)/)
   assert.match(p, /\[Einführung\]\(\/dokumente\/01-einfuehrung\)/)
-  assert.match(p, /Höchstens eine Rückfrage im ganzen Gespräch/)
+  assert.match(p, /Stelle in jeder Antwort genau eine Frage/)
   assert.match(p, /Keine floskelhaften Entschuldigungen/)
   assert.doesNotMatch(p, /ohne Markdown/)
   assert.doesNotMatch(p, /Pfad als einfachen Text ohne Markdown/)

@@ -12,10 +12,11 @@ export const TUER_KI = {
   timeoutMs: 12000,
   maxZeichenNutzer: 600,
   maxZeichenAssistent: 1200,
-  /** Verlauf, der ans Modell geht (Nutzer + Assistent), serverseitig gekürzt. */
-  maxNachrichtenVerlauf: 12,
-  /** Nutzer-Nachrichten je Gespräch; danach Weg-Ansicht. */
-  maxNutzerRunden: 10,
+  /** Verlauf, der ans Modell geht (Nutzer + Assistent), serverseitig gekürzt.
+   *  20 statt 12 (30.11.2026): der Gesprächsleitfaden braucht frühere Antworten (Alter, Ort, Beruf). */
+  maxNachrichtenVerlauf: 20,
+  /** Nutzer-Nachrichten je Gespräch; danach Weg-Ansicht. 14 statt 10 für die fünf Leitfaden-Phasen. */
+  maxNutzerRunden: 14,
   kontextTreffer: 5,
   kontextZeichen: 1200,
   maxAntwortZeichen: 1500,

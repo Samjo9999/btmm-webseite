@@ -5,7 +5,7 @@
  * Interne Pfade bleiben als Markdown-Links [Titel](/pfad) stehen.
  */
 import { entferneEmojis } from '../../packages/wissen-mcp/src/emoji-filter.mjs'
-import { SENSIBEL_MUSTER, SENSIBEL_STAEMME, SENSIBEL_WOERTER, TABU_AUSGABE } from './sensibel-liste.ts'
+import { BERUF_AUSNAHMEN, SENSIBEL_KONTEXT, SENSIBEL_MUSTER, SENSIBEL_STAEMME, SENSIBEL_WOERTER, TABU_AUSGABE } from './sensibel-liste.ts'
 import { SCHRITTE_KEYS, TUER_KI } from './konfig.ts'
 import { erlaubterPfad, ersteWeiterleitung, normalisiereAntwortLinks, parseAntwortMitLinks } from './links.ts'
 
@@ -26,7 +26,11 @@ export function normalisiere(text: string): string {
 export function enthaeltSensibles(text: string): boolean {
   const roh = String(text || '')
   if (SENSIBEL_MUSTER.some((m) => m.test(roh))) return true
-  const n = normalisiere(roh)
+  const voll = normalisiere(roh)
+  // Eigene Behandlung bleibt gesperrt, auch wenn ein Berufswort vorkommt (Kontextliste in sensibel-liste.ts).
+  if (SENSIBEL_KONTEXT.some((r) => r.test(voll))) return true
+  // Berufe als ganze Wörter sind keine Gesundheitsangabe (DS-Auflage 1 zu #89).
+  const n = voll.replace(BERUF_AUSNAHMEN, ' ')
   if (SENSIBEL_STAEMME.some((s) => n.includes(s))) return true
   return SENSIBEL_WOERTER.some((w) => w.test(n))
 }
